@@ -1,10 +1,12 @@
 # STATUS — utilityexplained AdSense Restoration
 
 **As of:** 2026-11-27 (PM day 20)
-**Milestone:** M-001 COMPLETE (T-001/T-002 closed at the ≥1,500-word definition of done); M-002 COMPLETE (2 waves shipped); M-003 on cadence (2 artifacts); M-004 report DRAFTED (FINAL-GO-NOGO.md — GO, date-gated ≥Nov 21)
-**Active task:** submission-day checklist (health re-run + final confirm), then Edgar submits — **window closes Nov 28**
+**Milestone:** M-001 COMPLETE (T-001/T-002 closed at the ≥1,500-word definition of done); M-002 COMPLETE (4 waves shipped); M-003 on cadence (3 artifacts); M-004 FINALIZED (FINAL-GO-NOGO.md — GO, checklist complete)
+**Active task:** **Edgar submits the re-review by Nov 28 (window closes).** Site side is ready.
 
 ## Done (2026-11-27)
+- **Submission-day checklist COMPLETE (§5 of FINAL-GO-NOGO.md):** health_check → HEALTHY (`2026-11-27.json`: 179 sitemap URLs, coverage 179/179, 35/35 redirects, key pages 200, 0 leaks, Rybbit 7d 1,596 sessions, +33% vs 11-18); full 179-URL gate sweep all green (0 non-200, 0 h1≠1, 0 invalid JSON-LD, 0 canonical≠self, Article 167 / FAQPage 150, 0 imgs without alt, 90/90 money pages disclosed, 0 money pages with AdSense loader); audit flag set identical at 68; CI green, nothing unpushed. Report finalized: **GO**.
+- **Audit-coverage defect found and fixed:** the Nov-18 evening wave's 5 articles were never added to `adsense-audit/data/inventory.json`, so the "174/174 all green" sweep had been silently excluding 5 live pages for 9 days while health passed on a `>=170` URL floor. All 5 gated live (green) and added (inventory 179); `crawl.py` now compares key sets against the live sitemap and exits 2 on drift; `health_check.py` records `sweep_coverage` and its verdict depends on set-equality.
 - **T-001 + T-002 closed (commit ccbdb6e5, CI run 46103766368 green, live-verified cache-busted):** ccf-calculator body prose 977 → **1,912** words, rates-fees 1,035 → **1,769** (article-content only; live words_main 2,586 / 2,409; Article schema wordCount 1,896 / 1,733). All additions grounded and machine-verified (21 arithmetic checks); ccf worked examples cross-checked against the live calculator headlessly. **Structural defect fixed en route:** rates-fees shipped 4 `<ContentImage>` JSX remnants as unknown HTML elements — its 4 inline images had been invisible to every visitor since the Next.js→Hugo migration. Body converted to markdown (23 H3s now in the TOC); 4 house-style plates regenerated (nano-banana-2-1, vision-QA PASS, 32–55 KB) and rendering live. Gates: `npm run verify` green, audit flag set identical at 68, 40+53 internal links / 11+19 anchors resolve, FAQPage JSON-LD parses (5 + 6 Q&As), mobile 390 px no table overflow. `updated: 2026-11-27` on both.
 - Discovered (not fixed, logged as T-008): site-wide FAQPage JSON-LD wraps every question/answer in literal quotes (149 pages) — pre-existing, out of scope for this commit.
 
@@ -18,16 +20,19 @@
 - FINAL-GO-NOGO.md drafted: GO verdict, evidence-complete, submission date-gated
 
 ## Next actions
-1. Nov 21+: submission-day checklist (§5 of FINAL-GO-NOGO.md) → Edgar requests re-review (window Nov 21–28)
-2. Weekly: rerun adsense-audit/health_check.py while waiting (next ~Nov 25 if submission slips)
-3. T-005: Associates baseline — needs Edgar's dashboard access method
-4. Post-submission: capture Google's decision (M-005); revenue tracking begins (M-006)
+1. **Edgar: AdSense console → Sites → Request review, by Nov 28.** Then record the date here (AC-006).
+2. T-008: FAQPage JSON-LD quote-wrapping fix (149 pages) — own commit with a programmatic gate, after submission
+3. T-003: recheck zero-traffic pages in Rybbit; add inbounds only if still 0
+4. Weekly: rerun adsense-audit/health_check.py while waiting (next ~Dec 4; now fails on sweep-coverage drift)
+5. T-005: Associates baseline — needs Edgar's dashboard access method
+6. Post-submission: capture Google's decision (M-005); revenue tracking begins (M-006)
 
 ## Blockers / decisions needed
-- Contract parameters still unconfirmed by Edgar: ≥$25 revenue number (AC-008); submission window Nov 21–28
+- Contract parameters still unconfirmed by Edgar: ≥$25 revenue number (AC-008)
 - T-005: Associates dashboard access method for baseline
+- Image backend after Magica shuts down Dec 1 (Spiral migration) — owner decision; only blocks new image batches
 
-## Health snapshot (2026-11-18)
-- 174 URLs live, all gates green; 35/35 redirects correct; CI green (run 44448107342); sitemap 174
-- Rybbit 7d: 1,201 sessions (+11% vs 11/07 artifact's 1,082)
+## Health snapshot (2026-11-27)
+- 179 URLs live, all gates green on a 179/179 sweep; 35/35 redirects correct; CI green (46103766368, e9d794eb); sitemap 179
+- Rybbit 7d: 1,596 sessions (+33% vs 11/18 artifact's 1,201)
 - Traffic quality note: Rybbit bounce/dwell artifactually pessimistic vs GA4 (SQ-068)

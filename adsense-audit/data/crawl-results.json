@@ -249,12 +249,12 @@
   "canonical": "https://utilityexplained.com/blog/",
   "h1_count": 1,
   "h1": "Blog",
-  "h2_count": 146,
+  "h2_count": 151,
   "h3_count": 11,
-  "words_main": 6261,
-  "imgs": 144,
+  "words_main": 6488,
+  "imgs": 149,
   "imgs_no_alt": 0,
-  "internal_links": 176,
+  "internal_links": 181,
   "external_links": 0,
   "ext_domains": [],
   "amazon_links": 0,
@@ -264,13 +264,13 @@
   "tables": 0,
   "iframes": 0,
   "og_image": true,
-  "date_published": "2026-10-30T00:00:00+00:00",
+  "date_published": "2026-11-18T00:00:00+00:00",
   "date_modified": "",
   "has_faq_schema": false,
   "has_affiliate_disclosure": false,
   "adsense": true,
   "word_repeat_top": null,
-  "html_bytes": 140821
+  "html_bytes": 144952
  },
  "/categories/": {
   "http": 200,
@@ -298,7 +298,7 @@
   "tables": 0,
   "iframes": 0,
   "og_image": true,
-  "date_published": "2026-10-30T00:00:00+00:00",
+  "date_published": "2026-11-18T00:00:00+00:00",
   "date_modified": "",
   "has_faq_schema": false,
   "has_affiliate_disclosure": false,
@@ -319,10 +319,10 @@
   "h1": "Understand Every Line on Your Utility Bill",
   "h2_count": 5,
   "h3_count": 9,
-  "words_main": 666,
+  "words_main": 624,
   "imgs": 6,
   "imgs_no_alt": 0,
-  "internal_links": 39,
+  "internal_links": 43,
   "external_links": 0,
   "ext_domains": [],
   "amazon_links": 0,
@@ -339,7 +339,7 @@
   "has_affiliate_disclosure": false,
   "adsense": true,
   "word_repeat_top": null,
-  "html_bytes": 42059
+  "html_bytes": 41581
  },
  "/blog/best-door-draft-stoppers/": {
   "http": 200,
@@ -354,7 +354,7 @@
   "h1": "Best Door Draft Stoppers: What Actually Works (Tested Types, Honest Picks)",
   "h2_count": 13,
   "h3_count": 14,
-  "words_main": 3565,
+  "words_main": 3556,
   "imgs": 8,
   "imgs_no_alt": 0,
   "internal_links": 41,
@@ -377,7 +377,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 59812
+  "html_bytes": 59712
  },
  "/blog/furnace-smells-like-burning/": {
   "http": 200,
@@ -392,7 +392,7 @@
   "h1": "Furnace Smells Like Burning When You Turn It On: Dust or Danger?",
   "h2_count": 12,
   "h3_count": 17,
-  "words_main": 2884,
+  "words_main": 2885,
   "imgs": 8,
   "imgs_no_alt": 0,
   "internal_links": 43,
@@ -418,7 +418,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 52757
+  "html_bytes": 52671
  },
  "/blog/heat-pump-covered-in-ice-normal-or-problem/": {
   "http": 200,
@@ -436,7 +436,7 @@
   "words_main": 3328,
   "imgs": 7,
   "imgs_no_alt": 0,
-  "internal_links": 44,
+  "internal_links": 45,
   "external_links": 4,
   "ext_domains": [
    "bsesc.energy.gov",
@@ -459,7 +459,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 57167
+  "html_bytes": 57113
  },
  "/blog/category/heating-cooling/": {
   "http": 200,
@@ -472,12 +472,12 @@
   "canonical": "https://utilityexplained.com/blog/category/heating-cooling/",
   "h1_count": 1,
   "h1": "Heating & Cooling",
-  "h2_count": 36,
+  "h2_count": 38,
   "h3_count": 3,
-  "words_main": 1544,
-  "imgs": 36,
+  "words_main": 1634,
+  "imgs": 38,
   "imgs_no_alt": 0,
-  "internal_links": 67,
+  "internal_links": 69,
   "external_links": 0,
   "ext_domains": [],
   "amazon_links": 0,
@@ -487,13 +487,13 @@
   "tables": 0,
   "iframes": 0,
   "og_image": true,
-  "date_published": "2026-10-29T00:00:00+00:00",
+  "date_published": "2026-11-18T00:00:00+00:00",
   "date_modified": "",
   "has_faq_schema": false,
   "has_affiliate_disclosure": false,
   "adsense": true,
   "word_repeat_top": null,
-  "html_bytes": 50880
+  "html_bytes": 52505
  },
  "/blog/why-does-my-furnace-keep-turning-on-and-off/": {
   "http": 200,
@@ -508,7 +508,7 @@
   "h1": "Why Does My Furnace Keep Turning On and Off? (Short Cycling)",
   "h2_count": 15,
   "h3_count": 13,
-  "words_main": 3336,
+  "words_main": 3327,
   "imgs": 9,
   "imgs_no_alt": 0,
   "internal_links": 44,
@@ -531,7 +531,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 58830
+  "html_bytes": 58730
  },
  "/blog/winter-heating-bill-forecast-2026-2027/": {
   "http": 200,
@@ -626,7 +626,7 @@
   "h1": "Christmas Lights Electricity Cost: LED vs Incandescent, With the Math",
   "h2_count": 12,
   "h3_count": 14,
-  "words_main": 3336,
+  "words_main": 3338,
   "imgs": 9,
   "imgs_no_alt": 0,
   "internal_links": 43,
@@ -651,7 +651,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 60764
+  "html_bytes": 60717
  },
  "/blog/category/electricity/": {
   "http": 200,
@@ -664,12 +664,12 @@
   "canonical": "https://utilityexplained.com/blog/category/electricity/",
   "h1_count": 1,
   "h1": "Electricity",
-  "h2_count": 31,
+  "h2_count": 33,
   "h3_count": 3,
-  "words_main": 1296,
-  "imgs": 31,
+  "words_main": 1386,
+  "imgs": 33,
   "imgs_no_alt": 0,
-  "internal_links": 62,
+  "internal_links": 64,
   "external_links": 0,
   "ext_domains": [],
   "amazon_links": 0,
@@ -679,13 +679,13 @@
   "tables": 0,
   "iframes": 0,
   "og_image": true,
-  "date_published": "2026-10-28T00:00:00+00:00",
+  "date_published": "2026-11-18T00:00:00+00:00",
   "date_modified": "",
   "has_faq_schema": false,
   "has_affiliate_disclosure": false,
   "adsense": true,
   "word_repeat_top": null,
-  "html_bytes": 46624
+  "html_bytes": 48295
  },
  "/blog/heat-tape-vs-pipe-insulation/": {
   "http": 200,
@@ -700,7 +700,7 @@
   "h1": "Heat Tape vs Pipe Insulation: Which One Actually Prevents Frozen Pipes?",
   "h2_count": 12,
   "h3_count": 13,
-  "words_main": 3368,
+  "words_main": 3371,
   "imgs": 8,
   "imgs_no_alt": 0,
   "internal_links": 39,
@@ -726,7 +726,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 58992
+  "html_bytes": 58961
  },
  "/blog/cheaper-to-heat-one-room-vs-whole-house/": {
   "http": 200,
@@ -741,10 +741,10 @@
   "h1": "Is It Cheaper to Heat One Room Instead of the Whole House?",
   "h2_count": 12,
   "h3_count": 13,
-  "words_main": 3072,
+  "words_main": 3103,
   "imgs": 8,
   "imgs_no_alt": 0,
-  "internal_links": 45,
+  "internal_links": 46,
   "external_links": 6,
   "ext_domains": [
    "web.archive.org",
@@ -766,7 +766,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 56447
+  "html_bytes": 56680
  },
  "/blog/category/water/": {
   "http": 200,
@@ -779,12 +779,12 @@
   "canonical": "https://utilityexplained.com/blog/category/water/",
   "h1_count": 1,
   "h1": "Water",
-  "h2_count": 34,
+  "h2_count": 35,
   "h3_count": 3,
-  "words_main": 1451,
-  "imgs": 34,
+  "words_main": 1498,
+  "imgs": 35,
   "imgs_no_alt": 0,
-  "internal_links": 65,
+  "internal_links": 66,
   "external_links": 0,
   "ext_domains": [],
   "amazon_links": 0,
@@ -794,13 +794,13 @@
   "tables": 0,
   "iframes": 0,
   "og_image": true,
-  "date_published": "2026-10-28T00:00:00+00:00",
+  "date_published": "2026-11-18T00:00:00+00:00",
   "date_modified": "",
   "has_faq_schema": false,
   "has_affiliate_disclosure": false,
   "adsense": true,
   "word_repeat_top": null,
-  "html_bytes": 49009
+  "html_bytes": 49844
  },
  "/blog/what-temperature-thermostat-winter/": {
   "http": 200,
@@ -815,7 +815,7 @@
   "h1": "What Temperature Should You Set Your Thermostat at in Winter?",
   "h2_count": 11,
   "h3_count": 15,
-  "words_main": 3216,
+  "words_main": 3207,
   "imgs": 8,
   "imgs_no_alt": 0,
   "internal_links": 45,
@@ -843,7 +843,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 57619
+  "html_bytes": 57519
  },
  "/calculators/": {
   "http": 200,
@@ -929,7 +929,7 @@
   "h1": "Why Is My Electric Bill So High in January? 6 Winter-Only Causes",
   "h2_count": 10,
   "h3_count": 11,
-  "words_main": 2341,
+  "words_main": 2291,
   "imgs": 8,
   "imgs_no_alt": 0,
   "internal_links": 39,
@@ -953,7 +953,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 49918
+  "html_bytes": 49412
  },
  "/blog/does-closing-vents-save-money/": {
   "http": 200,
@@ -1004,7 +1004,7 @@
   "h1": "Electric Baseboard Heater Cost to Run (Per Month)",
   "h2_count": 10,
   "h3_count": 13,
-  "words_main": 3685,
+  "words_main": 3673,
   "imgs": 8,
   "imgs_no_alt": 0,
   "internal_links": 47,
@@ -1032,7 +1032,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 59179
+  "html_bytes": 59080
  },
  "/blog/how-much-does-it-cost-to-run-a-furnace/": {
   "http": 200,
@@ -1085,7 +1085,7 @@
   "h1": "How to Keep Pipes From Freezing (Without Heat)",
   "h2_count": 7,
   "h3_count": 16,
-  "words_main": 3184,
+  "words_main": 3191,
   "imgs": 13,
   "imgs_no_alt": 0,
   "internal_links": 42,
@@ -1108,7 +1108,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 59274
+  "html_bytes": 59273
  },
  "/blog/why-is-my-furnace-running-constantly/": {
   "http": 200,
@@ -1161,7 +1161,7 @@
   "h1": "Water Meter Box Full of Water: When It's Normal, When It's a Leak, Who to Call",
   "h2_count": 10,
   "h3_count": 13,
-  "words_main": 2775,
+  "words_main": 2781,
   "imgs": 9,
   "imgs_no_alt": 0,
   "internal_links": 41,
@@ -1187,7 +1187,7 @@
   "has_affiliate_disclosure": true,
   "adsense": true,
   "word_repeat_top": null,
-  "html_bytes": 51403
+  "html_bytes": 51388
  },
  "/blog/water-bill-leak-adjustment-how-to-get-credit/": {
   "http": 200,
@@ -1202,7 +1202,7 @@
   "h1": "Water Bill Leak Adjustment: How to Get Credit After a Leak (With Letter Template)",
   "h2_count": 11,
   "h3_count": 13,
-  "words_main": 3346,
+  "words_main": 3389,
   "imgs": 12,
   "imgs_no_alt": 0,
   "internal_links": 46,
@@ -1229,7 +1229,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 63932
+  "html_bytes": 64181
  },
  "/blog/who-responsible-water-leak-before-after-meter/": {
   "http": 200,
@@ -1244,10 +1244,10 @@
   "h1": "Who's Responsible for a Water Leak: Before or After the Meter?",
   "h2_count": 10,
   "h3_count": 13,
-  "words_main": 2962,
+  "words_main": 2987,
   "imgs": 11,
   "imgs_no_alt": 0,
-  "internal_links": 39,
+  "internal_links": 40,
   "external_links": 7,
   "ext_domains": [
    "home-water-works.org",
@@ -1273,7 +1273,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 56874
+  "html_bytes": 57143
  },
  "/blog/space-heater-running-cost/": {
   "http": 200,
@@ -1288,10 +1288,10 @@
   "h1": "Space Heater Running Cost: The Per-Hour Math (2026 Rates)",
   "h2_count": 11,
   "h3_count": 13,
-  "words_main": 2830,
+  "words_main": 2864,
   "imgs": 10,
   "imgs_no_alt": 0,
-  "internal_links": 42,
+  "internal_links": 43,
   "external_links": 6,
   "ext_domains": [
    "web.archive.org",
@@ -1314,7 +1314,7 @@
   "has_affiliate_disclosure": true,
   "adsense": true,
   "word_repeat_top": null,
-  "html_bytes": 52682
+  "html_bytes": 52933
  },
  "/blog/how-much-does-dripping-faucet-add-to-water-bill/": {
   "http": 200,
@@ -1329,7 +1329,7 @@
   "h1": "How Much Does a Dripping Faucet Add to Your Water Bill?",
   "h2_count": 10,
   "h3_count": 15,
-  "words_main": 2572,
+  "words_main": 2576,
   "imgs": 8,
   "imgs_no_alt": 0,
   "internal_links": 48,
@@ -1354,7 +1354,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 51748
+  "html_bytes": 51742
  },
  "/blog/how-much-does-it-cost-to-run-a-window-or-portable-ac/": {
   "http": 200,
@@ -1433,7 +1433,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 53488
+  "html_bytes": 53535
  },
  "/blog/why-is-my-heating-bill-so-high/": {
   "http": 200,
@@ -1488,7 +1488,7 @@
   "h1": "Why Is My Sewer Bill Higher Than My Water Bill?",
   "h2_count": 10,
   "h3_count": 16,
-  "words_main": 2325,
+  "words_main": 2339,
   "imgs": 8,
   "imgs_no_alt": 0,
   "internal_links": 46,
@@ -1514,7 +1514,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 50469
+  "html_bytes": 50515
  },
  "/blog/are-water-heater-blankets-worth-it/": {
   "http": 200,
@@ -1572,7 +1572,7 @@
   "h1": "Best Dual-Flush Conversion Kits (and the Toilets They Actually Fit)",
   "h2_count": 10,
   "h3_count": 11,
-  "words_main": 2726,
+  "words_main": 2730,
   "imgs": 10,
   "imgs_no_alt": 0,
   "internal_links": 40,
@@ -1597,7 +1597,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 53367
+  "html_bytes": 53361
  },
  "/blog/best-faucet-aerators/": {
   "http": 200,
@@ -1612,7 +1612,7 @@
   "h1": "Best Faucet Aerators for Cutting Your Water Bill",
   "h2_count": 10,
   "h3_count": 11,
-  "words_main": 3003,
+  "words_main": 3011,
   "imgs": 10,
   "imgs_no_alt": 0,
   "internal_links": 40,
@@ -1638,7 +1638,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 55484
+  "html_bytes": 55533
  },
  "/blog/best-low-flow-showerheads/": {
   "http": 200,
@@ -1653,7 +1653,7 @@
   "h1": "Best Low-Flow Showerheads That Still Feel High-Pressure",
   "h2_count": 11,
   "h3_count": 11,
-  "words_main": 2839,
+  "words_main": 2847,
   "imgs": 10,
   "imgs_no_alt": 0,
   "internal_links": 40,
@@ -1678,7 +1678,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 55496
+  "html_bytes": 55545
  },
  "/blog/best-merv-11-furnace-filters/": {
   "http": 200,
@@ -1693,10 +1693,10 @@
   "h1": "Best MERV 11 Furnace Filters: Value 6-Packs Compared Honestly",
   "h2_count": 10,
   "h3_count": 13,
-  "words_main": 2857,
+  "words_main": 2845,
   "imgs": 10,
   "imgs_no_alt": 0,
-  "internal_links": 41,
+  "internal_links": 42,
   "external_links": 5,
   "ext_domains": [
    "www.amazon.com",
@@ -1718,7 +1718,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 55790
+  "html_bytes": 55647
  },
  "/blog/best-outdoor-faucet-covers/": {
   "http": 200,
@@ -1733,7 +1733,7 @@
   "h1": "Best Outdoor Faucet Covers (and Why a $7 Cover Beats a Burst Pipe)",
   "h2_count": 9,
   "h3_count": 11,
-  "words_main": 2851,
+  "words_main": 2854,
   "imgs": 10,
   "imgs_no_alt": 0,
   "internal_links": 40,
@@ -1759,7 +1759,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 54993
+  "html_bytes": 54962
  },
  "/blog/best-sump-pump-battery-backup/": {
   "http": 200,
@@ -1774,7 +1774,7 @@
   "h1": "Best Sump Pump Battery Backup: What Runtime Actually Buys You",
   "h2_count": 12,
   "h3_count": 12,
-  "words_main": 2982,
+  "words_main": 2985,
   "imgs": 10,
   "imgs_no_alt": 0,
   "internal_links": 41,
@@ -1800,7 +1800,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 55894
+  "html_bytes": 55863
  },
  "/blog/best-thermal-camera-home-energy-audit/": {
   "http": 200,
@@ -1840,7 +1840,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 53985
+  "html_bytes": 54032
  },
  "/blog/do-smart-sprinkler-controllers-save-water/": {
   "http": 200,
@@ -1855,7 +1855,7 @@
   "h1": "Do Smart Sprinkler Controllers Actually Save Water? The Honest Answer",
   "h2_count": 10,
   "h3_count": 13,
-  "words_main": 3321,
+  "words_main": 3329,
   "imgs": 10,
   "imgs_no_alt": 0,
   "internal_links": 40,
@@ -1880,7 +1880,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 59064
+  "html_bytes": 59136
  },
  "/blog/electric-blanket-vs-space-heater-cost/": {
   "http": 200,
@@ -2010,7 +2010,7 @@
   "h1": "Tankless vs Tank Water Heater: What You Will Actually Save",
   "h2_count": 10,
   "h3_count": 12,
-  "words_main": 2962,
+  "words_main": 2965,
   "imgs": 9,
   "imgs_no_alt": 0,
   "internal_links": 41,
@@ -2038,7 +2038,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 54880
+  "html_bytes": 54849
  },
  "/blog/best-home-energy-monitor-2026/": {
   "http": 200,
@@ -2096,7 +2096,7 @@
   "h1": "Flume vs Moen Flo vs Phyn: Smart Water Monitors Compared Honestly",
   "h2_count": 9,
   "h3_count": 14,
-  "words_main": 2476,
+  "words_main": 2475,
   "imgs": 12,
   "imgs_no_alt": 0,
   "internal_links": 40,
@@ -2123,7 +2123,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 54272
+  "html_bytes": 54247
  },
  "/blog/kill-a-watt-alternatives/": {
   "http": 200,
@@ -2223,7 +2223,7 @@
   "h1": "Smart Thermostats on Time-of-Use Plans: Where the Savings Actually Come From",
   "h2_count": 8,
   "h3_count": 11,
-  "words_main": 2168,
+  "words_main": 2153,
   "imgs": 11,
   "imgs_no_alt": 0,
   "internal_links": 44,
@@ -2250,7 +2250,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 51684
+  "html_bytes": 51578
  },
  "/blog/where-to-place-water-leak-sensors/": {
   "http": 200,
@@ -2265,7 +2265,7 @@
   "h1": "Where to Place Water Leak Sensors: 6 Spots That Matter (and 2 That Don't)",
   "h2_count": 10,
   "h3_count": 17,
-  "words_main": 2347,
+  "words_main": 2355,
   "imgs": 10,
   "imgs_no_alt": 0,
   "internal_links": 41,
@@ -2290,7 +2290,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 50803
+  "html_bytes": 50875
  },
  "/blog/do-dehumidifiers-help-cooling-costs/": {
   "http": 200,
@@ -2305,7 +2305,7 @@
   "h1": "Do Dehumidifiers Help With Cooling Costs? The Climate-Dependent Answer",
   "h2_count": 9,
   "h3_count": 12,
-  "words_main": 2982,
+  "words_main": 2970,
   "imgs": 7,
   "imgs_no_alt": 0,
   "internal_links": 43,
@@ -2331,7 +2331,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 53000
+  "html_bytes": 52857
  },
  "/blog/do-window-insulation-kits-pay-off/": {
   "http": 200,
@@ -2346,7 +2346,7 @@
   "h1": "Do Window Insulation Kits Pay Off in One Winter?",
   "h2_count": 8,
   "h3_count": 11,
-  "words_main": 2209,
+  "words_main": 2194,
   "imgs": 6,
   "imgs_no_alt": 0,
   "internal_links": 41,
@@ -2371,7 +2371,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 46734
+  "html_bytes": 46592
  },
  "/blog/emporia-vue-3-vs-sense-comparison/": {
   "http": 200,
@@ -2427,10 +2427,10 @@
   "h1": "How Many Watts Does a Refrigerator Use? (and How to Measure Yours Exactly)",
   "h2_count": 10,
   "h3_count": 11,
-  "words_main": 3001,
+  "words_main": 3020,
   "imgs": 7,
   "imgs_no_alt": 0,
-  "internal_links": 45,
+  "internal_links": 46,
   "external_links": 8,
   "ext_domains": [
    "solarpoweredproject.com",
@@ -2455,7 +2455,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 54983
+  "html_bytes": 55124
  },
  "/blog/smart-plug-energy-monitoring-which-measures-usage/": {
   "http": 200,
@@ -2589,7 +2589,7 @@
   "h1": "Do Thermal Curtains Really Work? The Honest Math",
   "h2_count": 11,
   "h3_count": 14,
-  "words_main": 2898,
+  "words_main": 2886,
   "imgs": 11,
   "imgs_no_alt": 0,
   "internal_links": 43,
@@ -2614,7 +2614,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 54846
+  "html_bytes": 54703
  },
  "/blog/electric-supplier-scams-how-to-spot/": {
   "http": 200,
@@ -2629,7 +2629,7 @@
   "h1": "Electric Supplier Scams: How to Spot and Stop Them",
   "h2_count": 10,
   "h3_count": 11,
-  "words_main": 2820,
+  "words_main": 2770,
   "imgs": 6,
   "imgs_no_alt": 0,
   "internal_links": 42,
@@ -2654,7 +2654,7 @@
   "has_affiliate_disclosure": true,
   "adsense": true,
   "word_repeat_top": null,
-  "html_bytes": 49599
+  "html_bytes": 49093
  },
  "/blog/furnace-tune-up-cost-schedule/": {
   "http": 200,
@@ -2669,7 +2669,7 @@
   "h1": "Furnace Tune-Up: What It Costs, When to Do It, and What Is Included",
   "h2_count": 11,
   "h3_count": 11,
-  "words_main": 2557,
+  "words_main": 2584,
   "imgs": 6,
   "imgs_no_alt": 0,
   "internal_links": 41,
@@ -2696,7 +2696,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 50479
+  "html_bytes": 50651
  },
  "/blog/category/gas/": {
   "http": 200,
@@ -2745,10 +2745,10 @@
   "h1": "Gas Leak Signs: What to Do First (and What a Leak Does to Your Bill)",
   "h2_count": 10,
   "h3_count": 11,
-  "words_main": 2444,
+  "words_main": 2464,
   "imgs": 6,
   "imgs_no_alt": 0,
-  "internal_links": 39,
+  "internal_links": 40,
   "external_links": 4,
   "ext_domains": [
    "www.aga.org",
@@ -2771,7 +2771,7 @@
   "has_affiliate_disclosure": true,
   "adsense": true,
   "word_repeat_top": null,
-  "html_bytes": 46446
+  "html_bytes": 46605
  },
  "/blog/how-many-kwh-does-a-house-use-per-day/": {
   "http": 200,
@@ -2786,10 +2786,10 @@
   "h1": "How Many kWh Does a House Use per Day? Averages by Home Size",
   "h2_count": 9,
   "h3_count": 11,
-  "words_main": 1928,
+  "words_main": 1966,
   "imgs": 6,
   "imgs_no_alt": 0,
-  "internal_links": 47,
+  "internal_links": 48,
   "external_links": 5,
   "ext_domains": [
    "solarpoweredproject.com",
@@ -2810,7 +2810,7 @@
   "has_affiliate_disclosure": true,
   "adsense": true,
   "word_repeat_top": null,
-  "html_bytes": 43756
+  "html_bytes": 44044
  },
  "/blog/how-to-find-and-seal-drafts-in-your-home/": {
   "http": 200,
@@ -2825,7 +2825,7 @@
   "h1": "How to Find and Seal Drafts in Your Home",
   "h2_count": 11,
   "h3_count": 21,
-  "words_main": 3218,
+  "words_main": 3206,
   "imgs": 12,
   "imgs_no_alt": 0,
   "internal_links": 41,
@@ -2851,7 +2851,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 57539
+  "html_bytes": 57396
  },
  "/lower-your-bills/": {
   "http": 200,
@@ -2901,7 +2901,7 @@
   "h1": "Point Sensor or Whole-Home Shutoff? When to Upgrade",
   "h2_count": 11,
   "h3_count": 11,
-  "words_main": 3190,
+  "words_main": 3198,
   "imgs": 12,
   "imgs_no_alt": 0,
   "internal_links": 45,
@@ -2926,7 +2926,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 59816
+  "html_bytes": 59888
  },
  "/blog/stormwater-fee-explained/": {
   "http": 200,
@@ -2941,7 +2941,7 @@
   "h1": "Stormwater Fee on Your Utility Bill, Explained",
   "h2_count": 10,
   "h3_count": 11,
-  "words_main": 1899,
+  "words_main": 1907,
   "imgs": 6,
   "imgs_no_alt": 0,
   "internal_links": 43,
@@ -2969,7 +2969,7 @@
   "has_affiliate_disclosure": true,
   "adsense": true,
   "word_repeat_top": null,
-  "html_bytes": 43790
+  "html_bytes": 43862
  },
  "/blog/what-merv-rating-do-i-need/": {
   "http": 200,
@@ -2984,7 +2984,7 @@
   "h1": "What MERV Rating Do I Need? (And What Costs More)",
   "h2_count": 11,
   "h3_count": 11,
-  "words_main": 2796,
+  "words_main": 2781,
   "imgs": 11,
   "imgs_no_alt": 0,
   "internal_links": 41,
@@ -3010,7 +3010,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 54517
+  "html_bytes": 54375
  },
  "/blog/ccf-calculator/": {
   "http": 200,
@@ -3023,9 +3023,9 @@
   "canonical": "https://utilityexplained.com/blog/ccf-calculator/",
   "h1_count": 1,
   "h1": "CCF Calculator: Water Bill Units to Gallons + Dollars",
-  "h2_count": 8,
-  "h3_count": 11,
-  "words_main": 1524,
+  "h2_count": 10,
+  "h3_count": 14,
+  "words_main": 2586,
   "imgs": 7,
   "imgs_no_alt": 0,
   "internal_links": 40,
@@ -3040,16 +3040,16 @@
    "BreadcrumbList",
    "FAQPage"
   ],
-  "tables": 1,
+  "tables": 3,
   "iframes": 0,
   "og_image": true,
   "date_published": "2026-08-28T00:00:00+00:00",
-  "date_modified": "2026-11-07T00:00:00+00:00",
+  "date_modified": "2026-11-27T00:00:00+00:00",
   "has_faq_schema": true,
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 43094
+  "html_bytes": 50448
  },
  "/blog/what-time-is-electricity-cheapest/": {
   "http": 200,
@@ -3064,7 +3064,7 @@
   "h1": "What Time Is Electricity Cheapest? (By Rate Plan)",
   "h2_count": 8,
   "h3_count": 11,
-  "words_main": 1857,
+  "words_main": 1858,
   "imgs": 9,
   "imgs_no_alt": 0,
   "internal_links": 36,
@@ -3088,7 +3088,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 45852
+  "html_bytes": 45797
  },
  "/blog/which-rate-plan-is-right-for-me/": {
   "http": 200,
@@ -3103,7 +3103,7 @@
   "h1": "Which Rate Plan Is Right: Fixed vs Variable vs TOU",
   "h2_count": 11,
   "h3_count": 11,
-  "words_main": 1981,
+  "words_main": 1983,
   "imgs": 8,
   "imgs_no_alt": 0,
   "internal_links": 46,
@@ -3128,7 +3128,7 @@
   "has_affiliate_disclosure": true,
   "adsense": true,
   "word_repeat_top": null,
-  "html_bytes": 45763
+  "html_bytes": 45716
  },
  "/blog/can-utility-shut-off-service/": {
   "http": 200,
@@ -3673,10 +3673,10 @@
   "h1": "Best Energy Efficient Space Heater: The Honest Answer",
   "h2_count": 14,
   "h3_count": 11,
-  "words_main": 2646,
+  "words_main": 2686,
   "imgs": 8,
   "imgs_no_alt": 0,
-  "internal_links": 39,
+  "internal_links": 40,
   "external_links": 11,
   "ext_domains": [
    "energystar.my.site.com",
@@ -3704,7 +3704,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 54288
+  "html_bytes": 54556
  },
  "/blog/check-energy-leaks-home-diy/": {
   "http": 200,
@@ -3719,7 +3719,7 @@
   "h1": "DIY Home Energy Audit: Start Your Own Assessment",
   "h2_count": 11,
   "h3_count": 11,
-  "words_main": 2442,
+  "words_main": 2430,
   "imgs": 7,
   "imgs_no_alt": 0,
   "internal_links": 39,
@@ -3747,7 +3747,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 51556
+  "html_bytes": 51413
  },
  "/blog/heat-pump-vs-gas-furnace-savings/": {
   "http": 200,
@@ -3811,7 +3811,7 @@
   "h1": "How to Lower Your Water Bill: Fixes Ranked by Cost",
   "h2_count": 7,
   "h3_count": 16,
-  "words_main": 2441,
+  "words_main": 2447,
   "imgs": 7,
   "imgs_no_alt": 0,
   "internal_links": 43,
@@ -3836,7 +3836,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 52057
+  "html_bytes": 52042
  },
  "/blog/best-smart-plugs-standby-power/": {
   "http": 200,
@@ -3892,7 +3892,7 @@
   "h1": "How to Review a Demand Charge on an Electricity Bill",
   "h2_count": 7,
   "h3_count": 12,
-  "words_main": 1913,
+  "words_main": 1915,
   "imgs": 9,
   "imgs_no_alt": 0,
   "internal_links": 44,
@@ -3919,7 +3919,7 @@
   "has_affiliate_disclosure": true,
   "adsense": true,
   "word_repeat_top": null,
-  "html_bytes": 45027
+  "html_bytes": 44980
  },
  "/blog/whole-house-generator-vs-portable-cost/": {
   "http": 200,
@@ -3934,7 +3934,7 @@
   "h1": "Whole House Generator vs Portable: True Cost",
   "h2_count": 12,
   "h3_count": 11,
-  "words_main": 2794,
+  "words_main": 2790,
   "imgs": 7,
   "imgs_no_alt": 0,
   "internal_links": 37,
@@ -3966,7 +3966,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 57352
+  "html_bytes": 57349
  },
  "/blog/average-utility-bills-by-state-2026/": {
   "http": 200,
@@ -4005,7 +4005,7 @@
   "has_affiliate_disclosure": true,
   "adsense": true,
   "word_repeat_top": null,
-  "html_bytes": 61282
+  "html_bytes": 61362
  },
  "/blog/delivery-charge-vs-supply-charge-utility-bill/": {
   "http": 200,
@@ -4354,7 +4354,7 @@
   "h1": "How to Review a Utility Budget-Billing Plan",
   "h2_count": 9,
   "h3_count": 14,
-  "words_main": 1790,
+  "words_main": 1786,
   "imgs": 5,
   "imgs_no_alt": 0,
   "internal_links": 38,
@@ -4380,7 +4380,7 @@
   "has_affiliate_disclosure": true,
   "adsense": true,
   "word_repeat_top": null,
-  "html_bytes": 43610
+  "html_bytes": 43607
  },
  "/blog/utility-deposit-explained/": {
   "http": 200,
@@ -4679,7 +4679,7 @@
   "h1": "What to Do When an AC Starts and Stops Frequently",
   "h2_count": 8,
   "h3_count": 14,
-  "words_main": 1852,
+  "words_main": 1837,
   "imgs": 7,
   "imgs_no_alt": 0,
   "internal_links": 40,
@@ -4703,7 +4703,7 @@
   "has_affiliate_disclosure": true,
   "adsense": true,
   "word_repeat_top": null,
-  "html_bytes": 44195
+  "html_bytes": 44089
  },
  "/blog/how-to-read-gas-meter/": {
   "http": 200,
@@ -4757,7 +4757,7 @@
   "h1": "How to Review a Drought-Related Charge on a Water Bill",
   "h2_count": 8,
   "h3_count": 13,
-  "words_main": 1882,
+  "words_main": 1886,
   "imgs": 7,
   "imgs_no_alt": 0,
   "internal_links": 35,
@@ -4784,7 +4784,7 @@
   "has_affiliate_disclosure": true,
   "adsense": true,
   "word_repeat_top": null,
-  "html_bytes": 43345
+  "html_bytes": 43339
  },
  "/blog/mcf-vs-ccf-vs-therms-on-gas-bill/": {
   "http": 200,
@@ -5038,7 +5038,7 @@
   "h1": "Fixed vs. Variable Utility Rates: Which to Pick",
   "h2_count": 9,
   "h3_count": 12,
-  "words_main": 1997,
+  "words_main": 1998,
   "imgs": 6,
   "imgs_no_alt": 0,
   "internal_links": 35,
@@ -5065,7 +5065,7 @@
   "has_affiliate_disclosure": true,
   "adsense": true,
   "word_repeat_top": null,
-  "html_bytes": 43943
+  "html_bytes": 43888
  },
  "/blog/apartment-utilities-cost/": {
   "http": 200,
@@ -5161,7 +5161,7 @@
   "h1": "How to Review a Time-of-Use Electricity Plan",
   "h2_count": 9,
   "h3_count": 14,
-  "words_main": 2401,
+  "words_main": 2403,
   "imgs": 12,
   "imgs_no_alt": 0,
   "internal_links": 44,
@@ -5185,7 +5185,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 51714
+  "html_bytes": 51667
  },
  "/blog/how-to-lower-utility-bills/": {
   "http": 200,
@@ -5364,9 +5364,9 @@
   "h1_count": 1,
   "h1": "How Utility Rates, Fees, and Usage Work Together",
   "h2_count": 10,
-  "h3_count": 17,
-  "words_main": 1589,
-  "imgs": 6,
+  "h3_count": 23,
+  "words_main": 2409,
+  "imgs": 10,
   "imgs_no_alt": 0,
   "internal_links": 53,
   "external_links": 1,
@@ -5379,16 +5379,16 @@
    "BreadcrumbList",
    "FAQPage"
   ],
-  "tables": 0,
+  "tables": 1,
   "iframes": 0,
   "og_image": true,
   "date_published": "2026-01-15T00:00:00+00:00",
-  "date_modified": "2026-11-07T00:00:00+00:00",
+  "date_modified": "2026-11-27T00:00:00+00:00",
   "has_faq_schema": true,
   "has_affiliate_disclosure": true,
   "adsense": true,
   "word_repeat_top": null,
-  "html_bytes": 42205
+  "html_bytes": 49245
  },
  "/blog/why-did-my-utility-bill-go-up-this-month/": {
   "http": 200,
@@ -5515,7 +5515,7 @@
   "h1": "How to Calculate Water Use Per Person From Your Bill",
   "h2_count": 8,
   "h3_count": 13,
-  "words_main": 1630,
+  "words_main": 1637,
   "imgs": 7,
   "imgs_no_alt": 0,
   "internal_links": 42,
@@ -5538,7 +5538,7 @@
   "has_affiliate_disclosure": true,
   "adsense": true,
   "word_repeat_top": null,
-  "html_bytes": 42195
+  "html_bytes": 42194
  },
  "/blog/sewer-averaging-water-bill-explained/": {
   "http": 200,
@@ -5593,7 +5593,7 @@
   "h1": "Why Is My Furnace Blowing Cold Air? (And How To Fix It Now)",
   "h2_count": 11,
   "h3_count": 17,
-  "words_main": 2029,
+  "words_main": 2073,
   "imgs": 7,
   "imgs_no_alt": 0,
   "internal_links": 42,
@@ -5617,7 +5617,7 @@
   "has_affiliate_disclosure": true,
   "adsense": true,
   "word_repeat_top": null,
-  "html_bytes": 45428
+  "html_bytes": 45760
  },
  "/blog/why-is-my-water-bill-higher-in-winter/": {
   "http": 200,
@@ -5707,7 +5707,7 @@
   "h1": "How to Review Tiered Electricity Rates on Your Bill",
   "h2_count": 9,
   "h3_count": 13,
-  "words_main": 1805,
+  "words_main": 1803,
   "imgs": 9,
   "imgs_no_alt": 0,
   "internal_links": 40,
@@ -5730,7 +5730,7 @@
   "has_affiliate_disclosure": true,
   "adsense": true,
   "word_repeat_top": null,
-  "html_bytes": 43364
+  "html_bytes": 43316
  },
  "/blog/water-meter-leak-indicator-explained/": {
   "http": 200,
@@ -5902,7 +5902,7 @@
   "h1": "AFUE vs SEER vs HSPF vs COP, in Plain English",
   "h2_count": 13,
   "h3_count": 22,
-  "words_main": 2284,
+  "words_main": 2269,
   "imgs": 6,
   "imgs_no_alt": 0,
   "internal_links": 41,
@@ -5927,7 +5927,7 @@
   "has_affiliate_disclosure": true,
   "adsense": true,
   "word_repeat_top": null,
-  "html_bytes": 47958
+  "html_bytes": 47852
  },
  "/blog/aux-heat-vs-emergency-heat-meaning/": {
   "http": 200,
@@ -5978,7 +5978,7 @@
   "h1": "Duct Leak Symptoms: Uneven Rooms & the HVAC Runs All Day",
   "h2_count": 10,
   "h3_count": 11,
-  "words_main": 1703,
+  "words_main": 1697,
   "imgs": 7,
   "imgs_no_alt": 0,
   "internal_links": 41,
@@ -6002,7 +6002,7 @@
   "has_affiliate_disclosure": true,
   "adsense": true,
   "word_repeat_top": null,
-  "html_bytes": 42267
+  "html_bytes": 42141
  },
  "/blog/ductless-mini-split-vs-central-air/": {
   "http": 200,
@@ -6017,7 +6017,7 @@
   "h1": "Ductless Mini-Split vs Central Air: How to Compare Systems",
   "h2_count": 14,
   "h3_count": 13,
-  "words_main": 2695,
+  "words_main": 2680,
   "imgs": 6,
   "imgs_no_alt": 0,
   "internal_links": 37,
@@ -6051,7 +6051,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 52885
+  "html_bytes": 52743
  },
  "/blog/electric-bill-breakdown-understanding-line-items/": {
   "http": 200,
@@ -6066,7 +6066,7 @@
   "h1": "Electric Bill Breakdown: Every Charge Explained",
   "h2_count": 13,
   "h3_count": 17,
-  "words_main": 3680,
+  "words_main": 3678,
   "imgs": 9,
   "imgs_no_alt": 0,
   "internal_links": 56,
@@ -6092,7 +6092,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 61011
+  "html_bytes": 60963
  },
  "/blog/how-do-smart-meters-work/": {
   "http": 200,
@@ -6107,7 +6107,7 @@
   "h1": "How Do Smart Meters Work? (And Should You Trust Them?)",
   "h2_count": 13,
   "h3_count": 13,
-  "words_main": 2068,
+  "words_main": 2066,
   "imgs": 8,
   "imgs_no_alt": 0,
   "internal_links": 45,
@@ -6133,7 +6133,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 48277
+  "html_bytes": 48229
  },
  "/blog/how-to-lower-electric-bill-without-solar/": {
   "http": 200,
@@ -6230,7 +6230,7 @@
   "h1": "How to Read an Electric Meter (Dial & Digital Guide)",
   "h2_count": 13,
   "h3_count": 13,
-  "words_main": 2018,
+  "words_main": 2016,
   "imgs": 9,
   "imgs_no_alt": 0,
   "internal_links": 44,
@@ -6253,7 +6253,7 @@
   "has_affiliate_disclosure": true,
   "adsense": true,
   "word_repeat_top": null,
-  "html_bytes": 45077
+  "html_bytes": 45029
  },
  "/blog/how-sewer-charges-work-on-your-water-bill/": {
   "http": 200,
@@ -6268,7 +6268,7 @@
   "h1": "How to Understand Sewer Charges on Your Water Bill",
   "h2_count": 11,
   "h3_count": 20,
-  "words_main": 2563,
+  "words_main": 2571,
   "imgs": 11,
   "imgs_no_alt": 0,
   "internal_links": 39,
@@ -6295,7 +6295,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 53271
+  "html_bytes": 53320
  },
  "/blog/is-your-toilet-running-leak-test/": {
   "http": 200,
@@ -6377,7 +6377,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 50455
+  "html_bytes": 50460
  },
  "/blog/what-is-ccf-on-a-water-bill/": {
   "http": 200,
@@ -6416,7 +6416,7 @@
   "has_affiliate_disclosure": true,
   "adsense": false,
   "word_repeat_top": null,
-  "html_bytes": 46539
+  "html_bytes": 46552
  },
  "/about/": {
   "http": 200,
@@ -6643,10 +6643,10 @@
   "h1": "Electricity Explained: Rates, kWh, and Your Bill",
   "h2_count": 15,
   "h3_count": 18,
-  "words_main": 2312,
+  "words_main": 2391,
   "imgs": 2,
   "imgs_no_alt": 0,
-  "internal_links": 73,
+  "internal_links": 75,
   "external_links": 1,
   "ext_domains": [
    "solarpoweredproject.com"
@@ -6665,7 +6665,7 @@
   "has_affiliate_disclosure": false,
   "adsense": true,
   "word_repeat_top": null,
-  "html_bytes": 47202
+  "html_bytes": 48032
  },
  "/heating-cooling-explained/": {
   "http": 200,
@@ -6680,10 +6680,10 @@
   "h1": "Heating & Cooling: HVAC Systems and Costs Explained",
   "h2_count": 16,
   "h3_count": 16,
-  "words_main": 2402,
+  "words_main": 2483,
   "imgs": 1,
   "imgs_no_alt": 0,
-  "internal_links": 66,
+  "internal_links": 68,
   "external_links": 0,
   "ext_domains": [],
   "amazon_links": 0,
@@ -6700,7 +6700,7 @@
   "has_affiliate_disclosure": false,
   "adsense": true,
   "word_repeat_top": null,
-  "html_bytes": 46011
+  "html_bytes": 46786
  },
  "/methodology/": {
   "http": 200,
@@ -6750,10 +6750,10 @@
   "h1": "Natural Gas Explained: Therms, Rates, and Your Bill",
   "h2_count": 16,
   "h3_count": 16,
-  "words_main": 1420,
+  "words_main": 1436,
   "imgs": 2,
   "imgs_no_alt": 0,
-  "internal_links": 44,
+  "internal_links": 45,
   "external_links": 0,
   "ext_domains": [],
   "amazon_links": 0,
@@ -6770,7 +6770,7 @@
   "has_affiliate_disclosure": false,
   "adsense": true,
   "word_repeat_top": null,
-  "html_bytes": 36588
+  "html_bytes": 36790
  },
  "/terms/": {
   "http": 200,
@@ -6893,10 +6893,10 @@
   "h1": "Water Explained: Rates, CCF, and Your Bill",
   "h2_count": 16,
   "h3_count": 17,
-  "words_main": 2408,
+  "words_main": 2452,
   "imgs": 2,
   "imgs_no_alt": 0,
-  "internal_links": 63,
+  "internal_links": 64,
   "external_links": 0,
   "ext_domains": [],
   "amazon_links": 0,
@@ -6913,6 +6913,206 @@
   "has_affiliate_disclosure": false,
   "adsense": true,
   "word_repeat_top": null,
-  "html_bytes": 46084
+  "html_bytes": 46486
+ },
+ "/blog/chest-freezer-cost-to-run/": {
+  "http": 200,
+  "redirect": false,
+  "final_url": "https://utilityexplained.com/blog/chest-freezer-cost-to-run/",
+  "title": "How Much Does a Chest Freezer Cost to Run? (And Is an Old One Worth Replacing?)",
+  "title_len": 79,
+  "desc": "A chest freezer costs about $3.28/month to run (215 kWh/yr at 18.34\u00a2/kWh); an upright costs nearly double. Measure yours with a plug-in meter.",
+  "desc_len": 142,
+  "canonical": "https://utilityexplained.com/blog/chest-freezer-cost-to-run/",
+  "h1_count": 1,
+  "h1": "How Much Does a Chest Freezer Cost to Run? (And Is an Old One Worth Replacing?)",
+  "h2_count": 10,
+  "h3_count": 13,
+  "words_main": 2602,
+  "imgs": 8,
+  "imgs_no_alt": 0,
+  "internal_links": 43,
+  "external_links": 5,
+  "ext_domains": [
+   "www.amazon.com",
+   "www.eia.gov",
+   "www.energystar.gov"
+  ],
+  "amazon_links": 6,
+  "schema": [
+   "Article",
+   "BreadcrumbList",
+   "FAQPage"
+  ],
+  "tables": 1,
+  "iframes": 0,
+  "og_image": true,
+  "date_published": "2026-11-18T00:00:00+00:00",
+  "date_modified": "2026-11-18T00:00:00+00:00",
+  "has_faq_schema": true,
+  "has_affiliate_disclosure": true,
+  "adsense": false,
+  "word_repeat_top": null,
+  "html_bytes": 52150
+ },
+ "/blog/furnace-wont-turn-on/": {
+  "http": 200,
+  "redirect": false,
+  "final_url": "https://utilityexplained.com/blog/furnace-wont-turn-on/",
+  "title": "Furnace Won't Turn On? The Check Order That Finds Most Causes",
+  "title_len": 61,
+  "desc": "Furnace won&#39;t turn on? Work the check order: thermostat, furnace switch, breaker, filter, door switch, error code \u2014 the first three catch most no-heat",
+  "desc_len": 154,
+  "canonical": "https://utilityexplained.com/blog/furnace-wont-turn-on/",
+  "h1_count": 1,
+  "h1": "Furnace Won't Turn On? The Check Order That Finds Most Causes",
+  "h2_count": 10,
+  "h3_count": 19,
+  "words_main": 2155,
+  "imgs": 7,
+  "imgs_no_alt": 0,
+  "internal_links": 43,
+  "external_links": 3,
+  "ext_domains": [
+   "www.cpsc.gov",
+   "www.trane.com"
+  ],
+  "amazon_links": 0,
+  "schema": [
+   "Article",
+   "BreadcrumbList",
+   "FAQPage"
+  ],
+  "tables": 0,
+  "iframes": 0,
+  "og_image": true,
+  "date_published": "2026-11-18T00:00:00+00:00",
+  "date_modified": "2026-11-18T00:00:00+00:00",
+  "has_faq_schema": true,
+  "has_affiliate_disclosure": true,
+  "adsense": true,
+  "word_repeat_top": null,
+  "html_bytes": 45582
+ },
+ "/blog/pilot-light-keeps-going-out/": {
+  "http": 200,
+  "redirect": false,
+  "final_url": "https://utilityexplained.com/blog/pilot-light-keeps-going-out/",
+  "title": "Pilot Light Keeps Going Out: Causes, Safe Checks, and When to Stop Relighting",
+  "title_len": 77,
+  "desc": "Pilot light keeps going out? A flame that dies when you release the button points to the thermocouple; one that lasts days points to drafts or a dirty",
+  "desc_len": 150,
+  "canonical": "https://utilityexplained.com/blog/pilot-light-keeps-going-out/",
+  "h1_count": 1,
+  "h1": "Pilot Light Keeps Going Out: Causes, Safe Checks, and When to Stop Relighting",
+  "h2_count": 10,
+  "h3_count": 13,
+  "words_main": 2064,
+  "imgs": 7,
+  "imgs_no_alt": 0,
+  "internal_links": 42,
+  "external_links": 3,
+  "ext_domains": [
+   "www.cpsc.gov",
+   "www.hotwater.com",
+   "www.lennox.com"
+  ],
+  "amazon_links": 0,
+  "schema": [
+   "Article",
+   "BreadcrumbList",
+   "FAQPage"
+  ],
+  "tables": 0,
+  "iframes": 0,
+  "og_image": true,
+  "date_published": "2026-11-18T00:00:00+00:00",
+  "date_modified": "2026-11-18T00:00:00+00:00",
+  "has_faq_schema": true,
+  "has_affiliate_disclosure": true,
+  "adsense": true,
+  "word_repeat_top": null,
+  "html_bytes": 44677
+ },
+ "/blog/space-heater-keeps-tripping-breaker/": {
+  "http": 200,
+  "redirect": false,
+  "final_url": "https://utilityexplained.com/blog/space-heater-keeps-tripping-breaker/",
+  "title": "Space Heater Keeps Tripping the Breaker? The Arithmetic and the Answer",
+  "title_len": 70,
+  "desc": "Space heater tripping the breaker: a 1,500 W heater draws 12.5 amps \u2014 a 15-amp circuit&#39;s continuous limit before anything else plugs in. Here is what to",
+  "desc_len": 156,
+  "canonical": "https://utilityexplained.com/blog/space-heater-keeps-tripping-breaker/",
+  "h1_count": 1,
+  "h1": "Space Heater Keeps Tripping the Breaker? The Arithmetic and the Answer",
+  "h2_count": 10,
+  "h3_count": 13,
+  "words_main": 1982,
+  "imgs": 7,
+  "imgs_no_alt": 0,
+  "internal_links": 41,
+  "external_links": 3,
+  "ext_domains": [
+   "www.cpsc.gov",
+   "www.eia.gov"
+  ],
+  "amazon_links": 0,
+  "schema": [
+   "Article",
+   "BreadcrumbList",
+   "FAQPage"
+  ],
+  "tables": 0,
+  "iframes": 0,
+  "og_image": true,
+  "date_published": "2026-11-18T00:00:00+00:00",
+  "date_modified": "2026-11-18T00:00:00+00:00",
+  "has_faq_schema": true,
+  "has_affiliate_disclosure": true,
+  "adsense": true,
+  "word_repeat_top": null,
+  "html_bytes": 44373
+ },
+ "/blog/water-main-break-who-pays-what-to-do/": {
+  "http": 200,
+  "redirect": false,
+  "final_url": "https://utilityexplained.com/blog/water-main-break-who-pays-what-to-do/",
+  "title": "Water Main Break: Who Pays, What to Do, and What Happens to Your Bill",
+  "title_len": 69,
+  "desc": "Water main break: the utility repairs the street main, you own the service line to your house. Boil advisories, brown water, bill impact, and when to",
+  "desc_len": 149,
+  "canonical": "https://utilityexplained.com/blog/water-main-break-who-pays-what-to-do/",
+  "h1_count": 1,
+  "h1": "Water Main Break: Who Pays, What to Do, and What Happens to Your Bill",
+  "h2_count": 10,
+  "h3_count": 13,
+  "words_main": 2235,
+  "imgs": 7,
+  "imgs_no_alt": 0,
+  "internal_links": 40,
+  "external_links": 5,
+  "ext_domains": [
+   "www.cityofhenderson.com",
+   "www.columbus.gov",
+   "www.denverwater.org",
+   "www.portland.gov",
+   "www.toronto.ca"
+  ],
+  "amazon_links": 0,
+  "schema": [
+   "Article",
+   "BreadcrumbList",
+   "FAQPage"
+  ],
+  "tables": 0,
+  "iframes": 0,
+  "og_image": true,
+  "date_published": "2026-11-18T00:00:00+00:00",
+  "date_modified": "2026-11-18T00:00:00+00:00",
+  "has_faq_schema": true,
+  "has_affiliate_disclosure": true,
+  "adsense": true,
+  "word_repeat_top": null,
+  "html_bytes": 46743
  }
 }

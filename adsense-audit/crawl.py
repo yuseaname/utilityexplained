@@ -189,6 +189,25 @@ def main():
     bad = [p for p, s in merged.items() if s.get("http") != 200]
     print(f"done: {len(merged)} pages in crawl-results.json; non-200: {len(bad)}")
     for p in bad: print("  NON200:", p, merged[p].get("http"))
+    # Coverage gate: the sweep is only "all green" if it covers EVERY sitemap URL.
+    # Targets come from inventory.json; a content wave that ships without adding its
+    # slugs to the inventory silently crawls short (179 live, 174 swept for 9 days in
+    # Nov 2026). Compare key sets against the live sitemap and fail loudly on drift.
+    norm = lambda p: "/" + p.strip("/")
+    try:
+        code, _, smbody = fetch(DOMAIN + "/sitemap.xml")
+        sm_paths = {norm(re.sub(r"^https?://[^/]+", "", u)) for u in re.findall(r"<loc>([^<]+)</loc>", smbody)}
+        have = {norm(p) for p in merged}
+        missing, extra = sorted(sm_paths - have), sorted(have - sm_paths)
+        print(f"coverage: sitemap {len(sm_paths)} | crawled {len(have)} | missing {len(missing)} | extra {len(extra)}")
+        for p in missing: print("  IN SITEMAP, NOT CRAWLED (add to data/inventory.json):", p)
+        for p in extra: print("  CRAWLED, NOT IN SITEMAP (retire from inventory):", p)
+        if missing or extra:
+            print("COVERAGE MISMATCH — sweep does not match sitemap; gates are NOT all-green")
+            sys.exit(2)
+    except Exception as e:
+        print(f"coverage check failed: {e}")
+        sys.exit(2)
 
 
 if __name__ == "__main__":

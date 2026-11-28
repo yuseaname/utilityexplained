@@ -11398,5 +11398,320 @@
    "word_repeat_top": null,
    "html_bytes": 44822
   }
+ },
+ {
+  "url": "https://utilityexplained.com/blog/chest-freezer-cost-to-run/",
+  "path": "/blog/chest-freezer-cost-to-run/",
+  "source": "content/blog/chest-freezer-cost-to-run.md",
+  "type": "blog",
+  "traffic_90d_sessions": null,
+  "bounce": null,
+  "top_s": null,
+  "status": "FIXED",
+  "verdict": "PASS (gate sweep 2026-11-27)",
+  "issues": [
+   "Shipped 2026-11-18 content wave (a4359140) but never added to this inventory \u2014 sat outside the 174-URL sweep for 9 days. Added 2026-11-27 and gated live: 200, 1 H1, Article+Breadcrumb+FAQPage JSON-LD parse, 0 imgs without alt, 0 contentimage/CamelCase remnants. crawl.py + health_check.py now assert sitemap==sweep coverage."
+  ],
+  "audited_at": "2026-11-27",
+  "passed": [
+   "HTTP 200",
+   "single H1",
+   "valid JSON-LD",
+   "2602 words_main",
+   "0 imgs without alt",
+   "schema Article/BreadcrumbList/FAQPage"
+  ],
+  "crawl": {
+   "http": 200,
+   "redirect": false,
+   "final_url": "https://utilityexplained.com/blog/chest-freezer-cost-to-run/",
+   "title": "How Much Does a Chest Freezer Cost to Run? (And Is an Old One Worth Replacing?)",
+   "title_len": 79,
+   "desc": "A chest freezer costs about $3.28/month to run (215 kWh/yr at 18.34\u00a2/kWh); an upright costs nearly double. Measure yours with a plug-in meter.",
+   "desc_len": 142,
+   "canonical": "https://utilityexplained.com/blog/chest-freezer-cost-to-run/",
+   "h1_count": 1,
+   "h1": "How Much Does a Chest Freezer Cost to Run? (And Is an Old One Worth Replacing?)",
+   "h2_count": 10,
+   "h3_count": 13,
+   "words_main": 2602,
+   "imgs": 8,
+   "imgs_no_alt": 0,
+   "internal_links": 43,
+   "external_links": 5,
+   "ext_domains": [
+    "www.amazon.com",
+    "www.eia.gov",
+    "www.energystar.gov"
+   ],
+   "amazon_links": 6,
+   "schema": [
+    "Article",
+    "BreadcrumbList",
+    "FAQPage"
+   ],
+   "tables": 1,
+   "iframes": 0,
+   "og_image": true,
+   "date_published": "2026-11-18T00:00:00+00:00",
+   "date_modified": "2026-11-18T00:00:00+00:00",
+   "has_faq_schema": true,
+   "has_affiliate_disclosure": true,
+   "adsense": false,
+   "word_repeat_top": null,
+   "html_bytes": 52150
+  }
+ },
+ {
+  "url": "https://utilityexplained.com/blog/furnace-wont-turn-on/",
+  "path": "/blog/furnace-wont-turn-on/",
+  "source": "content/blog/furnace-wont-turn-on.md",
+  "type": "blog",
+  "traffic_90d_sessions": null,
+  "bounce": null,
+  "top_s": null,
+  "status": "FIXED",
+  "verdict": "PASS (gate sweep 2026-11-27)",
+  "issues": [
+   "Shipped 2026-11-18 content wave (a4359140) but never added to this inventory \u2014 sat outside the 174-URL sweep for 9 days. Added 2026-11-27 and gated live: 200, 1 H1, Article+Breadcrumb+FAQPage JSON-LD parse, 0 imgs without alt, 0 contentimage/CamelCase remnants. crawl.py + health_check.py now assert sitemap==sweep coverage."
+  ],
+  "audited_at": "2026-11-27",
+  "passed": [
+   "HTTP 200",
+   "single H1",
+   "valid JSON-LD",
+   "2155 words_main",
+   "0 imgs without alt",
+   "schema Article/BreadcrumbList/FAQPage"
+  ],
+  "crawl": {
+   "http": 200,
+   "redirect": false,
+   "final_url": "https://utilityexplained.com/blog/furnace-wont-turn-on/",
+   "title": "Furnace Won't Turn On? The Check Order That Finds Most Causes",
+   "title_len": 61,
+   "desc": "Furnace won&#39;t turn on? Work the check order: thermostat, furnace switch, breaker, filter, door switch, error code \u2014 the first three catch most no-heat",
+   "desc_len": 154,
+   "canonical": "https://utilityexplained.com/blog/furnace-wont-turn-on/",
+   "h1_count": 1,
+   "h1": "Furnace Won't Turn On? The Check Order That Finds Most Causes",
+   "h2_count": 10,
+   "h3_count": 19,
+   "words_main": 2155,
+   "imgs": 7,
+   "imgs_no_alt": 0,
+   "internal_links": 43,
+   "external_links": 3,
+   "ext_domains": [
+    "www.cpsc.gov",
+    "www.trane.com"
+   ],
+   "amazon_links": 0,
+   "schema": [
+    "Article",
+    "BreadcrumbList",
+    "FAQPage"
+   ],
+   "tables": 0,
+   "iframes": 0,
+   "og_image": true,
+   "date_published": "2026-11-18T00:00:00+00:00",
+   "date_modified": "2026-11-18T00:00:00+00:00",
+   "has_faq_schema": true,
+   "has_affiliate_disclosure": true,
+   "adsense": true,
+   "word_repeat_top": null,
+   "html_bytes": 45582
+  }
+ },
+ {
+  "url": "https://utilityexplained.com/blog/pilot-light-keeps-going-out/",
+  "path": "/blog/pilot-light-keeps-going-out/",
+  "source": "content/blog/pilot-light-keeps-going-out.md",
+  "type": "blog",
+  "traffic_90d_sessions": null,
+  "bounce": null,
+  "top_s": null,
+  "status": "FIXED",
+  "verdict": "PASS (gate sweep 2026-11-27)",
+  "issues": [
+   "Shipped 2026-11-18 content wave (a4359140) but never added to this inventory \u2014 sat outside the 174-URL sweep for 9 days. Added 2026-11-27 and gated live: 200, 1 H1, Article+Breadcrumb+FAQPage JSON-LD parse, 0 imgs without alt, 0 contentimage/CamelCase remnants. crawl.py + health_check.py now assert sitemap==sweep coverage."
+  ],
+  "audited_at": "2026-11-27",
+  "passed": [
+   "HTTP 200",
+   "single H1",
+   "valid JSON-LD",
+   "2064 words_main",
+   "0 imgs without alt",
+   "schema Article/BreadcrumbList/FAQPage"
+  ],
+  "crawl": {
+   "http": 200,
+   "redirect": false,
+   "final_url": "https://utilityexplained.com/blog/pilot-light-keeps-going-out/",
+   "title": "Pilot Light Keeps Going Out: Causes, Safe Checks, and When to Stop Relighting",
+   "title_len": 77,
+   "desc": "Pilot light keeps going out? A flame that dies when you release the button points to the thermocouple; one that lasts days points to drafts or a dirty",
+   "desc_len": 150,
+   "canonical": "https://utilityexplained.com/blog/pilot-light-keeps-going-out/",
+   "h1_count": 1,
+   "h1": "Pilot Light Keeps Going Out: Causes, Safe Checks, and When to Stop Relighting",
+   "h2_count": 10,
+   "h3_count": 13,
+   "words_main": 2064,
+   "imgs": 7,
+   "imgs_no_alt": 0,
+   "internal_links": 42,
+   "external_links": 3,
+   "ext_domains": [
+    "www.cpsc.gov",
+    "www.hotwater.com",
+    "www.lennox.com"
+   ],
+   "amazon_links": 0,
+   "schema": [
+    "Article",
+    "BreadcrumbList",
+    "FAQPage"
+   ],
+   "tables": 0,
+   "iframes": 0,
+   "og_image": true,
+   "date_published": "2026-11-18T00:00:00+00:00",
+   "date_modified": "2026-11-18T00:00:00+00:00",
+   "has_faq_schema": true,
+   "has_affiliate_disclosure": true,
+   "adsense": true,
+   "word_repeat_top": null,
+   "html_bytes": 44677
+  }
+ },
+ {
+  "url": "https://utilityexplained.com/blog/space-heater-keeps-tripping-breaker/",
+  "path": "/blog/space-heater-keeps-tripping-breaker/",
+  "source": "content/blog/space-heater-keeps-tripping-breaker.md",
+  "type": "blog",
+  "traffic_90d_sessions": null,
+  "bounce": null,
+  "top_s": null,
+  "status": "FIXED",
+  "verdict": "PASS (gate sweep 2026-11-27)",
+  "issues": [
+   "Shipped 2026-11-18 content wave (a4359140) but never added to this inventory \u2014 sat outside the 174-URL sweep for 9 days. Added 2026-11-27 and gated live: 200, 1 H1, Article+Breadcrumb+FAQPage JSON-LD parse, 0 imgs without alt, 0 contentimage/CamelCase remnants. crawl.py + health_check.py now assert sitemap==sweep coverage."
+  ],
+  "audited_at": "2026-11-27",
+  "passed": [
+   "HTTP 200",
+   "single H1",
+   "valid JSON-LD",
+   "1982 words_main",
+   "0 imgs without alt",
+   "schema Article/BreadcrumbList/FAQPage"
+  ],
+  "crawl": {
+   "http": 200,
+   "redirect": false,
+   "final_url": "https://utilityexplained.com/blog/space-heater-keeps-tripping-breaker/",
+   "title": "Space Heater Keeps Tripping the Breaker? The Arithmetic and the Answer",
+   "title_len": 70,
+   "desc": "Space heater tripping the breaker: a 1,500 W heater draws 12.5 amps \u2014 a 15-amp circuit&#39;s continuous limit before anything else plugs in. Here is what to",
+   "desc_len": 156,
+   "canonical": "https://utilityexplained.com/blog/space-heater-keeps-tripping-breaker/",
+   "h1_count": 1,
+   "h1": "Space Heater Keeps Tripping the Breaker? The Arithmetic and the Answer",
+   "h2_count": 10,
+   "h3_count": 13,
+   "words_main": 1982,
+   "imgs": 7,
+   "imgs_no_alt": 0,
+   "internal_links": 41,
+   "external_links": 3,
+   "ext_domains": [
+    "www.cpsc.gov",
+    "www.eia.gov"
+   ],
+   "amazon_links": 0,
+   "schema": [
+    "Article",
+    "BreadcrumbList",
+    "FAQPage"
+   ],
+   "tables": 0,
+   "iframes": 0,
+   "og_image": true,
+   "date_published": "2026-11-18T00:00:00+00:00",
+   "date_modified": "2026-11-18T00:00:00+00:00",
+   "has_faq_schema": true,
+   "has_affiliate_disclosure": true,
+   "adsense": true,
+   "word_repeat_top": null,
+   "html_bytes": 44373
+  }
+ },
+ {
+  "url": "https://utilityexplained.com/blog/water-main-break-who-pays-what-to-do/",
+  "path": "/blog/water-main-break-who-pays-what-to-do/",
+  "source": "content/blog/water-main-break-who-pays-what-to-do.md",
+  "type": "blog",
+  "traffic_90d_sessions": null,
+  "bounce": null,
+  "top_s": null,
+  "status": "FIXED",
+  "verdict": "PASS (gate sweep 2026-11-27)",
+  "issues": [
+   "Shipped 2026-11-18 content wave (a4359140) but never added to this inventory \u2014 sat outside the 174-URL sweep for 9 days. Added 2026-11-27 and gated live: 200, 1 H1, Article+Breadcrumb+FAQPage JSON-LD parse, 0 imgs without alt, 0 contentimage/CamelCase remnants. crawl.py + health_check.py now assert sitemap==sweep coverage."
+  ],
+  "audited_at": "2026-11-27",
+  "passed": [
+   "HTTP 200",
+   "single H1",
+   "valid JSON-LD",
+   "2235 words_main",
+   "0 imgs without alt",
+   "schema Article/BreadcrumbList/FAQPage"
+  ],
+  "crawl": {
+   "http": 200,
+   "redirect": false,
+   "final_url": "https://utilityexplained.com/blog/water-main-break-who-pays-what-to-do/",
+   "title": "Water Main Break: Who Pays, What to Do, and What Happens to Your Bill",
+   "title_len": 69,
+   "desc": "Water main break: the utility repairs the street main, you own the service line to your house. Boil advisories, brown water, bill impact, and when to",
+   "desc_len": 149,
+   "canonical": "https://utilityexplained.com/blog/water-main-break-who-pays-what-to-do/",
+   "h1_count": 1,
+   "h1": "Water Main Break: Who Pays, What to Do, and What Happens to Your Bill",
+   "h2_count": 10,
+   "h3_count": 13,
+   "words_main": 2235,
+   "imgs": 7,
+   "imgs_no_alt": 0,
+   "internal_links": 40,
+   "external_links": 5,
+   "ext_domains": [
+    "www.cityofhenderson.com",
+    "www.columbus.gov",
+    "www.denverwater.org",
+    "www.portland.gov",
+    "www.toronto.ca"
+   ],
+   "amazon_links": 0,
+   "schema": [
+    "Article",
+    "BreadcrumbList",
+    "FAQPage"
+   ],
+   "tables": 0,
+   "iframes": 0,
+   "og_image": true,
+   "date_published": "2026-11-18T00:00:00+00:00",
+   "date_modified": "2026-11-18T00:00:00+00:00",
+   "has_faq_schema": true,
+   "has_affiliate_disclosure": true,
+   "adsense": true,
+   "word_repeat_top": null,
+   "html_bytes": 46743
+  }
  }
 ]

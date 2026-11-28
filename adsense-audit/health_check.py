@@ -62,6 +62,23 @@ def main():
         leaks += len(re.findall(r">#{1,6} [A-Za-z]", body))
     out["checks"]["literal_heading_leaks"] = leaks
 
+    # 4b. sweep coverage: every sitemap URL must be in the crawl results (and vice versa).
+    # A URL count floor hides drift — the Nov-18 wave shipped 5 pages that sat outside the
+    # 174-URL "all green" sweep for 9 days because nothing compared the two sets.
+    norm = lambda p: "/" + re.sub(r"^https?://[^/]+", "", p).strip("/")
+    sm_paths = {norm(u) for u in urls}
+    crawl_file = os.path.join(ROOT, "adsense-audit", "data", "crawl-results.json")
+    coverage = {"sitemap": len(sm_paths), "crawled": None, "sitemap_not_crawled": [], "crawled_not_in_sitemap": []}
+    if os.path.exists(crawl_file):
+        try:
+            have = {norm(p) for p in json.load(open(crawl_file)).keys()}
+            coverage["crawled"] = len(have)
+            coverage["sitemap_not_crawled"] = sorted(sm_paths - have)
+            coverage["crawled_not_in_sitemap"] = sorted(have - sm_paths)
+        except Exception as e:
+            coverage["error"] = str(e)
+    out["checks"]["sweep_coverage"] = coverage
+
     # 5. Rybbit 7-day sessions (key at ~/.config/rybbit/api_key)
     # NOTE: /overview ignores date params (all-time) — sum overview/time-series daily buckets instead
     try:
@@ -82,9 +99,11 @@ def main():
         out["checks"]["rybbit_7d_sessions"] = f"unavailable: {e}"
 
     # verdict
+    cov = out["checks"]["sweep_coverage"]
+    coverage_ok = cov["crawled"] is not None and not cov["sitemap_not_crawled"] and not cov["crawled_not_in_sitemap"]
     healthy = (out["checks"]["sitemap_urls"] >= 170 and out["checks"]["numbered_slugs"] == 0
                and not redirects["bad"] and all(v == "200" for v in pages.values())
-               and leaks == 0)
+               and leaks == 0 and coverage_ok)
     out["verdict"] = "HEALTHY" if healthy else "ATTENTION"
     dest = os.path.join(ROOT, "adsense-audit", "data", "health", f"{today}.json")
     os.makedirs(os.path.dirname(dest), exist_ok=True)
