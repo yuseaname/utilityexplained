@@ -60,3 +60,4 @@
 - 2026-11-07: PM system created; contract drafted (2 params flagged)
 - 2026-11-07: M-001 complete (T-001..004); tracker 170/174 FIXED + 4 accepted/monitoring; health artifact #1 HEALTHY
 - 2026-11-07: AC-002 corrected — thin gate is the audit's original <1,200 rendered words (draft said ≥1,500 aspirationally; actuals 1,347/1,448 clear the real gate; no padding added to chase the aspirational number)
+- 2026-11-27: T-001/T-002 closed at the ≥1,500 criterion on grounded decision content (ccbdb6e5, body prose 1,912/1,769, live-verified); rates-fees `<ContentImage>` never-rendering defect fixed; M-001 COMPLETE. New T-008 logged (site-wide FAQPage JSON-LD quote-wrapping, 149 pages, pre-existing).

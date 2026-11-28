@@ -2,7 +2,7 @@
 
 Derived from COMPLETION_CONTRACT.md. Page-level truth: ../adsense-audit/. Portfolio truth: ../../PORTFOLIO-PM.md.
 
-## M-001: Clear minor tracker items — Ready
+## M-001: Clear minor tracker items — COMPLETE 2026-11-27
 - Goal: resolve the 5 remaining NEEDS-WORK pages
 - Completion criteria: ccf-calculator + how-utility-rates-fees ≥1,500 words; zero-traffic pages have documented action; consumer-rights accepted (no action)
 - Related ACs: AC-002
@@ -10,7 +10,7 @@ Derived from COMPLETION_CONTRACT.md. Page-level truth: ../adsense-audit/. Portfo
 - Deliverables: 2 deepened articles; tracker updated
 - Risks: scope creep on deepening (keep additions grounded in existing claims/sources)
 - Verification: build + qa gates + live word counts
-- Status: In Progress
+- Status: COMPLETE — Nov 7 closed the audit's <1,200 gate (AC-002); Nov 27 (ccbdb6e5) closed the roadmap's own ≥1,500 criterion on the body-prose measure (1,912 / 1,769 words, live-verified), with the rates-fees `<ContentImage>` defect fixed in the same commit. See TASKS T-001/T-002.
 
 ## M-002: Curation waves during wait window — COMPLETE
 - Goal: visible ongoing curation (Google "ongoing maintenance" signal)

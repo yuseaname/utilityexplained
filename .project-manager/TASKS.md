@@ -1,22 +1,23 @@
 # TASKS — utilityexplained AdSense Restoration
 
 ## T-001: Deepen /blog/ccf-calculator/ (thin-ish ~1,100w)
-- Status: In Progress
+- Status: Done (2026-11-27, commit ccbdb6e5, live-verified)
 - Priority: High
 - Milestone: M-001
 - Related ACs: AC-002
 - Objective: bring article to ≥1,500 words with calculator-adjacent decision content (grounded in existing claims/sources)
 - Definition of done: built, gates pass, live word count ≥1,500, updated: advanced
 - Verification: gate sweep + live check
-- Evidence: commit + tracker update
+- Evidence: body prose 977 → 1,912 words (article-content div only; live words_main 2,586). Added: "Where Each Input Lives on Your Bill" (5-input table), "Compare Two Bills the Right Way" (10 CCF/31 d vs 8 CCF/28 d: 25% raw → 13% per-person-day; 640 gal calendar / 855 real), "What your effective rate tells you" (blended-rate position = Tier-2 usage share, 6/14 = 43%), 2 FAQs. Worked numbers cross-checked against the live calculator headlessly (80 / 84 gal/person/day). Arithmetic machine-verified. `updated: 2026-11-27`.
 
 ## T-002: Deepen /blog/how-utility-rates-fees-usage-work-together/
-- Status: Backlog
+- Status: Done (2026-11-27, commit ccbdb6e5, live-verified)
 - Priority: High
 - Milestone: M-001
 - Related ACs: AC-002
 - Objective: same as T-001
 - Definition of done: same as T-001
+- Evidence: body prose 1,035 → 1,769 words (live words_main 2,409). Structural fix shipped in the same commit: the page was a Next.js-era raw-HTML body whose 4 inline images were `<ContentImage>` JSX remnants rendered as unknown elements — invisible to every visitor since migration (live: 4 `contentimage` tags → 0). Converted body to markdown (23 H3s now enter the TOC), images → `{{< visual >}}` with 4 regenerated house-style plates (nano-banana-2-1, vision-QA PASS, 1536×1024 q72, 32–55 KB). Added: "One number that combines the layers" (all-in rate), "The same usage on three rate shapes" (worked table $160/$164/$176 + $40 fixed), "Why a 20% usage cut never trims 20% off the total" ($200 → $168 = −16%), "The billing-period multiplier" (32/30 d = +6.7%), 1 FAQ, `image_alt`. 21 arithmetic checks pass. `updated: 2026-11-27`.
 
 ## T-003: Zero-traffic pages decision (furnace-tune-up-cost-schedule, do-programmable-thermostats, ductless-mini-split)
 - Status: Backlog
@@ -59,6 +60,13 @@
 - Related ACs: AC-005
 - Objective: full 174-page sweep + all ACs evidence + GO/NO-GO recommendation to Edgar
 - Evidence: 2026-11-18 full crawl all-green; AC-001..004 checked in contract
+
+## T-008: FAQPage JSON-LD double-quotes every question name and answer (site-wide, 149 pages)
+- Status: Backlog (discovered 2026-11-27 during T-001/T-002 verification)
+- Priority: Medium
+- Milestone: none yet (new)
+- Objective: decide whether to fix — `themes/adsense-base/layouts/partials/faq-schema-render.html` emits `"name": {{ $faq.q | jsonify }}`, and the live output is `"name":"\"How many gallons is one CCF?\""` — the JSON string's CONTENT carries literal quote characters (same for `acceptedAnswer.text`). Valid JSON, parses, but Google sees questions wrapped in quote marks on every FAQ page. Pre-existing (present in the Nov-7 baseline build and in untouched articles); NOT introduced by T-001/T-002. Left out of that commit on scope discipline — a theme-partial change touching 149 pages' schema needs its own build + gate run.
+- Verification: after a fix, `json.loads` every FAQPage block and assert `name == name.strip('"')` on all 149 pages; grep built tree for `\"name\":\"\\\"`
 
 ## Completed (this project)
 - 2026-11-07: full audit + 4 remediation waves + review pass + literal-heading fix (commits 8cf33631..2156ef42) — evidence: adsense-audit/, session verification reports
