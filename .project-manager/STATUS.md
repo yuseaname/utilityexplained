@@ -5,6 +5,8 @@
 **Active task:** **Edgar submits the re-review by Nov 28 (window closes).** Site side is ready.
 
 ## Done (2026-11-27)
+- **GSC "Excluded by noindex" list triaged — EXPECTED, no defect (artifact: `adsense-audit/data/health/2026-11-27-gsc-triage.json`).** Edgar supplied 10 example URLs + "316 pending". 9 are tag pages: noindex is the designed outcome (Entry 30), canonical suppressed since the Nov-18 fix (commits 5f987cc7+7b0b92c0), 0 tag URLs in the sitemap; live-verified `noindex, follow` with no canonical; the slash-less duplicates 301 to the slash form. The 10th, `/blog/why-is-my-electricity-bill-so-high-in-winter/`, is a retired slug → 301 to the indexable pillar (in sitemap); GSC's "noindex" is its stale last crawl of the pre-Nov-18 alias stub and will become "Page with redirect". Full retired-slug probe: **61/61 return 301, 38/38 destinations 200.** The "316 pending" is the Validate-fix queue draining — tag URLs are moving from "Duplicate, Google chose different canonical" to "Excluded by noindex", which is the fix succeeding. Owner guidance: do not re-validate or resubmit; let it finish (days–weeks).
+- Local build hygiene: gitignored `public/` still held Nov-7 alias-stub ghosts (never deployed); rebuilt with `--cleanDestinationDir`. Fresh build emits 0 blog alias stubs — the Nov-18 removal is holding.
 - **Submission-day checklist COMPLETE (§5 of FINAL-GO-NOGO.md):** health_check → HEALTHY (`2026-11-27.json`: 179 sitemap URLs, coverage 179/179, 35/35 redirects, key pages 200, 0 leaks, Rybbit 7d 1,596 sessions, +33% vs 11-18); full 179-URL gate sweep all green (0 non-200, 0 h1≠1, 0 invalid JSON-LD, 0 canonical≠self, Article 167 / FAQPage 150, 0 imgs without alt, 90/90 money pages disclosed, 0 money pages with AdSense loader); audit flag set identical at 68; CI green, nothing unpushed. Report finalized: **GO**.
 - **Audit-coverage defect found and fixed:** the Nov-18 evening wave's 5 articles were never added to `adsense-audit/data/inventory.json`, so the "174/174 all green" sweep had been silently excluding 5 live pages for 9 days while health passed on a `>=170` URL floor. All 5 gated live (green) and added (inventory 179); `crawl.py` now compares key sets against the live sitemap and exits 2 on drift; `health_check.py` records `sweep_coverage` and its verdict depends on set-equality.
 - **T-001 + T-002 closed (commit ccbdb6e5, CI run 46103766368 green, live-verified cache-busted):** ccf-calculator body prose 977 → **1,912** words, rates-fees 1,035 → **1,769** (article-content only; live words_main 2,586 / 2,409; Article schema wordCount 1,896 / 1,733). All additions grounded and machine-verified (21 arithmetic checks); ccf worked examples cross-checked against the live calculator headlessly. **Structural defect fixed en route:** rates-fees shipped 4 `<ContentImage>` JSX remnants as unknown HTML elements — its 4 inline images had been invisible to every visitor since the Next.js→Hugo migration. Body converted to markdown (23 H3s now in the TOC); 4 house-style plates regenerated (nano-banana-2-1, vision-QA PASS, 32–55 KB) and rendering live. Gates: `npm run verify` green, audit flag set identical at 68, 40+53 internal links / 11+19 anchors resolve, FAQPage JSON-LD parses (5 + 6 Q&As), mobile 390 px no table overflow. `updated: 2026-11-27` on both.
@@ -21,11 +23,12 @@
 
 ## Next actions
 1. **Edgar: AdSense console → Sites → Request review, by Nov 28.** Then record the date here (AC-006).
-2. T-008: FAQPage JSON-LD quote-wrapping fix (149 pages) — own commit with a programmatic gate, after submission
-3. T-003: recheck zero-traffic pages in Rybbit; add inbounds only if still 0
-4. Weekly: rerun adsense-audit/health_check.py while waiting (next ~Dec 4; now fails on sweep-coverage drift)
-5. T-005: Associates baseline — needs Edgar's dashboard access method
-6. Post-submission: capture Google's decision (M-005); revenue tracking begins (M-006)
+2. T-009: let the GSC duplicate-canonical validation drain (316 pending on 11-27); spot-check in the weekly health run — no site action, do not re-validate
+3. T-008: FAQPage JSON-LD quote-wrapping fix (149 pages) — own commit with a programmatic gate, after submission
+4. T-003: recheck zero-traffic pages in Rybbit; add inbounds only if still 0
+5. Weekly: rerun adsense-audit/health_check.py while waiting (next ~Dec 4; now fails on sweep-coverage drift)
+6. T-005: Associates baseline — needs Edgar's dashboard access method
+7. Post-submission: capture Google's decision (M-005); revenue tracking begins (M-006)
 
 ## Blockers / decisions needed
 - Contract parameters still unconfirmed by Edgar: ≥$25 revenue number (AC-008)

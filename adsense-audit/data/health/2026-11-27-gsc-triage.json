@@ -1,0 +1,364 @@
+{
+ "date": "2026-11-27",
+ "purpose": "GSC 'Excluded by noindex' triage + retired-slug 301 integrity (supports R-003 / T-009)",
+ "gsc_report_context": {
+  "status": "Excluded by noindex",
+  "examples_supplied_by_owner": 10,
+  "owner_reported_pending": 316,
+  "note": "Validation of the Nov-18 duplicate-canonical fix (commits 5f987cc7+7b0b92c0) in progress; tag URLs reclassifying from 'Duplicate, Google chose different canonical' to 'Excluded by noindex' is the designed outcome."
+ },
+ "gsc_listed_urls_live": {
+  "/blog/why-is-my-electricity-bill-so-high-in-winter/": {
+   "http": 200,
+   "redirect_to": null,
+   "robots": null,
+   "canonical": "<link rel=canonical href=https://utilityexplained.com/blog/why-is-my-electric-bill-so-high/>",
+   "first_hop_http": 301,
+   "first_hop_redirect_to": "https://utilityexplained.com/blog/why-is-my-electric-bill-so-high/",
+   "note": "retired slug -> 301 to pillar (indexable, in sitemap); GSC 'noindex' = stale last-crawl of the pre-Nov-18 alias stub"
+  },
+  "/tags/utility-costs/": {
+   "http": 200,
+   "redirect_to": null,
+   "robots": "<meta name=robots content=\"noindex, follow\">",
+   "canonical": null,
+   "first_hop_http": 200,
+   "first_hop_redirect_to": null,
+   "note": "tag taxonomy: noindex by design (Entry 30), canonical suppressed (Nov-18 fix), 0 tag URLs in sitemap"
+  },
+  "/tags/advanced-power-strips": {
+   "http": 200,
+   "redirect_to": null,
+   "robots": "<meta name=robots content=\"noindex, follow\">",
+   "canonical": null,
+   "first_hop_http": 301,
+   "first_hop_redirect_to": "https://utilityexplained.com/tags/advanced-power-strips/",
+   "note": "tag taxonomy: noindex by design, canonical suppressed (Nov-18 fix); slash-less form 301s to slash form"
+  },
+  "/tags/advanced-power-strips/": {
+   "http": 200,
+   "redirect_to": null,
+   "robots": "<meta name=robots content=\"noindex, follow\">",
+   "canonical": null,
+   "first_hop_http": 200,
+   "first_hop_redirect_to": null,
+   "note": "tag taxonomy: noindex by design (Entry 30), canonical suppressed (Nov-18 fix), 0 tag URLs in sitemap"
+  },
+  "/tags/water-heater-comparison": {
+   "http": 200,
+   "redirect_to": null,
+   "robots": "<meta name=robots content=\"noindex, follow\">",
+   "canonical": null,
+   "first_hop_http": 301,
+   "first_hop_redirect_to": "https://utilityexplained.com/tags/water-heater-comparison/",
+   "note": "tag taxonomy: noindex by design, canonical suppressed (Nov-18 fix); slash-less form 301s to slash form"
+  },
+  "/tags/water-heater-comparison/": {
+   "http": 200,
+   "redirect_to": null,
+   "robots": "<meta name=robots content=\"noindex, follow\">",
+   "canonical": null,
+   "first_hop_http": 200,
+   "first_hop_redirect_to": null,
+   "note": "tag taxonomy: noindex by design (Entry 30), canonical suppressed (Nov-18 fix), 0 tag URLs in sitemap"
+  },
+  "/tags/tank-insulation": {
+   "http": 200,
+   "redirect_to": null,
+   "robots": "<meta name=robots content=\"noindex, follow\">",
+   "canonical": null,
+   "first_hop_http": 301,
+   "first_hop_redirect_to": "https://utilityexplained.com/tags/tank-insulation/",
+   "note": "tag taxonomy: noindex by design, canonical suppressed (Nov-18 fix); slash-less form 301s to slash form"
+  },
+  "/tags/tank-insulation/": {
+   "http": 200,
+   "redirect_to": null,
+   "robots": "<meta name=robots content=\"noindex, follow\">",
+   "canonical": null,
+   "first_hop_http": 200,
+   "first_hop_redirect_to": null,
+   "note": "tag taxonomy: noindex by design (Entry 30), canonical suppressed (Nov-18 fix), 0 tag URLs in sitemap"
+  },
+  "/tags/utility-taxes/": {
+   "http": 200,
+   "redirect_to": null,
+   "robots": "<meta name=robots content=\"noindex, follow\">",
+   "canonical": null,
+   "first_hop_http": 200,
+   "first_hop_redirect_to": null,
+   "note": "tag taxonomy: noindex by design (Entry 30), canonical suppressed (Nov-18 fix), 0 tag URLs in sitemap"
+  },
+  "/tags/heating-efficiency": {
+   "http": 200,
+   "redirect_to": null,
+   "robots": "<meta name=robots content=\"noindex, follow\">",
+   "canonical": null,
+   "first_hop_http": 301,
+   "first_hop_redirect_to": "https://utilityexplained.com/tags/heating-efficiency/",
+   "note": "tag taxonomy: noindex by design, canonical suppressed (Nov-18 fix); slash-less form 301s to slash form"
+  }
+ },
+ "retired_slugs": {
+  "probed": 61,
+  "returning_301": 61,
+  "not_301": {},
+  "per_slug": {
+   "01-how-to-read-your-electric-bill": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/how-to-read-your-electric-bill/"
+   },
+   "02-average-utility-costs-2026": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/average-utility-bills-by-state-2026/"
+   },
+   "03-why-is-my-electric-bill-so-high": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/why-is-my-electric-bill-so-high/"
+   },
+   "04-hidden-fees-utility-bill": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/hidden-fees-utility-bill/"
+   },
+   "05-how-to-lower-utility-bills": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/how-to-lower-utility-bills/"
+   },
+   "06-water-bill-too-high": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/water-bill-too-high/"
+   },
+   "07-gas-bill-too-high": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/gas-bill-too-high/"
+   },
+   "08-time-of-use-electricity": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/time-of-use-electricity/"
+   },
+   "09-apartment-utilities-cost": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/apartment-utilities-cost/"
+   },
+   "10-fixed-vs-variable-utility-rate": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/fixed-vs-variable-utility-rate/"
+   },
+   "11-understanding-kwh-usage": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/understanding-kwh-usage/"
+   },
+   "12-how-to-read-your-gas-bill": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/how-to-read-your-gas-bill/"
+   },
+   "13-ac-short-cycling-causes-fixes": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/ac-short-cycling-causes-fixes/"
+   },
+   "14-estimated-utility-bill-explained": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/estimated-utility-bill-explained/"
+   },
+   "15-why-utility-bill-higher-same-usage": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/why-is-my-electric-bill-so-high/"
+   },
+   "16-budget-billing-level-pay-explained": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/budget-billing-level-pay-explained/"
+   },
+   "17-what-is-customer-charge-on-utility-bill": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/what-is-customer-charge-on-utility-bill/"
+   },
+   "18-fuel-adjustment-charge-on-utility-bill-explained": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/fuel-adjustment-charge-on-utility-bill-explained/"
+   },
+   "19-utility-bill-surcharges-and-riders-explained": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/utility-bill-surcharges-and-riders-explained/"
+   },
+   "2026-utility-cost-index-by-state": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/average-utility-bills-by-state-2026/"
+   },
+   "20-utility-bill-proration-explained": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/utility-bill-proration-explained/"
+   },
+   "21-past-due-balance-utility-bill-explained": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/past-due-balance-utility-bill-explained/"
+   },
+   "22-minimum-bill-utility-bill-explained": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/minimum-bill-utility-bill-explained/"
+   },
+   "23-utility-billing-cycle-explained": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/utility-billing-cycle-explained/"
+   },
+   "24-delivery-charge-vs-supply-charge-utility-bill": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/delivery-charge-vs-supply-charge-utility-bill/"
+   },
+   "25-utility-bill-taxes-fees-franchise-charges-explained": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/utility-bill-taxes-fees-franchise-charges-explained/"
+   },
+   "26-utility-deposit-explained": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/utility-deposit-explained/"
+   },
+   "27-utility-connection-fee-explained": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/utility-connection-fee-explained/"
+   },
+   "28-utility-reconnection-fee-explained": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/utility-reconnection-fee-explained/"
+   },
+   "29-why-is-my-electric-bill-so-high-2026": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/why-is-my-electric-bill-so-high/"
+   },
+   "30-sudden-spike-in-electricity-bill-no-usage": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/sudden-spike-in-electricity-bill-no-usage/"
+   },
+   "41-how-to-read-electricity-bill": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/how-to-read-your-electric-bill/"
+   },
+   "42-best-energy-efficient-space-heater": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/best-energy-efficient-space-heater/"
+   },
+   "43-understand-natural-gas-bill-charges": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/how-to-read-your-gas-bill/"
+   },
+   "44-how-to-lower-water-bill": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/how-to-lower-water-bill/"
+   },
+   "45-whole-house-generator-vs-portable-cost": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/whole-house-generator-vs-portable-cost/"
+   },
+   "46-what-time-is-electricity-cheapest": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/what-time-is-electricity-cheapest/"
+   },
+   "47-check-energy-leaks-home-diy": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/check-energy-leaks-home-diy/"
+   },
+   "48-heat-pump-vs-gas-furnace-savings": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/heat-pump-vs-gas-furnace-savings/"
+   },
+   "49-demand-charges-electricity-bill-explained": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/demand-charges-electricity-bill-explained/"
+   },
+   "50-best-smart-plugs-standby-power": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/best-smart-plugs-standby-power/"
+   },
+   "7-states-with-worst-utility-spikes-2026": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/why-did-my-utility-bill-go-up-this-month/"
+   },
+   "demand-charge-electric-bill-explained": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/demand-charges-electricity-bill-explained/"
+   },
+   "fixed-vs-variable-rate-electricity-plan": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/fixed-vs-variable-utility-rate/"
+   },
+   "gas-customer-charge-explained": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/what-is-customer-charge-on-utility-bill/"
+   },
+   "gas-vs-electric-heating-cost-comparison": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/heat-pump-vs-gas-furnace-savings/"
+   },
+   "how-to-read-your-gas-bill-therms-explained": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/how-to-read-your-gas-bill/"
+   },
+   "how-to-read-your-utility-bill": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/complete-guide-understanding-utility-bill/"
+   },
+   "stormwater-fee-on-water-bill-explained": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/how-to-lower-water-bill/"
+   },
+   "supply-vs-delivery-charges-electricity": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/delivery-charge-vs-supply-charge-utility-bill/"
+   },
+   "time-of-use-electricity-rates-explained": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/time-of-use-electricity/"
+   },
+   "time-of-use-electricity-rates": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/time-of-use-electricity/"
+   },
+   "what-is-a-kilowatt-hour": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/understanding-kwh-usage/"
+   },
+   "why-electric-bill-changes-month-to-month": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/why-is-my-electric-bill-so-high/"
+   },
+   "why-is-my-electric-bill-so-high-this-month": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/why-is-my-electric-bill-so-high/"
+   },
+   "why-is-my-electricity-bill-so-high-in-summer": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/why-is-my-electric-bill-so-high/"
+   },
+   "why-is-my-electricity-bill-so-high-in-winter": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/why-is-my-electric-bill-so-high/"
+   },
+   "why-is-my-gas-bill-so-high-in-summer": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/gas-bill-too-high/"
+   },
+   "why-is-my-gas-bill-so-high-in-winter": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/gas-bill-too-high/"
+   },
+   "why-my-utility-bill-is-higher-with-same-usage": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/why-is-my-electric-bill-so-high/"
+   },
+   "why-your-electric-bill-keeps-rising-2026": {
+    "status": 301,
+    "redirect_to": "https://utilityexplained.com/blog/why-did-my-utility-bill-go-up-this-month/"
+   }
+  }
+ },
+ "redirect_destinations": {
+  "distinct": 38,
+  "returning_200": 38,
+  "non_200": {}
+ },
+ "tag_taxonomy": {
+  "sitemap_tag_urls": 0,
+  "live_sample_robots": null
+ },
+ "local_build_note": "local public/ (gitignored) held Nov-7 alias-stub ghosts; rebuilt with --cleanDestinationDir; fresh build emits 0 blog alias stubs (CI unaffected)",
+ "verdict": "EXPECTED \u2014 duplicate-canonical validation draining; no site defect; 61/61 retired slugs 301, 38/38 destinations 200"
+}

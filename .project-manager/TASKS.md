@@ -68,5 +68,14 @@
 - Objective: decide whether to fix — `themes/adsense-base/layouts/partials/faq-schema-render.html` emits `"name": {{ $faq.q | jsonify }}`, and the live output is `"name":"\"How many gallons is one CCF?\""` — the JSON string's CONTENT carries literal quote characters (same for `acceptedAnswer.text`). Valid JSON, parses, but Google sees questions wrapped in quote marks on every FAQ page. Pre-existing (present in the Nov-7 baseline build and in untouched articles); NOT introduced by T-001/T-002. Left out of that commit on scope discipline — a theme-partial change touching 149 pages' schema needs its own build + gate run.
 - Verification: after a fix, `json.loads` every FAQPage block and assert `name == name.strip('"')` on all 149 pages; grep built tree for `\"name\":\"\\\"`
 
+## T-009: GSC duplicate-canonical validation — monitor the drain (no site action)
+- Status: Monitoring (opened 2026-11-27 from Edgar's "Excluded by noindex" paste)
+- Priority: Low
+- Milestone: M-005 (post-submission monitoring)
+- Objective: track the Validate-fix queue Edgar started on the "Duplicate, Google chose different canonical than user" report to zero, and confirm every reclassification is an expected terminal state
+- Evidence (2026-11-27): 10 supplied examples triaged — 9 tag URLs now "Excluded by noindex" (designed; canonical suppressed since 7b0b92c0; live: `noindex, follow`, no canonical; slash-less forms 301), 1 retired blog slug (why-is-my-electricity-bill-so-high-in-winter → 301 to the indexable pillar; stale noindex from the pre-Nov-18 alias stub, will reclassify as "Page with redirect"). Full retired-slug probe 61/61 → 301, 38/38 destinations 200. "316 pending" = validation queue awaiting recrawl. Artifact: `adsense-audit/data/health/2026-11-27-gsc-triage.json`
+- Rules: do NOT re-validate or resubmit (no effect); do NOT re-enable tag indexing mid-validation (D-005 — would recreate the cluster). Close when GSC shows the duplicate report passed validation. Spot-check: weekly health run.
+- Unexpected states to escalate: any money/article URL under "Excluded by noindex" that is NOT a retired slug; any retired slug returning 200 or 404; "Duplicate" rows growing rather than shrinking over two weekly checks
+
 ## Completed (this project)
 - 2026-11-07: full audit + 4 remediation waves + review pass + literal-heading fix (commits 8cf33631..2156ef42) — evidence: adsense-audit/, session verification reports

@@ -31,6 +31,7 @@ step is the owner's click: AdSense console → Sites → Request review.
 - Monetization hygiene: 90 monetized pages, 90/90 with affiliate disclosure signal; 0 money pages loading the AdSense loader (ad/affiliate separation intact).
 - Content audit: 68 flagged pages pre-existing (source-visibility backlog), flag set identical before/after today's work — zero new flags.
 - Traffic (Rybbit 7d to 11-27): 1,596 sessions; 30d referrers still Bing-ecosystem-dominant.
+- GSC: the Nov-18 duplicate-canonical fix is validating — tag URLs are reclassifying to "Excluded by noindex" (designed) and 316 URLs await recrawl in the Validate-fix queue; every retired slug 301s to an indexable destination (61/61 → 38/38, 2026-11-27). No site action; see T-009.
 - Disclosed, fixed today: the audit sweep's coverage gap (see AC-001). No page was ever broken — the 5 pages passed every gate when checked — but the "all green" claim had been under-scoped. The tooling can no longer report green on a partial sweep.
 
 ## 3. What was fixed since the "low value content" finding (summary)
