@@ -116,6 +116,7 @@ def analyze(path):
 
     # schema
     schema_types = []
+    faq_quoted = 0  # T-008 gate (2026-12-19): FAQPage Q/A strings must not carry literal quotes
     for js in p.jsonld:
         try:
             d = json.loads(js)
@@ -123,6 +124,17 @@ def analyze(path):
                 t = obj.get("@type")
                 if isinstance(t, list): schema_types.extend(t)
                 elif t: schema_types.append(t)
+                graph = obj.get("@graph") if isinstance(obj.get("@graph"), list) else []
+                for node in [obj] + graph:
+                    nt = node.get("@type") if isinstance(node, dict) else None
+                    nt = nt if isinstance(nt, list) else [nt]
+                    if "FAQPage" in (nt or []) and isinstance(node.get("mainEntity"), list):
+                        for e in node["mainEntity"]:
+                            if not isinstance(e, dict): continue
+                            a = e.get("acceptedAnswer")
+                            for v in (e.get("name"), a.get("text") if isinstance(a, dict) else None):
+                                if isinstance(v, str) and len(v) >= 2 and v[0] == '"' and v[-1] == '"':
+                                    faq_quoted += 1
         except Exception:
             schema_types.append("__INVALID_JSON__")
 
@@ -152,6 +164,7 @@ def analyze(path):
         "date_published": p.meta.get("article:published_time", ""),
         "date_modified": p.meta.get("article:modified_time", ""),
         "has_faq_schema": "FAQPage" in schema_types,
+        "faq_quoted": faq_quoted,
         "has_affiliate_disclosure": ("affiliate" in lowtext),
         "adsense": ("adsbygoogle" in body or "pagead2" in body),
         "word_repeat_top": None,  # filled by analysis pass
@@ -189,6 +202,8 @@ def main():
     bad = [p for p, s in merged.items() if s.get("http") != 200]
     print(f"done: {len(merged)} pages in crawl-results.json; non-200: {len(bad)}")
     for p in bad: print("  NON200:", p, merged[p].get("http"))
+    fq = [p for p, s in merged.items() if s.get("faq_quoted")]
+    print(f"FAQPage quote-wrapped strings (T-008 gate): {sum(merged[p]['faq_quoted'] for p in fq)} across {len(fq)} page(s)")
     # Coverage gate: the sweep is only "all green" if it covers EVERY sitemap URL.
     # Targets come from inventory.json; a content wave that ships without adding its
     # slugs to the inventory silently crawls short (179 live, 174 swept for 9 days in

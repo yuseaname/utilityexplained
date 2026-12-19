@@ -10,10 +10,14 @@
     {{- range $i, $faq := $faqs -}}
     {
       "@type": "Question",
-      "name": {{ $faq.q | jsonify }},
+      {{- /* safeJS is REQUIRED: inside <script> is a JS context, so html/template
+           JS-escapes a bare jsonify string and ships the quotes as content
+           ("name":"\"...\"") on every FAQ page. T-008, 2026-12-19; gated by
+           scripts/check_rendered_output.py. */ -}}
+      "name": {{ $faq.q | jsonify | safeJS }},
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": {{ $faq.a | jsonify }}
+        "text": {{ $faq.a | jsonify | safeJS }}
       }
     }{{- if lt $i $last }},{{ end -}}
     {{- end -}}
