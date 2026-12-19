@@ -52,9 +52,7 @@ deepening to ≥1,500 words + never-rendering image fix (11-27).
    Not an AdSense policy signal.
 3. Rybbit bounce/dwell reads artifactually high vs GA4 (SQ-068 finding);
    GA4-side engagement is materially better. Cited where relevant.
-4. FAQPage JSON-LD wraps every question/answer in literal quotes on 149 pages
-   (T-008, pre-existing, valid JSON, parses). Cosmetic for rich results; not an
-   AdSense policy signal. Scheduled as its own change after submission.
+4. ~~FAQPage JSON-LD wraps every question/answer in literal quotes on 149 pages~~ **FIXED 2026-12-19 (T-008, commit 98b26c72, live-verified 0/150 pages; gated in CI).**
 
 ## 5. Submission-day checklist — COMPLETED 2026-11-27 (Hermes)
 

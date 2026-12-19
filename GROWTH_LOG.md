@@ -750,3 +750,27 @@ Executed the AFFILIATE-STRATEGY-2026-09-06.md plan (Days 1–30 content + mechan
 **Quality gates both commits:** hugo build green, page count unchanged (802), image-path check OK, rendered-output check OK, content audit 52 baseline flags / zero new, unit tests OK.
 
 **Next levers (not blockers):** winter refresh pass (scheduled days 31–60, pre-Nov); `why-did-my-water-bill-suddenly-increase` 6s-ToP watch after TOC fix; GA4 re-baselining of Completion Contract (owner decision, pending since Entry 25).
+
+## Entry 31 — T-008: FAQPage JSON-LD double-encoding fix + CI gate; weekly health; Google-referral milestone (2026-12-19)
+
+**Trigger:** owner asked for a status check, then "take care of T-008" (backlog item found 11/27: every FAQ question/answer shipped with literal quote characters inside the JSON string).
+
+**Root cause (traced, not guessed):** `themes/adsense-base/layouts/partials/faq-schema-render.html` emitted `{{ $faq.q | jsonify }}` inside `<script>`. `jsonify` returns a plain string; html/template treats a bare `{{ }}` in script context as a JS value and emits an escaped JS string — so the already-quoted JSON string got quoted again: `"name":"\"How many gallons are in 1 CCF?\""`. The theme's own working emitter (`head.schema.html:171-175`) already carried the comment "safeJS is required" — the FAQ partial predated that lesson.
+
+**Fix (commit 98b26c72):** `| safeJS` on `name` and `acceptedAnswer.text`. Nothing else in the partial changed.
+
+**Gate, TDD order:** `scripts/check_rendered_output.py` (runs in CI + `npm run verify`) now parses every ld+json block, walks FAQPage nodes incl. `@graph`, and fails on any name/text wrapped in literal quotes or any unparseable block. Watched it FAIL on the HEAD build first (1,220 defects / 150 pages, 0 unparseable), then PASS on the fixed build. `adsense-audit/crawl.py` gained a per-page `faq_quoted` field + sweep summary line (live pre-deploy: 12 quoted strings on `/blog/what-is-ccf-on-a-water-bill/`).
+
+**Identity diff HEAD build vs fixed build:** 1,919 files each, exactly 150 changed — all FAQPage pages — and 0 files with any change outside ld+json blocks; 610 FAQ entities, 0 still quoted.
+
+**Deploy:** first CI run (50513477096) passed all four gates then died at "Setup SSH" — `ssh-keyscan` to the Hostinger endpoint timed out at 5 s. `gh run rerun --failed` succeeded four minutes later; transient on Hostinger's side, no site change in between. Lesson: a Setup-SSH failure after green gates is infra, rerun before touching anything.
+
+**Live verification:** origin last-modified = deploy time; cache-busted fetch of 6 FAQ pages → 0 defects; full crawl 179/179 → quote-wrapped strings 0 across 150 FAQPage pages, 0 non-200, 0 invalid JSON-LD, 0 canonical≠self.
+
+**Weekly health (AC-004):** `2026-12-19.json` HEALTHY — 179 URLs, coverage 179/179, 35/35 redirects, 0 leaks.
+
+**Traffic read (Rybbit, 12/19):** 30d 7,346 sessions (Oct-28: 4,261). Google referrals 2,505/30d vs 416 on Oct 28 — KPI "Google 1,500/30d by Jan" already met; the 11-18 canonical/noindex fix is the likely cause. Weekly 2,257→1,738 (−23%), entirely Google (889→549) off a spike; DDG/Bing flat. Affiliate clicks 87/30d (Oct-28: 105) — new Google traffic lands on informational pages (neighbor-stealing-electricity 395 views/30d is #1), session→click ~2.5%→~1.2%. Buyer path on the new top informational pages is the next monetization lever.
+
+**Found, not fixed (scope discipline):** T-010 — `layouts/_default/search.html:54` has the identical double-encoding on the search index (`"title":"\"Furnace Won't Turn On?...\""` on every entry). T-011 — 6/610 FAQ answers start with a space (`plainify` output not trimmed). Both logged in TASKS.md.
+
+**Quality gates:** `npm run verify` exit 0; `qa_content --built public` OK (68 audit flags unchanged); `npm test` OK; CI green on rerun.

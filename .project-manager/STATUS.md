@@ -1,8 +1,14 @@
 # STATUS — utilityexplained AdSense Restoration
 
-**As of:** 2026-11-27 (PM day 20)
-**Milestone:** M-001 COMPLETE (T-001/T-002 closed at the ≥1,500-word definition of done); M-002 COMPLETE (4 waves shipped); M-003 on cadence (3 artifacts); M-004 FINALIZED (FINAL-GO-NOGO.md — GO, checklist complete)
-**Active task:** **Edgar submits the re-review by Nov 28 (window closes).** Site side is ready.
+**As of:** 2026-12-19 (PM day 42)
+**Milestone:** M-001 COMPLETE (T-001/T-002 closed at the ≥1,500-word definition of done); M-002 COMPLETE (4 waves shipped); M-003 on cadence (4 artifacts); M-004 FINALIZED (FINAL-GO-NOGO.md — GO, checklist complete)
+**Active task:** **Edgar: confirm the re-review was submitted (AC-006 — no record on disk since 11/27); then capture Google's decision (M-005).** Site side is ready and was re-verified clean on 12/19.
+
+## Done (2026-12-19)
+- **Weekly health check → HEALTHY** (`adsense-audit/data/health/2026-12-19.json`): 179 sitemap URLs, sweep coverage 179/179, 35/35 redirects, key pages 200, 0 leaks, Rybbit 7d 1,784 sessions. Live origin last-modified matched the 11-27 commit before today's deploy; www/http/index.html/page-1 variants all 301 correctly.
+- **T-008 CLOSED (commit 98b26c72, CI run 50513477096, live-verified):** FAQPage JSON-LD no longer double-encodes question names / answer texts. Root cause was html/template JS-context escaping of a bare `jsonify` inside `<script>`; fix is `| safeJS` in `themes/adsense-base/layouts/partials/faq-schema-render.html`. Identity diff HEAD→fixed build: exactly 150 files changed (all FAQPage pages), 0 changes outside ld+json blocks, 610 strings. Gate added to `scripts/check_rendered_output.py` (CI + `npm run verify`): RED on HEAD build = 1,220 defects / 150 pages; GREEN after fix. `crawl.py` gained `faq_quoted`. **Post-deploy full crawl: 179/179, quote-wrapped strings 0 across 150 FAQ pages, 0 non-200, 0 invalid JSON-LD, 0 canonical≠self.** New backlog from the same investigation: T-010 (search index has the identical double-encoding — not touched), T-011 (6/610 answers start with a space).
+- CI note: the first run of 98b26c72 failed at "Setup SSH" (ssh-keyscan to the Hostinger endpoint timed out after 5s — all four gates had already passed); `gh run rerun --failed` succeeded ~4 min later. Transient on Hostinger's side; watch for recurrence.
+- Traffic read (Rybbit, pulled 12/19): 30d 7,346 sessions (Oct-28 card: 4,261). **Google referrals 2,505/30d vs 416 on Oct 28 — the "1,500/30d by Jan" KPI is already beaten**, most plausibly the 11-18 canonical/noindex fix. Weekly pullback 2,257→1,738 (−23%) is entirely Google (889→549) off a spike; DDG/Bing flat. Affiliate clicks 87/30d (Oct-28: 105): the new Google traffic lands on informational pages, so session→click fell ~2.5%→~1.2%.
 
 ## Done (2026-11-27)
 - **GSC "Excluded by noindex" list triaged — EXPECTED, no defect (artifact: `adsense-audit/data/health/2026-11-27-gsc-triage.json`).** Edgar supplied 10 example URLs + "316 pending". 9 are tag pages: noindex is the designed outcome (Entry 30), canonical suppressed since the Nov-18 fix (commits 5f987cc7+7b0b92c0), 0 tag URLs in the sitemap; live-verified `noindex, follow` with no canonical; the slash-less duplicates 301 to the slash form. The 10th, `/blog/why-is-my-electricity-bill-so-high-in-winter/`, is a retired slug → 301 to the indexable pillar (in sitemap); GSC's "noindex" is its stale last crawl of the pre-Nov-18 alias stub and will become "Page with redirect". Full retired-slug probe: **61/61 return 301, 38/38 destinations 200.** The "316 pending" is the Validate-fix queue draining — tag URLs are moving from "Duplicate, Google chose different canonical" to "Excluded by noindex", which is the fix succeeding. Owner guidance: do not re-validate or resubmit; let it finish (days–weeks).
@@ -24,9 +30,9 @@
 ## Next actions
 1. **Edgar: AdSense console → Sites → Request review, by Nov 28.** Then record the date here (AC-006).
 2. T-009: let the GSC duplicate-canonical validation drain (316 pending on 11-27); spot-check in the weekly health run — no site action, do not re-validate
-3. T-008: FAQPage JSON-LD quote-wrapping fix (149 pages) — own commit with a programmatic gate, after submission
+3. ~~T-008~~ DONE 12/19. Optional hygiene backlog: T-010 (search-index double-encoding, same root cause), T-011 (6 FAQ answers with leading space)
 4. T-003: recheck zero-traffic pages in Rybbit; add inbounds only if still 0
-5. Weekly: rerun adsense-audit/health_check.py while waiting (next ~Dec 4; now fails on sweep-coverage drift)
+5. Weekly: rerun adsense-audit/health_check.py (done 12/19 → HEALTHY; next ~Dec 26)
 6. T-005: Associates baseline — needs Edgar's dashboard access method
 7. Post-submission: capture Google's decision (M-005); revenue tracking begins (M-006)
 
@@ -34,6 +40,10 @@
 - Contract parameters still unconfirmed by Edgar: ≥$25 revenue number (AC-008)
 - T-005: Associates dashboard access method for baseline
 - Image backend after Magica shuts down Dec 1 (Spiral migration) — owner decision; only blocks new image batches
+
+## Health snapshot (2026-12-19)
+- 179 URLs live, all gates green on a 179/179 sweep (0 non-200, 0 h1≠1, 0 invalid JSON-LD, 0 canonical≠self, 0 FAQ quote-wrapped strings); 35/35 redirects correct; sitemap 179
+- Rybbit 7d: 1,784 sessions (prior 7d: 2,257); 30d: 7,346
 
 ## Health snapshot (2026-11-27)
 - 179 URLs live, all gates green on a 179/179 sweep; 35/35 redirects correct; CI green (46103766368, e9d794eb); sitemap 179

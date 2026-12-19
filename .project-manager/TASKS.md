@@ -61,12 +61,16 @@
 - Objective: full 174-page sweep + all ACs evidence + GO/NO-GO recommendation to Edgar
 - Evidence: 2026-11-18 full crawl all-green; AC-001..004 checked in contract
 
-## T-008: FAQPage JSON-LD double-quotes every question name and answer (site-wide, 149 pages)
-- Status: Backlog (discovered 2026-11-27 during T-001/T-002 verification)
+## T-008: FAQPage JSON-LD double-quotes every question name and answer (site-wide, 150 pages)
+- Status: **DONE 2026-12-19 (commit 98b26c72, deployed via CI run 50513477096, live-verified)**
 - Priority: Medium
-- Milestone: none yet (new)
-- Objective: decide whether to fix — `themes/adsense-base/layouts/partials/faq-schema-render.html` emits `"name": {{ $faq.q | jsonify }}`, and the live output is `"name":"\"How many gallons is one CCF?\""` — the JSON string's CONTENT carries literal quote characters (same for `acceptedAnswer.text`). Valid JSON, parses, but Google sees questions wrapped in quote marks on every FAQ page. Pre-existing (present in the Nov-7 baseline build and in untouched articles); NOT introduced by T-001/T-002. Left out of that commit on scope discipline — a theme-partial change touching 149 pages' schema needs its own build + gate run.
-- Verification: after a fix, `json.loads` every FAQPage block and assert `name == name.strip('"')` on all 149 pages; grep built tree for `\"name\":\"\\\"`
+- Milestone: post-submission hygiene
+- Objective: decide whether to fix — `themes/adsense-base/layouts/partials/faq-schema-render.html` emits `"name": {{ $faq.q | jsonify }}`, and the live output was `"name":"\"How many gallons is one CCF?\""` — the JSON string's CONTENT carried literal quote characters (same for `acceptedAnswer.text`). Valid JSON, parsed, but Google saw questions wrapped in quote marks on every FAQ page. Pre-existing (present in the Nov-7 baseline build and in untouched articles); NOT introduced by T-001/T-002.
+- Root cause: html/template JS-context escaping — `jsonify` returns a plain string, and a bare `{{ }}` inside `<script>` is emitted as an escaped JS string value, so the already-quoted JSON string got quoted again. Same lesson `head.schema.html:171` already documents (`jsonify | safeJS`).
+- Fix: `| safeJS` on both `name` and `acceptedAnswer.text` in the partial. Identity diff HEAD vs fixed build: 1,919 files each, exactly 150 changed (all FAQPage pages), 0 files changed outside ld+json blocks.
+- Gate (written first, watched fail): `scripts/check_rendered_output.py` parses every ld+json block, walks FAQPage nodes incl. `@graph`, fails on any name/text wrapped in literal quotes AND on any unparseable block. RED on HEAD build: 1,220 defects / 150 pages, 0 unparseable. GREEN on fixed build. Runs in CI ("Verify rendered output") and `npm run verify`. Live side: `adsense-audit/crawl.py` gained a per-page `faq_quoted` field + sweep summary line.
+- Verification (live, 2026-12-19 after deploy): full crawl 179/179 — `FAQPage quote-wrapped strings: 0 across 0 page(s)`; 150 FAQPage pages; 610 entities; 0 invalid JSON-LD; origin last-modified = deploy time; cache-busted fetches of 6 pages clean.
+- Residual (not fixed, logged as T-010/T-011): the search index has the same double-encoding; 6 of 610 FAQ answers start with a space.
 
 ## T-009: GSC duplicate-canonical validation — monitor the drain (no site action)
 - Status: Monitoring (opened 2026-11-27 from Edgar's "Excluded by noindex" paste)
@@ -77,5 +81,17 @@
 - Rules: do NOT re-validate or resubmit (no effect); do NOT re-enable tag indexing mid-validation (D-005 — would recreate the cluster). Close when GSC shows the duplicate report passed validation. Spot-check: weekly health run.
 - Unexpected states to escalate: any money/article URL under "Excluded by noindex" that is NOT a retired slug; any retired slug returning 200 or 404; "Duplicate" rows growing rather than shrinking over two weekly checks
 
+## T-010: Search index double-encodes every title/description (same root cause as T-008)
+- Status: Backlog (found 2026-12-19 during T-008)
+- Priority: Low (search page has negligible traffic; not a ranking surface)
+- Objective: `layouts/_default/search.html:54` emits `{"title":{{ .Title | jsonify }},...}` inside a `<script>` — identical html/template JS-context double-encoding. Built output: `{"title":"\"Furnace Won't Turn On?...\"","desc":"\"..."` on every index entry, so the client-side search index stores literal quote marks around each title/description.
+- Fix: `| safeJS` on each jsonify in that line. Gate: extend `check_rendered_output.py` to parse the search-index block and assert no title/desc starts+ends with `"`. Keep it a separate commit (T-008's diff was confined to ld+json blocks by design).
+
+## T-011: 6 FAQ answers start with a leading space in FAQPage JSON-LD
+- Status: Backlog (found 2026-12-19 during T-008; pre-existing)
+- Priority: Low (cosmetic; Google normalizes whitespace)
+- Objective: `faq.html` stores `.Inner | markdownify | plainify` — for 6 of 610 answers the plainified text begins with a space. Fix would be `strings.TrimSpace` around the stored value; verify the rendered HTML answer is byte-identical (only the stored copy changes).
+
 ## Completed (this project)
 - 2026-11-07: full audit + 4 remediation waves + review pass + literal-heading fix (commits 8cf33631..2156ef42) — evidence: adsense-audit/, session verification reports
+- 2026-12-19: T-008 FAQPage JSON-LD quote-wrap fix + CI gate + live-sweep field (commit 98b26c72) — evidence: live crawl 179/179, faq_quoted 0 across 150 FAQPage pages; health artifact 2026-12-19.json HEALTHY
