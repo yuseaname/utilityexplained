@@ -68,6 +68,10 @@ Two practical notes before you dial:
 - **The meter and its fittings belong to the utility.** Water pooling specifically around the meter connections — or a box that won't stop filling with the indicator still — is nearly always a utility work order, not a plumbing bill. Don't excavate, don't tighten anything on the meter; tampering with it is prohibited nearly everywhere. The ownership boundary, and what to do when the utility says "not ours," is covered in the [responsibility guide](/blog/who-responsible-water-leak-before-after-meter/).
 - **Photograph the box and the meter before and after.** If this turns out to be a bill event, the timestamped photos are the case file for both the boundary determination and the [leak-adjustment request](/blog/water-bill-leak-adjustment-how-to-get-credit/). [1]
 
+If the indicator was spinning, you have a leak somewhere between the meter and the house — and the cheapest way to narrow it to a room is to rule out the usual indoor suspects first. A pack of contact sensors under the water heater, behind the washing machine, and at the toilet bases will tell you within a day whether it's a fixture; if every sensor stays dry while the indicator keeps turning, the leak is in the yard run or under the slab, and that's the plumber-with-a-locator call rather than a guessing game.
+
+{{< product-box asin="B0DQLFC3Q6" name="Govee Water Leak Detectors (5-pack)" label="Rule the house in or out" description="Contact sensors that alarm the moment they touch water and ping your phone, so you learn which fixture is leaking rather than which wall to open. Five to a pack: water heater pan, washer box, two toilets, and the kitchen sink cabinet." button="Check price on Amazon" >}}
+
 ## "Who do I call tonight?" — the urgency ladder
 
 {{< visual src="/images/articles/water-meter-box-full-of-water/urgency-ladder.webp" alt="Three-rung urgency ladder for a wet meter box: monitor at home after rain, call the utility business line for a still-meter refill, and call the utility emergency line for water surfacing or flowing at the box." wide="true" >}}
@@ -85,6 +89,10 @@ If the surfacing water is on your side of the meter — indicator spinning, and 
 Winter is also when the pipes *leading to* the box are most at risk — if you're preparing for a hard-freeze forecast, the [keep-pipes-from-freezing ladder](/blog/how-to-keep-pipes-from-freezing/) covers the whole house side, from dripping the right faucet to heat cable on the chronic problem run.
 
 Box flooding clusters twice a year: spring rains, and freeze-thaw cycles. In cold-winter areas, standing water in a meter box is a freeze risk to the meter and the service-line fitting — water that freezes in the box can split fittings and the box itself, turning weather into a genuine leak. If your box stands wet through a hard-freeze forecast, that upgrades step 2 above to a same-week call: many utilities will pump or insulate a flood-prone box on request. A broken lid — the other freeze casualty — is also utility property to replace; don't improvise a cover that seals moisture in. [2]
+
+For a one-off look at the dial, a bucket or a scoop does the job. If the box refills every storm and you're bailing it repeatedly — or it floods deep enough to sit over the fitting ahead of a freeze — a small submersible utility pump clears it in a minute and runs off an extension cord. Pump the box, not the meter: the assembly stays untouched, and the water goes onto the ground away from the lid.
+
+{{< product-box asin="B000X05G1A" name="Superior Pump 91250 Submersible Utility Pump" label="Clear the box without bailing" description="A 1/4 HP thermoplastic utility pump rated at 1,800 gallons per hour on a 10-foot cord — it sits on the box floor and pulls standing water down to a shallow residue, which is all you need to read the dial. Small enough to store in the garage for the next flood-prone season." button="Check price on Amazon" >}}
 
 The cheap long-term upgrade for box-and-yard-run worries is a strap-on meter monitor: it reads the meter continuously and flags slow flow weeks before any box tells you — [point sensors vs. whole-home monitors](/blog/point-sensor-vs-whole-home-water-leak-when-to-upgrade/) compares the options.
 
