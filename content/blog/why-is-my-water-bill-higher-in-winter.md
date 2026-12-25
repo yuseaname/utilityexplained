@@ -21,7 +21,7 @@ sources:
 
 ## Quick Answer
 
-**A higher winter water bill is usually not more water use — it is rate seasonality (winter sewer averaging set by January/March usage), a longer billing cycle, or a hidden leak that finally crossed a tier boundary.** Compare billing days and last winter's statement first.
+**A higher winter water bill is usually not more water use — it is rate seasonality (winter sewer averaging set by January/March usage), a longer billing cycle, or a hidden leak that finally crossed a tier boundary.** Compare billing days and last winter's statement first. Household leaks alone waste about 9,400 gallons a year for the average family [1][2], and fixing the easy ones trims roughly 10 percent off the water bill [3] — that happens even when outdoor use is near zero.
 
 ## The problem: winter should be cheaper, but your bill went up {#problem}
 
@@ -38,31 +38,6 @@ sources:
               If you want the basics first, start with
               <a href="/water-explained/"> Water Service Explained</a>.
             </p>
-
-<ul>
-              <li><a href="#quick-answer">The short answer</a></li>
-              <li><a href="#billing-days">Longer billing cycle</a></li>
-              <li><a href="#indoor-leaks">Indoor leaks and running toilets</a></li>
-              <li><a href="#hot-water">More hot water use</a></li>
-              <li><a href="#freeze-thaw">Freeze-thaw pipe stress and burst pipes</a></li>
-              <li><a href="#guests">Holiday guests and increased occupancy</a></li>
-              <li><a href="#rate-changes">Rate changes and billing-cycle shifts</a></li>
-              <li><a href="#sewer-average">Sewer averaging changes</a></li>
-              <li><a href="#estimated">Estimated reads and true-ups</a></li>
-              <li><a href="#misconceptions">Common misconceptions</a></li>
-              <li><a href="#faqs">FAQs</a></li>
-            </ul>
-
-## The short answer {#quick-answer}
-
-Winter water bills rise most often because of a longer billing cycle,
-              hidden indoor leaks, more hot water use, or a sewer averaging change.
-              Freeze-thaw cycles can also stress pipes and cause hidden leaks that
-              show up on your bill. The average family wastes 9,400 gallons per year
-              from household leaks [1][2], and fixing easily corrected leaks saves
-              about 10 percent on water bills [3]. Those changes happen even when
-              outdoor use is near zero.
-
 
 ## Longer billing cycle {#billing-days}
 
@@ -93,6 +68,9 @@ Winter water bills rise most often because of a longer billing cycle,
               <a href="/blog/water-meter-leak-indicator-explained/"> the leak indicator</a>.
             </p>
 
+The dye test catches the toilet; it does nothing for the silent ones — a supply line weeping under a sink, a water-heater pan filling slowly, a fitting that started dripping after a hard freeze. A few contact sensors at those spots alarm and ping your phone the moment water appears, which is how a winter leak gets found in a day instead of on the next bill. If the sensors stay dry while the meter says water is moving, the leak is in a wall or the yard run, and that is the plumber's locator, not yours.
+
+{{< product-box asin="B0DQLFC3Q6" name="Govee Water Leak Detectors (5-pack)" label="Catch the leaks you cannot hear" description="Contact sensors that alarm and send phone alerts the instant they touch water — place them under the kitchen and bath sinks, in the water-heater pan, behind the washing machine, and at the toilet supply line, the five places winter leaks hide. 9 percent of homes leak 50 gallons a day or more without a sound; a sensor is how you find out before the bill does." button="Check price on Amazon" >}}
 
 ## More hot water use {#hot-water}
 

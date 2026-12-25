@@ -19,7 +19,7 @@ sources:
 
 ## Quick Answer
 
-**Summer water bills spike from irrigation — lawn watering can triple or quadruple a household's water use in peak months, and sewer charges often follow the water meter.** Check your sprinkler schedule and your utility's irrigation meter or summer sewer-averaging rules before assuming a leak.
+**Summer water bills spike from irrigation — lawn watering can triple or quadruple a household's water use in peak months, and sewer charges often follow the water meter.** Check your sprinkler schedule and your utility's irrigation meter or summer sewer-averaging rules before assuming a leak. Outdoor watering is more than 30 percent of household use nationwide on average and up to 60 percent in arid regions [1][2], and a tiered rate makes that extra summer usage bill at a higher per-unit price, so the increase feels larger than the gallons.
 
 ## The problem: summer arrives and your bill suddenly feels out of control {#problem}
 
@@ -40,29 +40,6 @@ sources:
               For the big-picture water billing model, start with:
               <a href="/water-explained/"> Water Service Explained</a>.
             </p>
-
-<ul>
-              <li><a href="#quick-answer">The quick answer</a></li>
-              <li><a href="#first-check">The first three things to check</a></li>
-              <li><a href="#reasons">7 common reasons summer bills rise</a></li>
-              <li><a href="#tiered">How tiered pricing can make the increase feel bigger</a></li>
-              <li><a href="#leaks">How to rule out a hidden leak quickly</a></li>
-              <li><a href="#reduce">How to reduce summer water use (without weird tricks)</a></li>
-              <li><a href="#misconceptions">Common misconceptions</a></li>
-            </ul>
-
-## The quick answer {#quick-answer}
-
-Water bills are often higher in summer because outdoor watering jumps—outdoor water use accounts for more than 30 percent of total household water use on average nationwide, and up to 60 percent in arid regions [1][2]—while household leaks can silently waste 9,400 gallons per year even before summer irrigation starts [2]. If your utility uses tiered pricing, the extra summer usage is billed at a higher per-unit rate, making the increase feel larger.
-            <p>
-              The fastest way to tell what is happening is to compare:
-            </p>
-            <ul>
-              <li>Usage units (gallons/CCF) month to month</li>
-              <li>Billing days (a longer cycle can add a week of use)</li>
-              <li>Whether your rate per unit changed as you used more</li>
-            </ul>
-
 
 ## The first three things to check {#first-check}
 

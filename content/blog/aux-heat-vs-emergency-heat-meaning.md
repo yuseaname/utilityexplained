@@ -15,8 +15,6 @@ keywords: ["aux heat vs emergency heat", "heat pump savings", "therms", "thermos
 image: "/images/articles/aux-heat-vs-emergency-heat-meaning/aux-heat-vs-emergency-heat-meaning_hero_v2.webp"
 ---
 
-## The short answer {#quick-answer}
-
 ## Quick Answer
 
 **Aux Heat** (auxiliary heat) usually means your heat pump
