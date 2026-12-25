@@ -88,6 +88,10 @@ If you want to monitor multiple devices at once, [smart plugs with monitoring](/
 
 {{< product-box asin="B08LN3C7WK" name="Kasa Smart Plug w/ Energy Monitoring" label="Continuous Tracking" description="Unlike a manual meter, these smart plugs log energy usage over time to an app on your phone. You can see exactly when a device spikes and how much it costs you per day." button="Check price on Amazon" >}}
 
+One limitation of both: plug-level meters only see what goes through an outlet. The main breaker test is a single snapshot, and phantom draw tends to be intermittent—a well pump, a heater, or a shared circuit that only runs overnight. If the breaker test came back clean but the bill still says otherwise, the continuous version of the same diagnostic is clamping the mains in your own panel and logging whole-house draw for a week, so you can see what the house pulls at 3 a.m. when everything should be off.
+
+{{< product-box asin="B0C79PNK84" name="Emporia Vue 3 with 16 Circuit Sensors" label="The week-long version of the breaker test" description="CT clamps meter your mains plus up to 16 individual circuits, so the whole-house draw is logged hour by hour in the app and you can spot the circuit that runs when nothing should. Installs on your side of the meter, inside the panel: it is a live-panel job, so use an electrician unless you are experienced with panel work. Solar-ready, UL certified." cart="true" >}}
+
 ## Summary of Potential Costs
 
 Using the verified EIA 2025 average of **17.30¢/kWh** [1], here is what "stolen" or "leaked" power actually costs you:
