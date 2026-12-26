@@ -18,7 +18,7 @@ sources:
 
 ## Quick Answer
 
-**A typical 5,000 BTU window AC costs about $0.09 per hour to run, while a larger 12,000 BTU unit costs roughly $0.22 per hour at the June 2026 national average rate of {{< stat "electric_rate_jun2026" >}}. Portable AC units are generally less efficient, costing 15–30% more than window units of the same cooling capacity due to heat bleed from the exhaust hose and lower real-world SACC ratings.** The honest way to track your cooling spend is to measure the unit's actual draw with a tool like the {{< amazon asin="B00009MDBU" text="Kill A Watt P4400" >}} to see exactly how many kilowatt-hours your specific room and climate require.
+**A typical 5,000 BTU window AC costs about $0.09 per hour to run, while a larger 12,000 BTU unit costs roughly $0.22 per hour at the June 2026 national average rate of {{< stat "electric_rate_jun2026" >}}. Portable AC units are generally less efficient, costing 15–30% more than window units of the same cooling capacity due to heat bleed from the exhaust hose and lower real-world SACC ratings.** The honest way to track your cooling spend is to measure the unit's actual draw with a tool like the {{< amazon asin="B09BQNYMMM" text="plug-in watt meter (about $12)" >}} to see exactly how many kilowatt-hours your specific room and climate require.
 
 {{< affiliate-disclosure >}}
 
@@ -108,7 +108,7 @@ The numbers above are planning estimates. Your actual cost depends on how well y
 
 The **Kill A Watt P4400** is the industry standard for this. You plug the AC into the meter, and the meter into the wall. It will track the cumulative kilowatt-hours used over a day or a week.
 
-{{< product-box asin="B00009MDBU" name="P3 International P4400 Kill A Watt" label="Measure your AC's real cost" description="The classic electricity usage monitor. Plug your window or portable AC into it for 24 hours to see exactly how many kWh it consumes. Multiply by your utility rate to find your true daily cost." button="Check price on Amazon" >}}
+{{< product-box asin="B09BQNYMMM" name="Watt Meter Power Meter Plug (7-Mode Electricity Usage Monitor)" label="Measure your AC's real cost" description="A budget electricity usage monitor. Plug your window or portable AC into it for 24 hours to see exactly how many kWh it consumes. Multiply by your utility rate to find your true daily cost." button="Check price on Amazon" >}}
 
 If you want to monitor your usage remotely or set schedules to save money, a smart plug with energy monitoring is a modern alternative. These are especially useful for ensuring your AC isn't contributing to [phantom power draw](/blog/phantom-power-draw-explained/) when it's turned "off" but still plugged in.
 

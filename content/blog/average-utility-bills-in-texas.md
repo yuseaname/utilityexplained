@@ -99,7 +99,7 @@ Water and sewer are set by your city or water district — two neighbors across 
 
 In a shopping state, an above-average bill has two suspects: the plan or the usage. Check the plan first (it's a two-minute bill lookup), then measure usage before spending on anything:
 
-{{< product-box asin="B00009MDBU" name="P3 Kill A Watt P4400 Electricity Usage Monitor" label="Find what's actually drawing the power" description="Plug-in meter that shows any appliance's true watts, kWh, and projected monthly cost at the outlet. The cheapest way to find which device explains the gap between your bill and the state average. P3 International spec: 0.2% accuracy, 120V/15A, UL listed." button="Check price on Amazon" >}}
+{{< product-box asin="B09BQNYMMM" name="Watt Meter Power Meter Plug (7-Mode Electricity Usage Monitor)" label="Find what's actually drawing the power" description="Plug-in meter that shows any appliance's true watts, kWh, and projected monthly cost at the outlet. The cheapest way to find which device explains the gap between your bill and the state average." button="Check price on Amazon" >}}
 
 The [electricity cost calculator](/calculators/electricity-cost/) does the watts × hours × rate math with your own numbers, and [how to lower your electric bill: the complete guide](/blog/how-to-lower-electric-bill-complete-guide/) ranks the fixes — free moves before paid ones. And if the bill math keeps pointing upward, [what solar actually costs in Texas](https://solarpoweredproject.com/guides/solar-panel-cost-texas.html) is the companion decision page.
 

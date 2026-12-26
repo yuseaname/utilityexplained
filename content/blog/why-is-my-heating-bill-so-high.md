@@ -48,7 +48,7 @@ Older furnaces use PSC (Permanent Split Capacitor) motors; newer ones use ECM (e
 *   **PSC motors (most older furnaces):** a clogged filter *lowers* the motor's instantaneous draw slightly — but it also cuts the airflow carrying heat out of the heat exchanger. The furnace then runs longer to hit the same thermostat setting, so the blower's total kWh for the month climbs even though its wattage reads lower. The safety limit switches cycling the burner off on overheating add their own inefficiency.
 *   **ECM motors (variable-speed):** these ramp up to maintain airflow against the restriction, so a dirty filter shows up directly as higher wattage — often a substantial increase over a clean-filter baseline.
 
-Either way, the filter is the first $15 fix to try before suspecting the motor itself. If you want hard numbers on a plug-in device, a {{< amazon asin="B00009MDBU" text="Kill A Watt P4400" >}} will time any 120V appliance, though the furnace blower itself is usually hard-wired.
+Either way, the filter is the first $15 fix to try before suspecting the motor itself. If you want hard numbers on a plug-in device, a {{< amazon asin="B09BQNYMMM" text="plug-in watt meter (about $12)" >}} will time any 120V appliance, though the furnace blower itself is usually hard-wired.
 
 {{< visual src="/images/articles/why-is-my-heating-bill-so-high/blower-motor-draw.webp" alt="Diagram showing a furnace blower motor with an ammeter showing high current draw due to a clogged MERV filter." wide="true" >}}
 

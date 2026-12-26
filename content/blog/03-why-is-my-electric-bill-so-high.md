@@ -35,7 +35,7 @@ A higher electric bill can result from higher electricity use, a higher electric
 
 EIA explains that residential electric bills reflect both grid-delivered electricity use and the retail electricity price.[1] There is no single normal kWh amount or dollar bill for every home.
 
-**Next step:** If your bill jumped, start with [how to read your electric bill](/blog/how-to-read-your-electric-bill/) for a line-by-line walkthrough, then see the [electric bill breakdown](/blog/electric-bill-breakdown-understanding-line-items/) to decode every charge category. If the statements match and usage is the culprit, a {{< amazon asin="B00009MDBU" text="plug-in watt meter like the P3 Kill A Watt" >}} will name the appliance responsible in about a day of monitoring.
+**Next step:** If your bill jumped, start with [how to read your electric bill](/blog/how-to-read-your-electric-bill/) for a line-by-line walkthrough, then see the [electric bill breakdown](/blog/electric-bill-breakdown-understanding-line-items/) to decode every charge category. If the statements match and usage is the culprit, a {{< amazon asin="B09BQNYMMM" text="plug-in watt meter (about $12)" >}} will name the appliance responsible in about a day of monitoring.
 
 ## Start With the Bill, Not a Guess
 
@@ -64,7 +64,7 @@ Do not assume that a bill increase proves a faulty meter, electricity theft, or 
 
 The one tool that ends the guessing: a plug-in usage meter. Put it on the appliance you suspect, leave it 24 hours, and read the kWh and projected cost off the screen — a device that still draws watts while it is nominally off is a standby (vampire) load, and only a meter can make that draw visible.
 
-{{< product-box asin="B00009MDBU" name="P3 Kill A Watt P4400 Electricity Usage Monitor" label="Diagnose before you spend" description="Displays watts, kWh, and projected annual cost for anything you plug into it. 0.2% accuracy, 120V/15A, UL listed (P3 International spec sheet). This is step one of the diagnosis sequence above — it tells you whether the problem is the fridge, the space heater, or nothing electrical at all." button="Check price on Amazon" >}}
+{{< product-box asin="B09BQNYMMM" name="Watt Meter Power Meter Plug (7-Mode Electricity Usage Monitor)" label="Diagnose before you spend" description="Displays watts, kWh, and projected annual cost for anything you plug into it. This is step one of the diagnosis sequence above — it tells you whether the problem is the fridge, the space heater, or nothing electrical at all." button="Check price on Amazon" >}}
 
 Want the whole-house picture instead of one outlet at a time? A circuit-level monitor shows which of your breakers is actually eating the budget:
 

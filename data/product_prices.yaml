@@ -5,10 +5,10 @@
 # after that it silently stops rendering until re-verified — a stale price can
 # never display. Run `python3 scripts/check_price_bands.py` monthly to see what
 # needs re-verification.
-B00009MDBU:
-  band: "$25–35"
-  checked: 2026-10-30
-  source: "live Amazon listing (P4400, $29.99 buybox); prior dossier check 2026-08-30 ($15–30 band)"
+B09BQNYMMM:
+  band: "$10–15"
+  checked: 2026-12-25
+  source: "live Amazon listing 2026-12-25 ($12.49 buybox, 4.6★/8,854, 'Overall Pick'); replaced Kill A Watt B00009MDBU — 63 lifetime clicks, 0 orders (Nov export), $15.97 today"
 B0DQLFC3Q6:
   band: "$60–75"
   checked: 2026-10-30

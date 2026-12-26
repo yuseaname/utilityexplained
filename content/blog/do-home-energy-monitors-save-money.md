@@ -102,7 +102,7 @@ And if the decisions the data pushes are big ones — replacement, rate plan, ev
 
 For ongoing visibility rather than one-off checks, energy-monitoring smart plugs carry the job into the app era — [this site's smart-plug guide](/blog/best-smart-plugs-standby-power/) covers which plugs meter energy and how to use them safely. When you want the simplest instrument of all, nothing to pair and nothing to configure, the classic plug-in meter is still the standard.
 
-{{< product-box asin="B00009MDBU" name="P3 Kill A Watt P4400" label="Measure before you budget" description="Plug-in meter for any 120V outlet load up to 1875 W — live watts and cumulative kWh for the one appliance you suspect most. No app, no panel, no electrician." button="Check price on Amazon" >}}
+{{< product-box asin="B09BQNYMMM" name="Watt Meter Power Meter Plug (7-Mode Electricity Usage Monitor)" label="Measure before you budget" description="Plug-in meter for 120V outlet loads — live watts and cumulative kWh for the one appliance you suspect most. No app, no panel, no electrician." button="Check price on Amazon" >}}
 
 {{< visual src="/images/articles/do-home-energy-monitors-save-money/renter-vs-owner-paths.webp" alt="Two upgrade lanes compared: panel-installed monitors for owners and plug-in meters or monitoring smart plugs for renters." wide="true" >}}
 

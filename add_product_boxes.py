@@ -8,7 +8,7 @@ Idempotent.
 """
 import re
 
-KILL = 'B00009MDBU'; KASA = 'B0D9B6MXGS'; GOVEE = 'B07QP153GT'
+KILL = 'B09BQNYMMM'  # 2026-12-25: swapped from Kill A Watt B00009MDBU (0 orders on 63 clicks); KASA = 'B0D9B6MXGS'; GOVEE = 'B07QP153GT'
 FLUME = 'B08DX6MP8X'; NEST = 'B0D5BBYRJM'; SIERRA = 'B001W2CEYA'
 
 def box(asin, name, label, desc, btn="Check price on Amazon"):

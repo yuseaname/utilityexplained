@@ -92,7 +92,7 @@ Swap in **your** all-in rate from your bill (total electric charges ÷ total kWh
 
 The one device that ends heater guesswork: a plug-in usage meter on the heater for 24 hours shows real kWh (thermostat cycling included), and the same meter then audits everything else you suspect.
 
-{{< product-box asin="B00009MDBU" name="P3 Kill A Watt P4400 Electricity Usage Monitor" label="Measure before you budget" description="Displays watts, kWh, and projected cost for anything you plug into it — 0.2% accuracy, 120V/15A, UL listed (P3 International spec sheet). Run it on the heater for a day, multiply by your tariff's rate, and the 'what will this cost' question is answered with your data, not a national average." button="Check price on Amazon" >}}
+{{< product-box asin="B09BQNYMMM" name="Watt Meter Power Meter Plug (7-Mode Electricity Usage Monitor)" label="Measure before you budget" description="Displays watts, kWh, and projected cost for anything you plug into it — Run it on the heater for a day, multiply by your tariff's rate, and the 'what will this cost' question is answered with your data, not a national average." button="Check price on Amazon" >}}
 
 ## If You Buy: One Model That Clears the Checklist
 

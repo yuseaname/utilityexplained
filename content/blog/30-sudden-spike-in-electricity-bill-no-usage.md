@@ -44,7 +44,7 @@ If you already know which cause is yours: a rate change points to [fuel adjustme
 
 ---
 
-Last month's electric bill was <strong>$135</strong>. This month it is <strong>$340</strong>. You have not bought any new appliances, you have not added a pool heater, and your daily routine has not changed. A <strong>150% increase</strong> with no explanation is alarming, but it is also one of the most common complaints utility customer service departments handle. Here is a systematic guide to diagnosing and resolving a sudden spike in your electricity bill. If the bill paperwork checks out, the fastest way to catch the appliance thief is a {{< amazon asin="B00009MDBU" text="plug-in watt meter like the P3 Kill A Watt" >}} — the usage audit below shows exactly where it fits.
+Last month's electric bill was <strong>$135</strong>. This month it is <strong>$340</strong>. You have not bought any new appliances, you have not added a pool heater, and your daily routine has not changed. A <strong>150% increase</strong> with no explanation is alarming, but it is also one of the most common complaints utility customer service departments handle. Here is a systematic guide to diagnosing and resolving a sudden spike in your electricity bill. If the bill paperwork checks out, the fastest way to catch the appliance thief is a {{< amazon asin="B09BQNYMMM" text="plug-in watt meter (about $12)" >}} — the usage audit below shows exactly where it fits.
 
 {{< spike-triage >}}
 
@@ -231,7 +231,7 @@ To systematically investigate a usage spike, conduct a home electricity audit:
 
 2. **Perform a circuit-by-circuit test:** Turn off all breakers except one. Wait 15 minutes and read the meter. The difference from zero represents the consumption of that circuit. Repeat for each circuit. This identifies which circuit is consuming the most power.
 
-3. **Use a Kill A Watt meter:** Plug individual appliances into a Kill A Watt meter (<strong>$25–$40</strong>) to measure their actual consumption. Test refrigerators, freezers, space heaters, and any device you suspect may be malfunctioning.
+3. **Use a Kill A Watt meter:** Plug individual appliances into a plug-in watt meter (<strong>about $12–16</strong>) to measure their actual consumption. Test refrigerators, freezers, space heaters, and any device you suspect may be malfunctioning.
 
 The two tools below answer the same question — “which device is driving the spike?” — at different depths. Match the tool to how much of the house you need to see (price bands are on the boxes):
 
@@ -241,7 +241,7 @@ The two tools below answer the same question — “which device is driving the 
 | Watch several outlets over weeks | Tapo P110M (2-pack) | Per-outlet logs, schedules, remote shutoff |
 | See every circuit in the house | Emporia Vue 3 kit | Whole-home per-circuit use, real time (panel install) |
 
-{{< product-box asin="B00009MDBU" name="P3 Kill A Watt P4400" label="Find the energy thief" description="The $25 meter the article above is describing. Plug any appliance in and watch its true consumption — refrigerators, freezers, space heaters, and anything you suspect is malfunctioning." button="Check price on Amazon" >}}
+{{< product-box asin="B09BQNYMMM" name="Watt Meter Power Meter Plug (7-Mode Electricity Usage Monitor)" label="Find the energy thief" description="The ~$12 meter the article above is describing. Plug any appliance in and watch its true consumption — refrigerators, freezers, space heaters, and anything you suspect is malfunctioning." button="Check price on Amazon" >}}
 
 The meter finds the thief; the smart plug executes the fix on a schedule. Plug the suspect appliance into a monitoring smart plug, set a schedule in the app, and the device stops running when you don't need it — with per-outlet kWh logging to confirm the fix worked:
 

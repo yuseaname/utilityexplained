@@ -99,7 +99,7 @@ A $196 standardized month assumes 899 kWh at the blended state rate. Real Pennsy
 
 Measure before you spend on anything:
 
-{{< product-box asin="B00009MDBU" name="P3 Kill A Watt P4400 Electricity Usage Monitor" label="Find what's actually drawing the power" description="Plug-in meter that shows any appliance's true watts, kWh, and projected monthly cost at the outlet. The cheapest way to find which device explains the gap between your bill and the state average. P3 International spec: 0.2% accuracy, 120V/15A, UL listed." button="Check price on Amazon" >}}
+{{< product-box asin="B09BQNYMMM" name="Watt Meter Power Meter Plug (7-Mode Electricity Usage Monitor)" label="Find what's actually drawing the power" description="Plug-in meter that shows any appliance's true watts, kWh, and projected monthly cost at the outlet. The cheapest way to find which device explains the gap between your bill and the state average." button="Check price on Amazon" >}}
 
 The [electricity cost calculator](/calculators/electricity-cost/) prices what you measure, and [how to lower your electric bill: the complete guide](/blog/how-to-lower-electric-bill-complete-guide/) walks the fixes cheapest-first. Before any rooftop-solar decision, [where Pennsylvania stands on net metering](https://solarpoweredproject.com/pages/net-metering-by-state-2026.html) is the piece to read.
 

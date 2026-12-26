@@ -98,7 +98,7 @@ A $135 standardized month assumes 899 kWh. From June through September, a single
 
 Measure before you spend on anything:
 
-{{< product-box asin="B00009MDBU" name="P3 Kill A Watt P4400 Electricity Usage Monitor" label="Find what's actually drawing the power" description="Plug-in meter that shows any appliance's true watts, kWh, and projected monthly cost at the outlet. The cheapest way to find which device explains the gap between your bill and the state average. P3 International spec: 0.2% accuracy, 120V/15A, UL listed." button="Check price on Amazon" >}}
+{{< product-box asin="B09BQNYMMM" name="Watt Meter Power Meter Plug (7-Mode Electricity Usage Monitor)" label="Find what's actually drawing the power" description="Plug-in meter that shows any appliance's true watts, kWh, and projected monthly cost at the outlet. The cheapest way to find which device explains the gap between your bill and the state average." button="Check price on Amazon" >}}
 
 From there, the [electricity cost calculator](/calculators/electricity-cost/) turns watts and hours into a monthly dollar figure; [how to lower your electric bill: the complete guide](/blog/how-to-lower-electric-bill-complete-guide/) takes over with fixes ordered from free to big-ticket. Should the math keep trending up after that, [what solar actually costs in Florida](https://solarpoweredproject.com/guides/solar-panel-cost-florida.html) is the companion decision page.
 

@@ -107,7 +107,7 @@ If you want to verify readings yourself, see <a href="/blog/how-to-read-electric
 
 And when you want to verify the kWh side of the bill itself — not the reading, the usage — a plug-in meter is the two-minute way to cross-check what the bill claims your appliances drew:
 
-{{< product-box asin="B00009MDBU" name="P3 Kill A Watt P4400 Electricity Usage Monitor" label="Check the usage behind the line items" description="Plug-in meter that shows any appliance's true watts, kWh, and projected monthly cost at the outlet. The cheapest way to confirm the energy charges on your bill match what your devices actually draw. P3 International spec: 0.2% accuracy, 120V/15A, UL listed." button="Check price on Amazon" >}}
+{{< product-box asin="B09BQNYMMM" name="Watt Meter Power Meter Plug (7-Mode Electricity Usage Monitor)" label="Check the usage behind the line items" description="Plug-in meter that shows any appliance's true watts, kWh, and projected monthly cost at the outlet. The cheapest way to confirm the energy charges on your bill match what your devices actually draw." button="Check price on Amazon" >}}
 
 ## Why bills jump: the most common explanations {#spikes}
 
@@ -118,7 +118,7 @@ Most spikes are not mysterious. They are usually one of these:
 - A change in the rate per kWh or in your rate plan
 - An estimate correction after an actual read[4]
 
-EIA also notes that weather extremes can increase demand for heating and cooling, which can push fuel and electricity prices up.[1] For a troubleshooting checklist, read <a href="/blog/why-is-my-electric-bill-so-high/">why your bill jumped this month</a>. And when the statement itself can't tell you which appliance drove the extra kWh, a {{< amazon asin="B00009MDBU" text="plug-in watt meter like the P3 Kill A Watt (~$30)" position="spikes-measure" >}} names the culprit in about a day of monitoring — the measurement-first step the troubleshooting guide builds on.
+EIA also notes that weather extremes can increase demand for heating and cooling, which can push fuel and electricity prices up.[1] For a troubleshooting checklist, read <a href="/blog/why-is-my-electric-bill-so-high/">why your bill jumped this month</a>. And when the statement itself can't tell you which appliance drove the extra kWh, a {{< amazon asin="B09BQNYMMM" text="plug-in watt meter (about $12)" position="spikes-measure" >}} names the culprit in about a day of monitoring — the measurement-first step the troubleshooting guide builds on.
 
 ## Related Reading
 

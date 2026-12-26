@@ -25,7 +25,7 @@ sources:
 
 **The P3 Kill A Watt P4400 — the classic $25-ish plug-in usage meter — is still the default way to measure one appliance, and it is buyable again after a stock wobble.** But "Kill A Watt" is one product in a four-way toolbox: the **P4456 Kill A Watt Flex** (same idea, newer features, when in stock), an **energy-monitoring smart plug** (measures in an app, over time, from anywhere), the **Emporia Vue 3** (every circuit at once, panel install), and **your utility's hourly data** (free, whole-home only). The right pick depends on whether you want a one-weekend answer or a permanent meter — the comparison below settles it in two minutes.
 
-If you came from one of our other guides — [what a kilowatt-hour is](/blog/understanding-kwh-usage/), [phantom power](/blog/phantom-power-draw-explained/), or [how many watts a refrigerator uses](/blog/how-many-watts-does-refrigerator-use/) — this page is the buying-decision companion to all three. If you just want the classic meter and move on: {{< amazon asin="B00009MDBU" text="the P4400 is in stock on Amazon" >}} — the comparison below covers when the Flex, a smart plug, or the utility's free data does the job better.
+If you came from one of our other guides — [what a kilowatt-hour is](/blog/understanding-kwh-usage/), [phantom power](/blog/phantom-power-draw-explained/), or [how many watts a refrigerator uses](/blog/how-many-watts-does-refrigerator-use/) — this page is the buying-decision companion to all three. If you just want a cheap meter that does the same job and move on: {{< amazon asin="B09BQNYMMM" text="this $12 watt meter" >}} — the comparison below covers when the Flex, a smart plug, or the utility's free data does the job better.
 
 {{< affiliate-disclosure >}}
 
@@ -45,7 +45,7 @@ The bands move — the box below always shows current Amazon pricing. The P4400 
 
 {{< visual src="/images/articles/kill-a-watt-alternatives/meter-display.webp" alt="Line illustration of a plug-in meter's face with a segmented bar display and a dial, held tilted for reading." wide="true" >}}
 
-{{< product-box asin="B00009MDBU" name="P3 Kill A Watt P4400 Electricity Usage Monitor" label="The classic plug-in meter" description="Pass-through LCD meter: watts, volts, amps, and cumulative kWh for any 120V appliance up to 15A. No app, no Wi-Fi, no account — plug it in, read the display, do the math once. 0.2% accuracy per P3's spec sheet." button="Check price on Amazon" >}}
+{{< product-box asin="B09BQNYMMM" name="Watt Meter Power Meter Plug (7-Mode Electricity Usage Monitor)" label="The budget plug-in meter" description="Pass-through LCD meter: watts, volts, amps, and cumulative kWh for 120V appliances (check the listing's amp rating before using it on a space heater). No app, no Wi-Fi, no account — plug it in, read the display, do the math once." button="Check price on Amazon" >}}
 
 ## The Four Ways to Measure One Appliance (or More)
 

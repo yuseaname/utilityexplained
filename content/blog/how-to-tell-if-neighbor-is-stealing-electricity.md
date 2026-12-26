@@ -82,7 +82,7 @@ This usually involves a physical wire (extension cord) or a "tap" spliced into y
 
 If the breaker test proves the usage is coming from *inside* your house, you need to find which appliance is the culprit. Instead of guessing, use a tool to get hard data.
 
-{{< product-box asin="B00009MDBU" name="Kill A Watt P4400 Power Monitor" label="Identify the Culprit" description="The industry standard for measuring individual appliance draw. Plug any 120V appliance into the Kill A Watt, and it displays exactly how many kWh that device is using. Perfect for proving a 'broken' fridge or old dehumidifier is the reason for your high bill." button="Check price on Amazon" >}}
+{{< product-box asin="B09BQNYMMM" name="Watt Meter Power Meter Plug (7-Mode Electricity Usage Monitor)" label="Identify the Culprit" description="A cheap, well-rated meter for measuring individual appliance draw. Plug any 120V appliance into it, and it displays exactly how many kWh that device is using. Perfect for proving a 'broken' fridge or old dehumidifier is the reason for your high bill." button="Check price on Amazon" >}}
 
 If you want to monitor multiple devices at once, [smart plugs with monitoring](/blog/kill-a-watt-alternatives/) are a modern alternative.
 

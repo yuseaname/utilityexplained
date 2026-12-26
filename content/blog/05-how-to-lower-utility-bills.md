@@ -48,7 +48,7 @@ Gather comparable electricity, gas, water, and sewer bills; current tariffs or r
 
 To measure actual consumption of individual devices — the first step in any baseline — plug the appliance into a watt-meter that logs cumulative kWh. A single reading can reveal whether an old refrigerator or always-on electronics is worth replacing. Once the meter shows which devices drive the bill, our [guide to gadgets that lower utility bills](/blog/gadgets-that-lower-utility-bills/) sorts the purchases that pay for themselves from the ones that only promise to. For the specific plug-level gadget that cuts always-on standby draw, see [best smart plugs for standby power](/blog/best-smart-plugs-standby-power/).
 
-{{< product-box asin="B00009MDBU" name="P3 Kill A Watt P4400 Electricity Usage Monitor" label="The baseline tool" description="Plug any 120V appliance into this meter and read real-time watts, volts, amps, and cumulative kWh with 0.2% accuracy. Leave it in place for a week to get a true average — one reading often changes the math on a $300 replacement." button="Check price on Amazon" >}}
+{{< product-box asin="B09BQNYMMM" name="Watt Meter Power Meter Plug (7-Mode Electricity Usage Monitor)" label="The baseline tool" description="Plug any 120V appliance into this meter and read real-time watts, volts, amps, and cumulative kWh. Leave it in place for a week to get a true average — one reading often changes the math on a $300 replacement." button="Check price on Amazon" >}}
 
 For whole-home baseline data, a circuit-level monitor reveals which circuits drive the highest usage:
 
