@@ -125,7 +125,7 @@ That five-minute division turns a scary bill into a ranked shortlist — which i
 | :--- | :--- | :--- |
 | Electric bill spike (Gas Heat) | Blower running longer (PSC) or harder (ECM) | Change filter; [schedule a tune-up](/blog/furnace-tune-up-cost-schedule/) |
 | Electric bill spike (Heat Pump) | Auxiliary heat strips engaged | Lower thermostat; check outdoor sensor |
-| Gas bill spike (Usage up) | Extreme cold or envelope leaks | [Seal drafts](/blog/how-to-find-and-seal-drafts-in-your-home/); check insulation |
+| Gas bill spike (Usage up) | Extreme cold or envelope leaks | [Seal drafts](/blog/how-to-find-and-seal-drafts-in-your-home/); [check attic insulation depth](/blog/attic-insulation-r-value/) |
 | Gas bill spike (Usage flat) | Utility rate increase | [Compare rates](/blog/gas-bill-too-high/) |
 | High bill in one room only | Space heater usage | Check [space heater wattage](/blog/best-energy-efficient-space-heater/) |
 | Usage up, cold month | Weather (longer run cycles) | Normalize by heating degree days before assuming a fault |

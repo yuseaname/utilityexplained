@@ -169,7 +169,7 @@ Sometimes the cause is an appliance you forgot about or one that started malfunc
 
 **Dehumidifier:** A basement dehumidifier running continuously in humid months can consume <strong>200–400 kWh per month</strong>.
 
-**Pool equipment:** A pool pump running 24/7 instead of the recommended 4–8 hours can waste <strong>300–500 kWh per month</strong>. A pool heater adds even more.
+**Pool equipment:** A pool pump running 24/7 instead of the recommended 4–8 hours can waste <strong>300–500 kWh per month</strong>; with a big pump it runs higher — [how much a pool pump costs to run](/blog/pool-pump-electricity-cost/) has the formula. A pool heater adds even more.
 
 **Charging an electric vehicle:** If someone in the household started charging an EV, consumption increases by <strong>250–500 kWh per month</strong> depending on driving habits and charging efficiency.
 

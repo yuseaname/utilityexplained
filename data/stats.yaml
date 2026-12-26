@@ -32,3 +32,50 @@ gas_price_sep2026:
   source: EIA Natural Gas Weekly Update
   source_url: https://www.eia.gov/naturalgas/weekly/
   retrieved: 2026-09-06
+electric_rate_sep2026:
+  value: 18.17
+  unit: cents/kWh
+  data_month: 2026-09
+  source: EIA Electric Power Monthly Table 5.03
+  source_url: https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_03
+  retrieved: 2026-12-26
+hottub_kwh_year:
+  value: 1963
+  unit: kWh/year
+  source_year: 2020
+  source: EIA RECS 2020 Table CE5.3b (heaters + pumps, per household using the end use)
+  source_url: https://www.eia.gov/consumption/residential/data/2020/c&e/pdf/ce5.3b.pdf
+  retrieved: 2026-12-26
+hottub_heater_kwh_year:
+  value: 1479
+  unit: kWh/year
+  source_year: 2020
+  source: EIA RECS 2020 Table CE5.3b (hot tub heaters, per household using the end use)
+  source_url: https://www.eia.gov/consumption/residential/data/2020/c&e/pdf/ce5.3b.pdf
+  retrieved: 2026-12-26
+hottub_pump_kwh_year:
+  value: 484
+  unit: kWh/year
+  source_year: 2020
+  source: EIA RECS 2020 Table CE5.3b (hot tub pumps, per household using the end use)
+  source_url: https://www.eia.gov/consumption/residential/data/2020/c&e/pdf/ce5.3b.pdf
+  retrieved: 2026-12-26
+poolpump_kwh_year:
+  value: 2384
+  unit: kWh/year
+  source_year: 2020
+  source: EIA RECS 2020 Table CE5.3b (pool pumps, per household using the end use)
+  source_url: https://www.eia.gov/consumption/residential/data/2020/c&e/pdf/ce5.3b.pdf
+  retrieved: 2026-12-26
+doe_poolpump_single_kwh_day:
+  value: 12.6
+  unit: kWh/day
+  source: DOE Building America Measure Guide (1.5 hp single-speed, 6.3 h x 2,000 W, 25,000-gal pool)
+  source_url: https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/measure_guide_pool_pump.pdf
+  retrieved: 2026-12-26
+doe_poolpump_vs_kwh_day:
+  value: 2.2
+  unit: kWh/day
+  source: DOE Building America Measure Guide (variable-speed, 116 W x 19 h at 22 gpm, same pool)
+  source_url: https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/measure_guide_pool_pump.pdf
+  retrieved: 2026-12-26

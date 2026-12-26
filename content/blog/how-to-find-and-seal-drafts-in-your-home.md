@@ -41,7 +41,7 @@ Your hand and a twelve-dollar smoke pen find every gap — no thermal camera req
 
 ### 1. The attic hatch
 
-**Detect:** Back of the hand along the hatch trim on a windy day — colder-than-the-room air means the attic above is connected. **Seal with:** An insulated hatch cover.[4] **Renter-ok:** No — the attic belongs to the building, not the lease.
+**Detect:** Back of the hand along the hatch trim on a windy day — colder-than-the-room air means the attic above is connected. **Seal with:** An insulated hatch cover.[4] **Renter-ok:** No — the attic belongs to the building, not the lease. Once the hatch is sealed, measure what's above it — DOE's thickness test and zone targets are in [how much attic insulation you need](/blog/attic-insulation-r-value/).
 
 ### 2. The rim joist and top plate
 

@@ -13,8 +13,10 @@
     {{- printf "$%.2f/therm" $entry.value -}}
   {{- else if eq $entry.unit "kWh/month" -}}
     {{- printf "%d kWh/month" $entry.value -}}
+  {{- else if eq $entry.unit "kWh/year" -}}
+    {{- printf "%s kWh/year" (lang.FormatNumber 0 $entry.value) -}}
   {{- else -}}
-    {{- $entry.value -}}
+    {{- printf "%v %s" $entry.value $entry.unit -}}
   {{- end -}}
 {{- else -}}
   {{- errorf "stat shortcode: unknown key %q" $key -}}

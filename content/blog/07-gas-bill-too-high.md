@@ -108,7 +108,7 @@ The filter line is the one worth singling out, because it is the cheapest fix on
 ### 4. Poor insulation and air leaks
 
 Your furnace may be working correctly, but you're losing heat through:
-- **Attic insulation** — The #1 source of heat loss in most homes. If you have less than R-38 (about 10–14 inches of fiberglass), adding insulation pays for itself in 1–3 years.
+- **Attic insulation** — One of the biggest sources of heat loss in most homes. If you have less than about R-30 (10–13 inches), DOE says you'd probably benefit from adding more; its targets run to R-49–R-60 across most of the country — see [how much attic insulation you need](/blog/attic-insulation-r-value/).
 - **Windows and doors** — Weatherstripping and caulking cost $20–$50 and can reduce drafts significantly.
 - **Recessed lights** — Can lights in ceilings below attics are notorious for air leakage.
 - **Ductwork leaks** — Leaky ducts in unconditioned spaces (attics, crawl spaces) can waste 20–30% of your heated air.[3] If some rooms heat fine while others stay cold, that uneven-room pattern is the classic symptom — see [what duct leaks feel like from room to room](/blog/duct-leaks-symptoms-hvac-running-all-day/).

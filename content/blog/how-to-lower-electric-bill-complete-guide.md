@@ -203,6 +203,8 @@ Your dishwasher uses 1–2 kWh per load.
 
 **Bonus:** Skip the heated dry. Air-dry saves 15–20% on dishwasher energy. Running it after 9pm on a TOU plan adds another 20–30% off the same load.
 
+If the list skipped your two biggest motor loads: a pool pump runs about $36 a month on average and a hot tub about $30 — see [pool pump cost](/blog/pool-pump-electricity-cost/) and [hot tub cost](/blog/hot-tub-electricity-cost/).
+
 ---
 
 ### 7. Close Curtains/Blinds in Summer

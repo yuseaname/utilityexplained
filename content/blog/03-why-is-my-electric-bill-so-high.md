@@ -98,6 +98,8 @@ An EV, pool pump, pool heater, hot tub, portable heater, or other high-use devic
 electricity used (kWh) = power (kW) × time (hours)
 ```
 
+For the two biggest of these, the arithmetic is already done: [how much a pool pump costs to run](/blog/pool-pump-electricity-cost/) and [how much a hot tub costs to run](/blog/hot-tub-electricity-cost/).
+
 One kWh is one kilowatt used for one hour.[2] Multiply the resulting kWh by the applicable price on your bill, while recognizing that fixed charges and time-varying rates can make the final bill more complex. If the new device is an electric car, see [how EV charging affects your electric bill](/blog/ev-charging-impact-electric-bill/) for a realistic monthly figure before blaming the charger.
 
 ## When to Contact the Utility

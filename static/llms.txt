@@ -58,6 +58,8 @@ This site publishes original, source-cited guides. Every article carries a Quick
 
 ## Electricity
 
+- [hot-tub-electricity-cost](https://utilityexplained.com/blog/hot-tub-electricity-cost/) How much does it cost to run a hot tub?
+- [pool-pump-electricity-cost](https://utilityexplained.com/blog/pool-pump-electricity-cost/) How much does it cost to run a pool pump?
 - [chest-freezer-cost-to-run](https://utilityexplained.com/blog/chest-freezer-cost-to-run/) A chest freezer costs about $3.28/month to run (215 kWh/yr at 18.34¢/kWh); an upright costs nearly double.
 - [space-heater-keeps-tripping-breaker](https://utilityexplained.com/blog/space-heater-keeps-tripping-breaker/) Space heater tripping the breaker: a 1,500 W heater draws 12.5 amps — a 15-amp circuit's continuous limit before anything else plugs in.
 - [christmas-lights-electricity-cost](https://utilityexplained.com/blog/christmas-lights-electricity-cost/) A 25-bulb incandescent C9 string costs about $8.65 a season to run; the LED equivalent costs about 10 cents.
@@ -145,6 +147,7 @@ This site publishes original, source-cited guides. Every article carries a Quick
 
 ## Savings & Efficiency
 
+- [attic-insulation-r-value](https://utilityexplained.com/blog/attic-insulation-r-value/) How much attic insulation do you need?
 - [are-water-heater-blankets-worth-it](https://utilityexplained.com/blog/are-water-heater-blankets-worth-it/) Are water heater blankets worth it?
 - [gadgets-that-lower-utility-bills](https://utilityexplained.com/blog/gadgets-that-lower-utility-bills/) Use measurement and an assessment before buying an energy-saving device; choose products that fit the home, electrical load, and utility…
 - [how-to-lower-electric-bill-complete-guide](https://utilityexplained.com/blog/how-to-lower-electric-bill-complete-guide/) How to lower your electric bill: 17 proven steps organized by cost, with estimated dollar savings and payback periods for each upgrade.
