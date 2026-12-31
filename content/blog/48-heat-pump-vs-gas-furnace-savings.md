@@ -3,7 +3,7 @@ title: "Heat Pump vs Gas Furnace: Which Is Cheaper to Run?"
 slug: "heat-pump-vs-gas-furnace-savings"
 description: "Compare heat-pump and gas-furnace options through a home-specific load calculation, equipment proposal, tariff review, and local program terms."
 date: 2026-05-30
-updated: 2026-08-30
+updated: 2026-12-31
 author: "Bills & Rates Desk"
 category: "Heating & Cooling"
 categories: ["Heating & Cooling"]
@@ -27,13 +27,13 @@ sources:
   - https://www.energy.gov/policy/articles/most-americans-heat-pump-can-lower-bills-right-now (retrieved 2026-08-30)
 ---
 
+{{< jump-row "The math|#the-math-that-decides-it" "Winter cost by fuel|#what-a-winter-costs-by-fuel" "Installation cost|#what-installation-actually-costs" "Run your own numbers|#run-your-own-numbers" "Incentives|#incentives-what-changed-in-2025" >}}
+
 {{< affiliate-disclosure >}}
 
 ## Quick Answer
 
-**A heat pump and a gas furnace should be compared from a specific home's heating and cooling loads, installed equipment proposal, utility tariffs, fuel availability, and local program terms.** Do not assume a universal savings result, break-even period, or climate winner—but do not accept "it depends" as an answer either, because the deciding math is short enough to run yourself (below).[1][2]
-
-Two facts frame everything else. First, the federal 25C tax credit that paid 30% (up to $2,000) for heat pumps **ended for equipment placed in service after December 31, 2025**—any contractor or article still quoting it is working from stale information.[10] Second, whether a heat pump or a furnace is cheaper to run is decided by your local electricity-to-gas price ratio, not by the equipment labels: at January 2026 national averages a 96% furnace wins comfortably; at other regional ratios the heat pump wins. The formula is in "The Math That Decides It."
+**At the most recent national winter averages (January 2026) the gas furnace is clearly cheaper to run; a heat pump wins where electricity is cheap relative to gas — the Pacific Northwest and some Southeast cooperatives — and essentially everywhere you are replacing propane, oil, or electric resistance.** What decides it is one ratio from your own bill: a heat pump is cheaper when your ¢/kWh ÷ $/therm is below 3.41 × COP ÷ AFUE. At January 2026 prices (17.45 ¢/kWh, about $1.35/therm, ratio ≈ 12.9) a 96%-AFUE furnace beats any heat pump short of seasonal COP 3.6; at the May–June 2026 ratio of about 9.6 a heat pump above COP 2.7 wins — which is why winter-month gas prices are the ones to use.[7][8] One thing has changed since most guides were written: the federal 25C credit (30%, up to $2,000) ended for equipment placed in service after December 31, 2025.[10] Run your two numbers in [The Math That Decides It](#the-math-that-decides-it).
 
 ## Start With a Load Calculation
 

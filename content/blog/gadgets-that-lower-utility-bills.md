@@ -3,7 +3,7 @@ title: "Tools That Can Help You Understand Utility Use"
 slug: "gadgets-that-lower-utility-bills"
 description: "Use measurement and an assessment before buying an energy-saving device; choose products that fit the home, electrical load, and utility plan."
 date: 2026-08-15
-updated: 2026-09-06
+updated: 2026-12-31
 author: "Home Energy Desk"
 category: "Savings & Efficiency"
 categories: ["Savings & Efficiency"]
@@ -24,15 +24,13 @@ sources:
 
 ## Quick Answer
 
-**Measure and assess before buying.** A device does not automatically lower a bill; its result depends on what it measures, how it is used, the home, and the utility rate. DOE recommends using a home energy assessment to identify cost-effective improvements and lists efficient technologies such as smart thermostats, LEDs, smart power strips, efficient appliances, and EV chargers as potential improvements.[2]
-
-Do not rely on a generic product ranking, payback promise, or national dollar estimate. Use your bill, equipment instructions, and an assessment to decide what problem is worth solving.
+**No gadget lowers a bill by itself — the ones that pay off most often are a smart thermostat (about 8% of heating and cooling costs, DOE/ENERGY STAR), a smart power strip for entertainment-center standby (10 watts continuous is about $16 a year at the national average), and a plug-in meter that finds the culprit before you spend on anything else.** A monitor saves nothing on its own; the money is in what it reveals — a 10-year-old refrigerator drawing 180 watts runs about $260 a year. So the order is measure, fix what the measurement shows, and only then buy. The meter we'd start with is the {{< amazon asin="B0CLVV7X7Y" text="Emporia monitoring smart plug" >}}.
 
 ## Gadget Categories: What They Do, Who They're For, and Realistic Savings
 
 ### Electricity-Use Monitors
 
-**What it does:** An electricity monitor measures real-time power draw (watts) and cumulative energy use (kWh) of whatever is plugged into it or wired into a circuit. The Kill A Watt P4400 (the tool in the product box below) reads watts, volts, amps, and cumulative kWh with 0.2% accuracy per the manufacturer spec. Whole-home monitors like the Emporia Vue 3 track individual circuits from the breaker panel via wireless sensors. The full upgrade logic — what monitors see, what they miss, and when the free utility app suffices — is in [do home energy monitors save money](/blog/do-home-energy-monitors-save-money/).
+**What it does:** An electricity monitor measures real-time power draw (watts) and cumulative energy use (kWh) of whatever is plugged into it or wired into a circuit. A plug-in meter — the Emporia monitoring smart plug in the product box below — shows real-time watts and cumulative kWh in its app. Whole-home monitors like the Emporia Vue 3 track individual circuits from the breaker panel via wireless sensors. The full upgrade logic — what monitors see, what they miss, and when the free utility app suffices — is in [do home energy monitors save money](/blog/do-home-energy-monitors-save-money/).
 
 **Typical cost range:** Plug-in meters: $20–$40. Whole-home circuit monitors: $50–$200 (depending on number of sensor channels). Installation for panel-mounted units typically requires a homeowner comfortable at the breaker panel or an electrician.
 

@@ -3,7 +3,7 @@ title: "Electric Blanket vs Space Heater: Which Actually Costs Less to Run?"
 slug: "electric-blanket-vs-space-heater-cost"
 description: "Electric blanket vs space heater: an electric blanket costs about $6.60 a month to run; a space heater costs $25–66. The honest math on which is cheaper."
 date: 2026-09-12
-updated: 2026-09-12
+updated: 2026-12-31
 author: "Home Energy Desk"
 category: "Heating & Cooling"
 categories: ["Heating & Cooling"]
@@ -20,9 +20,7 @@ sources:
 
 ## Quick Answer
 
-**An electric blanket is dramatically cheaper to run than a space heater — roughly $6.60 a month for 8 hours a night, versus $25–66 for a heater doing the same job — because it heats the person instead of the room.** The math is simple: a queen-size blanket draws about 150 watts on medium, while a 1,500-watt space heater draws ten times that. Our pick for the blanket side is the **Westinghouse queen heated blanket**, a 4.3-star, 7,300+ review model that runs the full night on a timer. The heater side of this comparison lives in our dedicated guide — [the best energy-efficient space heaters](/blog/best-energy-efficient-space-heater/) — because the honest answer to "which heater" depends on room size, safety, and how you'll use it. This page owns the blanket and the comparison.
-
-If you're new to the units, [what a kilowatt-hour actually is](/blog/understanding-kwh-usage/) is the two-minute primer, and [do thermal curtains really work](/blog/do-thermal-curtains-really-work/) covers the other half of the "keep the room warm" equation. If you just want the blanket: {{< amazon asin="B08K3KHS4D" text="the Westinghouse queen is on Amazon" >}}.
+**An electric blanket is dramatically cheaper to run than a space heater — roughly $6.60 a month for 8 hours a night, versus $25–66 for a heater doing the same job — because it heats the person instead of the room.** A queen-size blanket draws about 150 watts on medium; a 1,500-watt space heater draws ten times that. If you just want the blanket, {{< amazon asin="B08K3KHS4D" text="our pick is the Westinghouse queen" >}} — a 4.3-star, 7,300+ review model that runs the full night on a timer. The heater side depends on room size and safety, so it lives in [the best energy-efficient space heaters](/blog/best-energy-efficient-space-heater/).
 
 {{< affiliate-disclosure >}}
 
@@ -124,6 +122,11 @@ Because it heats the person instead of the room, as the article puts it. The bla
 The guide's framing: each is the right tool for a different job. The blanket wins for sleeping and one person at a desk; the heater covers a room several people occupy. Running both math sections with your own hours and rate gives the exact break-even for your case.
 
 {{< /faq >}}
+
+## Related Reading
+
+- [What a kilowatt-hour actually is](/blog/understanding-kwh-usage/) — the two-minute primer on the units the math above uses.
+- [Do thermal curtains really work?](/blog/do-thermal-curtains-really-work/) — the other half of the "keep the room warm" equation.
 
 ## Sources
 

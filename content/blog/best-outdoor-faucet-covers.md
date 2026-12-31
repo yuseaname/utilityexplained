@@ -3,7 +3,7 @@ title: "Best Outdoor Faucet Covers (and Why a $7 Cover Beats a Burst Pipe)"
 slug: "best-outdoor-faucet-covers"
 description: "Best outdoor faucet covers: a $7 cover beats one burst pipe, but not every spigot needs one. The honest math and the 30-second install that protects it."
 date: 2026-09-12
-updated: 2026-09-12
+updated: 2026-12-31
 author: "Home Energy Desk"
 category: "Water"
 categories: ["Water"]
@@ -20,9 +20,7 @@ sources:
 
 ## Quick Answer
 
-**The cheapest, most reliable freeze protection for an outdoor spigot is a ~$7 domed foam cover — and our pick for most homes is the **nabreeli 2-pack**, which covers the two spigots most houses actually have for about what a single cover costs elsewhere.** Water expands roughly 9 percent when it freezes,[1] and that expansion inside a closed pipe is what turns a $7 problem into a burst-pipe insurance claim. A cover traps a pocket of air against the valve and adds a layer of insulation — the thing the drip method does with running water, but for one-time cost instead of every cold night's water bill. The honest runner-up is the **MANUMARINE 2-pack** at ~$13 if you want a taller dome for deep-set or oddly shaped bibs.
-
-If you're here because a winter bill already looks off, this is the cheapest line item on the winter-prep list. For the bigger picture on where the water goes, see [Why Is My Water Bill Higher in Winter?](/blog/why-is-my-water-bill-higher-in-winter/) — and for the rest of the cold-season checklist, [How to Find and Seal Drafts in Your Home](/blog/how-to-find-and-seal-drafts-in-your-home/) and [Do Window Insulation Kits Pay Off?](/blog/do-window-insulation-kits-pay-off/) are the natural next reads. If you just want the cover and move on: {{< amazon asin="B0D6XQX1BM" text="grab the nabreeli 2-pack on Amazon" >}}.
+**The cheapest, most reliable freeze protection for an outdoor spigot is a ~$7 domed foam cover — and our pick for most homes is the nabreeli 2-pack, which covers the two spigots most houses actually have for about what a single cover costs elsewhere.** Water expands roughly 9 percent when it freezes,[1] and that expansion inside a closed pipe is what turns a $7 problem into a burst-pipe insurance claim; a cover traps a pocket of air against the valve for a one-time cost instead of every cold night's dripping. Want a taller dome for deep-set or oddly shaped bibs? The runner-up is the MANUMARINE 2-pack at ~$13. {{< amazon asin="B0D6XQX1BM" text="Grab the nabreeli 2-pack on Amazon" >}} and be done with it.
 
 {{< affiliate-disclosure >}}
 
@@ -136,6 +134,12 @@ The guide's pick is the nabreeli 2-pack — two covers for about what a single c
 The article clocks it at 30 seconds: slide the dome over the spigot and cinch the drawstring tight so it seals against the wall. The two-minute version adds shutting off and draining the interior supply line before the hard freeze.
 
 {{< /faq >}}
+
+## Related Reading
+
+- [Why is my water bill higher in winter?](/blog/why-is-my-water-bill-higher-in-winter/) — the bigger picture on where the water goes in a cold snap.
+- [How to find and seal drafts in your home](/blog/how-to-find-and-seal-drafts-in-your-home/) — the rest of the cold-season checklist.
+- [Do window insulation kits pay off?](/blog/do-window-insulation-kits-pay-off/) — the other cheap winter fix, with the math.
 
 ## Sources
 
