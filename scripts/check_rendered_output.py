@@ -79,6 +79,40 @@ def faq_schema_defects(text, rel):
                         bad.append(f"{rel}: FAQ {label} wrapped in literal quotes: {val[:60]!r}")
     return bad
 
+# T-010 gate (2026-12-31): the embedded site-search index (layouts/_default/search.html)
+# has the same html/template JS-context double-encoding T-008 fixed in the FAQ partial —
+# bare `{{ .Title | jsonify }}` inside <script type="application/json"> emits the quoted
+# JSON string with its quotes escaped, so the client-side index stores literal quote marks
+# around every title/description and the search results render as "Furnace Won't Turn On?".
+# Opening tag matched loosely: --minify drops attribute quotes and may reorder attributes.
+SEARCH_INDEX = re.compile(r"(<script[^>]*>)(.*?)</script>", re.S | re.I)
+SEARCH_TAG = re.compile(r"<script[^>]*\bsearch-index\b[^>]*>", re.I)
+SEARCH_FIELDS = ("title", "desc", "url", "category")
+
+def search_index_defects(text, rel):
+    """Parse #search-index and flag any string field wrapped in literal quotes, plus
+    parse failures (same rationale as faq_schema_defects)."""
+    bad = []
+    for open_tag, js in SEARCH_INDEX.findall(text):
+        if not SEARCH_TAG.fullmatch(open_tag.strip()):
+            continue
+        try:
+            data = json.loads(js)
+        except ValueError as e:
+            bad.append(f"{rel}: unparseable search index: {str(e)[:60]}")
+            continue
+        if not isinstance(data, list):
+            bad.append(f"{rel}: search index is not a JSON array")
+            continue
+        for i, entry in enumerate(data):
+            if not isinstance(entry, dict):
+                continue
+            for f in SEARCH_FIELDS:
+                val = entry.get(f)
+                if isinstance(val, str) and len(val) >= 2 and val[0] == '"' and val[-1] == '"':
+                    bad.append(f"{rel}: search index entry {i} field '{f}' wrapped in literal quotes: {val[:60]!r}")
+    return bad
+
 def main() -> int:
     if not root.is_dir():
         print(f"FAIL — rendered root not found: {root}")
@@ -97,12 +131,13 @@ def main() -> int:
         if '"FAQPage"' in text:
             faq_pages += 1
         bad.extend(faq_schema_defects(text, rel))
+        bad.extend(search_index_defects(text, rel))
     if bad:
-        print(f"FAIL — leaked markup / untagged Amazon URLs / FAQ schema defects at {len(bad)} location(s):")
+        print(f"FAIL — leaked markup / untagged Amazon URLs / FAQ or search-index schema defects at {len(bad)} location(s):")
         for line in bad[:20]:
             print(" ", line)
         return 1
-    print(f"OK — no leaked shortcode markup in rendered HTML; FAQPage schema clean on {faq_pages} pages.")
+    print(f"OK — no leaked shortcode markup in rendered HTML; FAQPage schema clean on {faq_pages} pages; search index clean.")
     return 0
 
 if __name__ == "__main__":

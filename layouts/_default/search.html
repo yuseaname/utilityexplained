@@ -49,9 +49,15 @@
 <script type="application/json" id="search-index">
 [
 {{- $pages := where .Site.RegularPages "Section" "blog" -}}
+{{- /* T-010 (2026-12-31): emit each entry as ONE jsonify|safeJS value — the house
+      head.schema.html pattern. Per-field bare `{{ x | jsonify }}` in a <script> is
+      JS-context double-escaped, so the index stored literal quote marks around every
+      field INCLUDING url (608 defects; search-result hrefs were broken). Gated by
+      check_rendered_output.py search_index_defects(). */ -}}
 {{- range $i, $p := $pages -}}
   {{- if $i -}},{{- end -}}
-  {"title":{{ .Title | jsonify }},"desc":{{ (.Params.description | default (truncate 140 .Plain)) | jsonify }},"url":{{ .RelPermalink | jsonify }},"category":{{ (.Params.category | default "") | jsonify }}}
+  {{- $entry := dict "title" $p.Title "desc" ($p.Params.description | default (truncate 140 $p.Plain)) "url" $p.RelPermalink "category" ($p.Params.category | default "") -}}
+  {{- $entry | jsonify | safeJS -}}
 {{- end -}}
 ]
 </script>
