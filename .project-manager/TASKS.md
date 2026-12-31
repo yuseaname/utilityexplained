@@ -28,13 +28,13 @@
 - Notes: links already exist (verified 2026-11-07); do-programmable got FAQs today; recheck traffic before acting
 
 ## T-004: Health-check script + first artifact
-- Status: Backlog
+- Status: Done (artifacts 2026-11-18, 11-27, 12-19, 12-30; weekly cadence running — status was stale at Backlog)
 - Priority: High
 - Milestone: M-003
 - Related ACs: AC-004
 - Objective: adsense-audit/health_check.py — sitemap count, sampled 301 integrity, homepage/pillar 200s, Rybbit 7-day sessions; writes dated JSON artifact
 - Definition of done: first artifact in adsense-audit/data/health/
-- Notes: weekly cadence; cron local-only — artifacts in repo
+- Notes: weekly cadence; cron local-only — artifacts in repo. 2026-12-30 run: ATTENTION (sitemap 182 vs crawled 179 — the Dec-25 articles had never been live-crawled) → full crawl.py run closed it → HEALTHY 182/182, non-200: 0, FAQ quoted: 0.
 
 ## T-005: Record Associates revenue baseline
 - Status: Backlog
@@ -82,16 +82,45 @@
 - Unexpected states to escalate: any money/article URL under "Excluded by noindex" that is NOT a retired slug; any retired slug returning 200 or 404; "Duplicate" rows growing rather than shrinking over two weekly checks
 
 ## T-010: Search index double-encodes every title/description (same root cause as T-008)
-- Status: Backlog (found 2026-12-19 during T-008)
-- Priority: Low (search page has negligible traffic; not a ranking surface)
+- Status: **DONE 2026-12-31 (commit 589c2928, CI 52896405563, live-verified)**
+- Priority: Low (search page has negligible traffic; not a ranking surface) — **upgraded in practice: the `url` field was also quote-wrapped, so search-result hrefs were literal `"quoted"` paths = broken links, not a cosmetic issue**
 - Objective: `layouts/_default/search.html:54` emits `{"title":{{ .Title | jsonify }},...}` inside a `<script>` — identical html/template JS-context double-encoding. Built output: `{"title":"\"Furnace Won't Turn On?...\"","desc":"\"..."` on every index entry, so the client-side search index stores literal quote marks around each title/description.
-- Fix: `| safeJS` on each jsonify in that line. Gate: extend `check_rendered_output.py` to parse the search-index block and assert no title/desc starts+ends with `"`. Keep it a separate commit (T-008's diff was confined to ld+json blocks by design).
+- Fix: each entry now emitted as ONE `dict | jsonify | safeJS` value (house head.schema.html pattern). Gate: `check_rendered_output.py search_index_defects()` — RED on HEAD build (608 defects = 152 entries × 4 fields, incl. url), GREEN after. Identity diff HEAD→fix: exactly 1 of 1,960 files (search/index.html). Live: 152 entries, 0 quoted fields.
+- Evidence: build identity diff + live check 2026-12-31 (origin last-modified 03:47 GMT, x-hcdn-cache-status DYNAMIC): /search/ 152 entries, 0 quoted fields.
 
 ## T-011: 6 FAQ answers start with a leading space in FAQPage JSON-LD
-- Status: Backlog (found 2026-12-19 during T-008; pre-existing)
+- Status: **DONE 2026-12-31 (commit 401a0431, same CI run, live-verified)**
 - Priority: Low (cosmetic; Google normalizes whitespace)
 - Objective: `faq.html` stores `.Inner | markdownify | plainify` — for 6 of 610 answers the plainified text begins with a space. Fix would be `strings.TrimSpace` around the stored value; verify the rendered HTML answer is byte-identical (only the stored copy changes).
+- Fix applied as the class fix: `| plainify | strings.TrimSpace` on the stored value. Found the SAME defect at the other end on 2 more pages (trailing space / trailing `\n` on 3 answers: liheap ×2, gas-bill-too-high ×1). Total 9 strings across 3 pages. Identity diff: rendered HTML outside ld+json byte-identical on all 3; live utility-bills-costs-explained: 0 answers with stray whitespace.
+
+## T-012: Re-verify 8 price bands expiring 2026-01-13 (checked 2026-10-30; 75-day auto-expiry)
+- Status: **Blocked — external rate limit (opened 2026-12-31)**
+- Priority: High (silent conversion loss on money boxes, incl. the best-clicking product Vue 3 kit)
+- Objective: `data/product_prices.yaml` bands for B0C79PNK84 (Vue 3 kit), B08DX6MP8X (Flume 2), B0D5BBYRJM (Nest), B08LN3C7WK (KP115), B0DKGBP38V (Tapo P110M), B0DKZCJYXP (Filtrete), B0HCTNV3BC (flush kit), B0DQLFC3Q6 (Govee 5-pack) all hit 75 days on 2027-01-13 and silently stop rendering (`check_price_bands.py`: "due within 2 weeks ×8, dark: 0").
+- Blocker: Amazon `/dp/` throttled from this IP — 7 of 8 returned the 3,781-byte bot page (not a verdict; IP still hot from the 12/30 ARG session). Per standing rule: do NOT loop, and do NOT re-verify a *price* from a search snippet. Only read obtained: KP115 "Only 1 left in stock", no price → nothing updated.
+- Next action (NEXT session opening, ONE pass, before any other Amazon traffic): `python3 "../scripts/amazon_dp_check.py" B0C79PNK84 B08DX6MP8X B0D5BBYRJM B08LN3C7WK B0DKGBP38V B0DKZCJYXP B0HCTNV3BC B0DQLFC3Q6` → update `checked:` + `source:` per ASIN from live reads only; if a band moved, fix the band and grep comparative claims built on the old value.
+
+## T-013: Three pages lost 100% of traffic in 30d — ranking loss, not a site defect (needs GSC positions)
+- Status: Blocked — needs owner GSC export (opened 2026-12-31)
+- Priority: Medium (≈224 sessions/mo evaporated: how-sewer-charges-work-on-your-water-bill 124→0, why-did-my-water-bill-suddenly-increase 71→0, level-1-ev-charging-cost 29→0; prior window Oct-30–Nov-29 → Nov-30–Dec-30)
+- Verified NOT a site defect: live 200, self-canonical, no noindex, in sitemap + llms.txt + inventory, full crawl clean.
+- Next action: owner exports GSC Performance for these 3 URLs (clicks/impressions/position, last 90d) → if positions collapsed after the 11/18 canonical/noindex change, inspect query-level; otherwise accept as Bing/DDG reclassification. Do NOT rewrite before the GSC read.
+
+## T-014: Govee leak-detector alarm loudness drifts across pages (100 dB vs 105 dB)
+- Status: Backlog (found 2026-12-31 while reusing house copy)
+- Priority: Low (factual consistency)
+- Objective: `how-much-does-dripping-faucet-add-to-water-bill.md` + `how-to-keep-pipes-from-freezing.md` say 100dB; `water-meter-leak-indicator-explained.md`, `why-did-my-water-bill-suddenly-increase.md`, `how-sewer-charges-work-on-your-water-bill.md`, `44-how-to-lower-water-bill.md` say 105 dB "(Govee spec)". Read the GoveeLife H5054 (B0DQLFC3Q6) spec page once and reconcile all six to the vendor figure; the two boxes added 2026-12-31 deliberately state no dB.
+
+## T-015: Read B09BQNYMMM (Kill A Watt replacement) conversion in the January Associates export
+- Status: Deferred to January export (opened 2026-12-31)
+- Objective: the 12/25 swap replaced P4400 (63 clicks / 0 orders) with the $12.49 "Overall Pick" meter; 6 clicks in its first 5 days. Before propagating the swap to more pages, confirm direct/indirect orders on B09BQNYMMM in the Linked-Product export. Kill A Watt search links elsewhere remain until then.
+
+## T-016: Visual QA of the two new in-feed slots (mobile) — Clawbrowser proxy exhausted
+- Status: Blocked — proxy traffic 150/150 MB exhausted, no in-app top-up (2026-12-31)
+- Objective: confirm the mobile in-feed slot on `/blog/water-main-break-who-pays-what-to-do/` and `/blog/how-to-read-a-water-meter/` renders in-flow at 390px. Structural checks passed instead (slot follows a closing `</p>`, 0 nested anchors, box between the intended headings). Owner action: request proxy traffic in the Clawbrowser Discord, then screenshot both pages at mobile width.
 
 ## Completed (this project)
 - 2026-11-07: full audit + 4 remediation waves + review pass + literal-heading fix (commits 8cf33631..2156ef42) — evidence: adsense-audit/, session verification reports
 - 2026-12-19: T-008 FAQPage JSON-LD quote-wrap fix + CI gate + live-sweep field (commit 98b26c72) — evidence: live crawl 179/179, faq_quoted 0 across 150 FAQPage pages; health artifact 2026-12-19.json HEALTHY
+- 2026-12-31: T-010 search-index double-encoding fix + gate (589c2928), T-011 FAQ answer TrimSpace (401a0431), water-cluster monetization (d83b4eb9: water-main-break 0→4 anchors, how-to-read-a-water-meter 1→5) — evidence: CI 52896405563 success; live 4-page verification ALL PASS; full crawl 182/182 non-200: 0; health 2026-12-30.json HEALTHY
