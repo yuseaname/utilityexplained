@@ -6,5 +6,8 @@
   <h3 class="font-semibold text-gray-900">{{ $question }}</h3>
   <div class="text-gray-600 mt-1">{{ $answer | safeHTML }}</div>
 </div>
-{{- /* Store plainified answer text: JSON-LD must carry plain text, not markdown */ -}}
-{{- .Page.Store.Add "faqs" (slice (dict "q" $question "a" ($answer | plainify))) -}}
+{{- /* Store plainified answer text: JSON-LD must carry plain text, not markdown.
+       TrimSpace (T-011, 2026-12-31): plainify preserves a leading space when the
+       shortcode body opens with one — 6 of 610 answers shipped JSON-LD text that
+       started with " ". Rendered HTML above uses $answer (unchanged). */ -}}
+{{- .Page.Store.Add "faqs" (slice (dict "q" $question "a" ($answer | plainify | strings.TrimSpace))) -}}
