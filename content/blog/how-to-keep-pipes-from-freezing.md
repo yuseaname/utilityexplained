@@ -3,7 +3,7 @@ title: "How to Keep Pipes From Freezing (Without Heat)"
 slug: "how-to-keep-pipes-from-freezing"
 description: "How to keep pipes from freezing: the ranked prevention ladder — free tonight, cheap this weekend, worth-it upgrades — plus who pays if one bursts."
 date: 2026-10-04
-updated: 2026-10-04
+updated: 2026-12-31
 author: "Bills & Rates Desk"
 category: "Water"
 categories: ["Water"]
@@ -68,9 +68,9 @@ Remove any one of the three and the pipe survives the night. The ladder below re
 
 ### Rung 3 — The upgrades that end the problem ($100–$400)
 
-**A whole-home leak detection + auto-shutoff.** A frozen pipe that bursts at 10 a.m. is a cleanup; one that bursts during a holiday week is a demolished kitchen. A strap-on monitor (Flume 2) watches flow at your meter and alerts your phone the moment usage looks abnormal — no plumber needed. The inline option (Moen Flo) closes the valve itself.
+**A whole-home leak detection + auto-shutoff.** A frozen pipe that bursts at 10 a.m. is a cleanup; one that bursts during a holiday week is a demolished kitchen. A strap-on monitor (Flume 2X) watches flow at your meter and alerts your phone the moment usage looks abnormal — no plumber needed. The inline option (Moen Flo) closes the valve itself.
 
-{{< product-box asin="B08DX6MP8X" name="Flume 2 Smart Home Water Monitor" label="Whole-home watch, DIY install" description="Straps onto your existing water meter — no plumber, no pipe cutting. Whole-home flow, usage history, and micro-leak alerts to your phone. Catches both the silent leak and the catastrophic burst-minute-one. Verify your meter model is compatible before ordering." button="Check price on Amazon" >}}
+{{< product-box asin="B0FLF5Y2K6" name="Flume 2X Smart Home Water Monitor" label="Whole-home watch, DIY install" description="Straps onto your existing water meter — no plumber, no pipe cutting. Whole-home flow, usage history, and micro-leak alerts to your phone. Catches both the silent leak and the catastrophic burst-minute-one. Verify your meter model is compatible before ordering." button="Check price on Amazon" >}}
 
 {{< product-box asin="B00C03D01Q" name="Moen Flo Smart Water Monitor and Shutoff" label="The one that closes the valve" description="Inline monitor and automatic shutoff on the main line — plumber install. Watches flow, pressure, and pipe temperature and closes the valve itself when it sees an anomaly. Ask your insurance carrier about a smart-shutoff discount." button="Check price on Amazon" >}}
 

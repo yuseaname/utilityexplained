@@ -3,7 +3,7 @@ title: "Flume vs Moen Flo vs Phyn: Smart Water Monitors Compared Honestly"
 slug: "flume-vs-moen-flo-vs-phyn-water-monitors"
 description: "Flume 2 vs Moen Flo vs Phyn Plus: three ways to watch your water. Differences in install, shutoff, subscriptions, and what happens when you're away."
 date: 2026-09-06
-updated: 2026-10-30
+updated: 2026-12-31
 author: "Affordability & Assistance Desk"
 category: "Water"
 categories: ["Water"]
@@ -27,6 +27,8 @@ One frame before the table: all three are *monitors*, not guarantees. Water dama
 
 {{< affiliate-disclosure >}}
 
+*Editor's note (Dec 31, 2026): Flume has replaced the Flume 2 with the Flume 2X — $269 on Amazon and direct, in stock — and the Flume 2 itself is no longer available on Amazon. Per Flume, the 2X keeps the same strap-on, no-plumbing design and adds a reinforced parylene coating, upgraded Wi-Fi, and up to 5 years of battery life on two standard AA packs. This page's analysis was written against the Flume 2; the product link here now points to the current 2X.*
+
 ## What Each One Actually Is
 
 ### Flume 2 — the strap-on observer
@@ -37,7 +39,7 @@ What you don't get: any ability to *stop* water, no pressure sensing, and — th
 
 {{< visual src="/images/articles/flume-vs-moen-flo-vs-phyn-water-monitors/strap-vs-inline.webp" alt="Line illustration comparing a strap-on sensor wrapped around a water meter dial with an inline smart valve installed in a cut section of main pipe." wide="true" >}}
 
-{{< product-box asin="B08DX6MP8X" name="Flume 2 Smart Home Water Monitor" label="The no-plumber monitor" description="Straps onto your existing water meter — no pipe cutting, no plumber, no water shut-off needed. Whole-home flow, usage history, and micro-leak alerts in the app. Verify your meter model is compatible before ordering." cart="true" >}}
+{{< product-box asin="B0FLF5Y2K6" name="Flume 2X Smart Home Water Monitor" label="The no-plumber monitor" description="Straps onto your existing water meter — no pipe cutting, no plumber, no water shut-off needed. Whole-home flow, usage history, and micro-leak alerts in the app. Verify your meter model is compatible before ordering." cart="true" >}}
 
 ### Moen Flo — the inline defender
 

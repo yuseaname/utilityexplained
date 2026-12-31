@@ -3,7 +3,7 @@ title: "Water Meter Running When No Water Is Used"
 slug: "water-meter-running-when-no-water-used"
 description: "Water meter running when no water is used? Use a safe meter-and-main-valve check to find the flow, then isolate common sources before calling a plumber."
 date: 2026-05-27
-updated: 2026-09-06
+updated: 2026-12-31
 author: "Bills & Rates Desk"
 category: "Water"
 categories: ["Water"]
@@ -27,7 +27,7 @@ sources:
 
 **Next step:** If your water bill is higher than expected, start with the [water bill investigation guide](/blog/water-bill-too-high/) to compare your statement and meter data before diving into the leak tests below.
 
-The 10-minute test below tells you which one you have — and whether the leak is inside your house or under your yard. If the test comes back clean, the meter itself may be the suspect — here's [how smart meters work and how accurate they are](/blog/how-do-smart-meters-work/). And if you can't be at the meter to watch it yourself, a {{< amazon asin="B08DX6MP8X" text="meter-mounted monitor like the Flume 2" >}} does the watching and reports flow to your phone in real time — including while you're asleep or away.
+The 10-minute test below tells you which one you have — and whether the leak is inside your house or under your yard. If the test comes back clean, the meter itself may be the suspect — here's [how smart meters work and how accurate they are](/blog/how-do-smart-meters-work/). And if you can't be at the meter to watch it yourself, a {{< amazon asin="B0FLF5Y2K6" text="meter-mounted monitor like the Flume 2X" >}} does the watching and reports flow to your phone in real time — including while you're asleep or away.
 
 ## The 10-Minute Test: Find Where the Leak Is
 
@@ -75,7 +75,7 @@ The 10-minute test above tells you *that* you have a leak. These tell you *where
 
 {{< product-box asin="B0DQLFC3Q6" name="Govee Water Leak Detectors (5-pack)" label="Localize the leak" description="Contact sensors with loud alarms and phone alerts. Stagger them along the suspect path — water heater, under sinks, toilet bases, washing machine box — and the first one to trip is your culprit zone." button="Check price on Amazon" >}}
 
-If the sensors come up dry but the meter keeps running, the leak is underground or silent at the fixture level — that is meter-level monitoring territory. The {{< amazon asin="B08DX6MP8X" text="Flume 2 Smart Home Water Monitor" >}} straps onto your existing meter (no plumber) and shows exactly when water is flowing, so a 3 a.m. usage line points you at the toilet or irrigation valve instead of the whole house.
+If the sensors come up dry but the meter keeps running, the leak is underground or silent at the fixture level — that is meter-level monitoring territory. The {{< amazon asin="B0FLF5Y2K6" text="Flume 2X Smart Home Water Monitor" >}} straps onto your existing meter (no plumber) and shows exactly when water is flowing, so a 3 a.m. usage line points you at the toilet or irrigation valve instead of the whole house.
 
 ## If It's Outside: Service Line and Slab Leaks
 

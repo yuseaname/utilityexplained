@@ -3,7 +3,7 @@ title: "Water Meter Leak Indicator: How to Spot a Hidden Leak"
 slug: "water-meter-leak-indicator-explained"
 description: "Water meter leak indicator: most meters have a small dial that moves when water flows. How to use it to spot hidden leaks and rule out false alarms."
 date: 2025-12-26
-updated: 2026-11-18
+updated: 2026-12-31
 author: "Bills & Rates Desk"
 category: "Water"
 categories: ["Water"]
@@ -27,7 +27,7 @@ sources:
 <p><strong>Where to find it:</strong> Lift the lid on your meter box (usually near the street or sidewalk in a concrete or plastic cover). Look on the meter face for a small red triangle, star, or dial — often labeled "leak" or "low flow." On digital smart meters, look for a flashing flow icon or a "leak" alert on the display.</p>
 <p>For a full meter-reading walkthrough covering different dial styles and digital meters, see: <a href="/blog/how-to-read-a-water-meter/">how to read a water meter</a>.</p>
 
-<p><strong>Next step:</strong> If your leak indicator is moving, follow the <a href="/blog/water-meter-running-when-no-water-used/">water meter running when no water is used</a> guide to isolate the source, then check <a href="/blog/water-bill-too-high/">how to investigate a high water bill</a>. To understand your usage units, see <a href="/blog/what-is-ccf-on-a-water-bill/">what is CCF on a water bill</a>. To watch the meter between your once-a-month checks, a {{< amazon asin="B08DX6MP8X" text="meter-mounted monitor like the Flume 2" >}} catches the same slow continuous flow in real time and sends it to your phone. For a household usage baseline, see <a href="/blog/average-water-usage-per-person/">average water usage per person</a>.</p>
+<p><strong>Next step:</strong> If your leak indicator is moving, follow the <a href="/blog/water-meter-running-when-no-water-used/">water meter running when no water is used</a> guide to isolate the source, then check <a href="/blog/water-bill-too-high/">how to investigate a high water bill</a>. To understand your usage units, see <a href="/blog/what-is-ccf-on-a-water-bill/">what is CCF on a water bill</a>. To watch the meter between your once-a-month checks, a {{< amazon asin="B0FLF5Y2K6" text="meter-mounted monitor like the Flume 2X" >}} catches the same slow continuous flow in real time and sends it to your phone. For a household usage baseline, see <a href="/blog/average-water-usage-per-person/">average water usage per person</a>.</p>
 
 ## The 60-second test: how to check the leak indicator {#how-to-test}
 <p>This is the cleanest way to confirm whether you actually have a leak. The biggest mistake is testing while something small is still running (like an ice maker cycle) — that creates a false alarm.</p>
@@ -101,7 +101,7 @@ The leak indicator is a once-a-month check at the meter. These devices do that j
 
 {{< product-box asin="B0DQLFC3Q6" name="Govee Water Leak Detectors (5-pack)" label="Watch the usual spots" description="Contact sensors that alarm at 105 dB and send phone alerts the moment water touches them. Not meter-level detection — you place them where leaks start (water heater pan, washer box, under sinks, toilet bases) and they stand guard there for years. Govee spec: IP67 rated, long-range hub connection." button="Check price on Amazon" >}}
 
-{{< product-box asin="B08DX6MP8X" name="Flume 2 Smart Home Water Monitor" label="Meter-level, no plumber" description="Straps onto your existing water meter — no pipe cutting, DIY install — and reports household usage in real time to your phone. It catches the same slow continuous flow a leak indicator reveals, but the instant it starts, and the usage timeline shows when it began so you can localize it. The middle rung between point sensors and an automatic shutoff." button="Check price on Amazon" >}}
+{{< product-box asin="B0FLF5Y2K6" name="Flume 2X Smart Home Water Monitor" label="Meter-level, no plumber" description="Straps onto your existing water meter — no pipe cutting, DIY install — and reports household usage in real time to your phone. It catches the same slow continuous flow a leak indicator reveals, but the instant it starts, and the usage timeline shows when it began so you can localize it. The middle rung between point sensors and an automatic shutoff." button="Check price on Amazon" >}}
 
 {{< product-box asin="B00C03D01Q" name="Moen Flo Smart Water Monitor & Shutoff" label="Every-minute monitoring + shutoff" description="Monitors flow, pressure, and temperature 24/7 on the main line, detects drops-per-minute leaks, and can shut the main valve automatically when it finds one — the upgrade from checking a leak indicator once a month. Top rung; professional installation is required. Moen 900-001 spec." button="Check price on Amazon" >}}
 

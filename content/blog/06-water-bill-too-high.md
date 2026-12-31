@@ -4,7 +4,7 @@ slug: "water-bill-too-high"
 description: "Water bill too high with nothing changed? The likely causes — leaks, rates, meter errors — ranked, with free tests to run before spending money."
 date: 2026-03-07
 lastmod: 2026-10-05
-updated: 2026-10-30
+updated: 2026-12-31
 author: "Consumer Rights Desk"
 category: "Troubleshooting"
 categories: ["Troubleshooting"]
@@ -157,12 +157,12 @@ The three rungs below solve different problems — pick by what you're protectin
 | Rung | What it catches | Install | Best when |
 |---|---|---|---|
 | Point sensors (Govee 5-pack) | Water where the sensor sits — heater, washer, sinks | Stick and place, minutes | You want loud + phone alerts at the usual leak spots for the least money |
-| Meter monitor (Flume 2) | Abnormal whole-home flow — silent leaks, running toilets, stuck valves | Straps on the meter, DIY | You want to catch leaks anywhere in the house, not just at sensor spots |
+| Meter monitor (Flume 2X) | Abnormal whole-home flow — silent leaks, running toilets, stuck valves | Straps on the meter, DIY | You want to catch leaks anywhere in the house, not just at sensor spots |
 | Monitor + shutoff (Moen Flo) | The same, plus it closes the main automatically | Pro install on the main line | You're protecting against catastrophic damage, not just a high bill |
 
 {{< product-box asin="B0DQLFC3Q6" name="Govee Water Leak Detectors (5-pack)" label="Catch it while it's small" description="Contact sensors that alarm at 105 dB and send phone alerts when they touch water. Place under the water heater, behind the washing machine, and under sinks — where slow leaks hide longest." button="Check price on Amazon" >}}
 
-{{< product-box asin="B08DX6MP8X" name="Flume 2 Smart Home Water Monitor" label="Whole-home watch, DIY install" description="Point sensors only guard the spots they're sitting in. Flume straps onto your existing water meter — no plumber, no pipe cutting — and reports household usage in real time, with phone alerts when consumption looks abnormal. Catches the silent leaks sensors never see, like a running toilet or a stuck irrigation valve." button="Check price on Amazon" >}}
+{{< product-box asin="B0FLF5Y2K6" name="Flume 2X Smart Home Water Monitor" label="Whole-home watch, DIY install" description="Point sensors only guard the spots they're sitting in. Flume straps onto your existing water meter — no plumber, no pipe cutting — and reports household usage in real time, with phone alerts when consumption looks abnormal. Catches the silent leaks sensors never see, like a running toilet or a stuck irrigation valve." button="Check price on Amazon" >}}
 
 For automatic protection — a monitor that can also close the valve for you — step up to the {{< amazon asin="B00C03D01Q" text="Moen Flo Smart Water Monitor & automatic shutoff on Amazon" >}} — a whole-home monitor on the main line watches flow, pressure, and temperature 24/7, detects drops-per-minute leaks, and can shut the main itself (Moen 900-001 spec; professional installation required). EPA's guidance treats leak-detection and flow-monitoring devices, including shut-off types, as a recommended way to catch irregular use.[2]
 

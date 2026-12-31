@@ -16,7 +16,7 @@ B0DQLFC3Q6:
 B08DX6MP8X:
   band: "$195–225"
   checked: 2026-10-30
-  source: "live Amazon listing (Flume 2, $199.87-$199.99 buybox markers); ~$199 on 2026-08-30; 2026-12-31 recheck: Amazon offer Currently unavailable, NO active buy box on the mobile render (desktop lane throttled), other-offer rows $269/$538 not attributable to a standalone unit - check date deliberately NOT refreshed, band expires 2027-01-13; recheck both renderers before any link change (9 pages, 2 cart-add)"
+  source: "SUPERSEDED 2026-12-31 by the Flume 2X (B0FLF5Y2K6): vendor FAQ confirms Flume 2 is the previous generation; Amazon mobile render shows Currently unavailable with NO offers (the $269/$199.87/$538 rows were carousel items for OTHER products - Flume F2X, AIWSH, Bluebot); all 9 pages swapped to the 2X, this entry is unused and expires 2027-01-13. History: $199.87-$199.99 buybox on 2026-10-30; ~$199 on 2026-08-30"
 B0C79PNK84:
   band: "$190–210"
   checked: 2026-12-31
@@ -64,3 +64,8 @@ B07WZYVGKY:
   band: "$25–35"
   checked: 2026-12-26
   source: "live Amazon search exact-title 2026-12-26 ($29.77, 4.7★/2,463)"
+
+B0FLF5Y2K6:
+  band: "$255–280"
+  checked: 2026-12-31
+  source: "live Amazon mobile listing 2026-12-31 (Flume 2X / F2X Newest Model, $269.00 buy box, In Stock, add-to-cart form, 4.5 stars) + vendor store flumewater.com $269 Add to Cart 2026-12-31; replaces Flume 2 B08DX6MP8X - superseded, Currently unavailable with no offers"

@@ -3,7 +3,7 @@ title: "Water Bill Leak Adjustment: How to Get Credit After a Leak (With Letter 
 slug: "water-bill-leak-adjustment-how-to-get-credit"
 description: "You fixed the leak — now the $400 bill. Most utilities will credit part of it if you ask correctly: the policy terms, the math, and a request letter."
 date: 2026-09-28
-updated: 2026-09-28
+updated: 2026-12-31
 author: "Bills & Rates Desk"
 category: "Water"
 categories: ["Water"]
@@ -161,7 +161,7 @@ The bitter math of leak adjustments: even approved, you keep roughly half the ex
 
 - **A meter-mounted monitor** is the one that prevents *this* letter: it straps on the existing meter (no plumbing) and catches the slow underground service-line leak weeks before the bill does — the exact leak class adjustments exist for. The [point-sensor vs whole-home comparison](/blog/point-sensor-vs-whole-home-water-leak-when-to-upgrade/) and the [Flume vs Flo vs Phyn head-to-head](/blog/flume-vs-moen-flo-vs-phyn-water-monitors/) cover the field.
 
-{{< product-box asin="B08DX6MP8X" name="Flume 2 Smart Home Water Monitor" label="Strap-on meter reader" description="Wraps around your existing water meter in minutes — no pipe cutting. Tracks usage by the minute, flags continuous flow (the signature of a hidden leak), and works with the leak pages above." button="Check price on Amazon" >}}
+{{< product-box asin="B0FLF5Y2K6" name="Flume 2X Smart Home Water Monitor" label="Strap-on meter reader" description="Wraps around your existing water meter in minutes — no pipe cutting. Tracks usage by the minute, flags continuous flow (the signature of a hidden leak), and works with the leak pages above." button="Check price on Amazon" >}}
 
 And before winter: know where your [main shutoff](/blog/how-to-read-a-water-meter/) is and that it turns. Freeze breaks are the most common "excusable defect" — and the most preventable.
 

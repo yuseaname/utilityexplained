@@ -3,7 +3,7 @@ title: "Point Sensor or Whole-Home Shutoff? When to Upgrade"
 slug: "point-sensor-vs-whole-home-water-leak-when-to-upgrade"
 description: "Point sensors guard spots, meter monitors watch every gallon, and an inline valve acts when you can't — the five signals that say when to move up."
 date: 2026-08-30
-updated: 2026-09-06
+updated: 2026-12-31
 author: "Home Energy Desk"
 category: "Water"
 categories: ["Water"]
@@ -28,6 +28,8 @@ sources:
 Most homes are fine at tier 1 — a few point sensors in the right spots. The upgrade question is about coverage: how much plumbing you want watched, and what should happen when a leak starts with nobody home to answer the alert.
 
 A $60 sensor and a $500 valve solve different problems. The sensor covers spots; the system watches gallons. Everything below is one upgrade path in three rungs — spot sensor, meter monitor, inline shutoff — and the only decision that matters is which rung your house's risk actually calls for.
+
+*Editor's note (Dec 31, 2026): Flume has replaced the Flume 2 with the Flume 2X — $269 on Amazon and direct, in stock — and the Flume 2 itself is no longer available on Amazon. Per Flume, the 2X keeps the same strap-on, no-plumbing design and adds a reinforced parylene coating, upgraded Wi-Fi, and up to 5 years of battery life on two standard AA packs. This page's analysis was written against the Flume 2; the product link here now points to the current 2X.*
 
 ## What Point Sensors Actually Cover
 
@@ -93,7 +95,7 @@ They don't compete because they don't do the same job: one watches the meter, th
 
 Two answers to two different final questions: do you want to see what the pipes are doing, or do you want the house to act without you? The picks below are those two answers.
 
-{{< product-box asin="B08DX6MP8X" name="Flume 2 Smart Home Water Monitor" label="Tier 2: watch every gallon" description="Straps onto your existing water meter — no pipe cutting, no plumber. Whole-home flow, micro-leak alerts, and a usage lens. Verify your meter model is compatible first." cart="true" >}}
+{{< product-box asin="B0FLF5Y2K6" name="Flume 2X Smart Home Water Monitor" label="Tier 2: watch every gallon" description="Straps onto your existing water meter — no pipe cutting, no plumber. Whole-home flow, micro-leak alerts, and a usage lens. Verify your meter model is compatible first." cart="true" >}}
 {{< product-box asin="B00C03D01Q" name="Moen Flo Smart Water Monitor and Shutoff" label="Tier 3: the house that acts" description="Inline monitor and automatic shutoff on the main line — plumber install. Watches flow, pressure, and temperature and closes the valve itself on an anomaly. Ask your carrier about a shutoff discount." cart="true" >}}
 
 
@@ -105,7 +107,7 @@ Two answers to two different final questions: do you want to see what the pipes 
 | Tier | Hardware | ≈Price | What the money buys, in risk terms |
 |---|---|---|---|
 | 1 — Spot coverage | GoveeLife 5-pack point sensors [2] | $60 | Fast alerts where water pools first — pan, sinks, toilets, sump. Retires the found-it-in-minutes risk; does nothing for walls, slabs, or the meter. |
-| 2 — Whole-home watch | Flume 2 [3] | ≈$200 | Continuous flow visibility for every gallon past the meter, plus micro-leak alerts. Retires the silent-waste-for-months risk — if someone acts on the alert. |
+| 2 — Whole-home watch | Flume 2X [3] | ≈$269 | Continuous flow visibility for every gallon past the meter, plus micro-leak alerts. Retires the silent-waste-for-months risk — if someone acts on the alert. |
 | 3 — Whole-home act | Moen Flo [4] | ≈$560 | Everything tier 2 sees, plus automatic closure. The only rung that retires the empty-house burst risk — and the only one with an insurance question worth asking. |
 
 The honest sequence for most homes: tier 1, placed deliberately in the right spots. Move to tier 2 when bills creep or the meter's indicator points at waste you can't locate. Tier 3 belongs to the burst scenario and the insurance conversation — justified by travel, an empty rental, or a carrier that answers yes, never by gadget envy.
@@ -142,6 +144,6 @@ For the head-to-head specs of the tier-2 and tier-3 devices named here — insta
 
 1. [EPA WaterSense — Fix a Leak Week: household leak statistics (average household leaks above 10,000 gallons/year in classic materials, above 9,300 in newer ones; roughly 9–10% of homes waste 90+ gallons/day)](https://www.epa.gov/watersense/fix-leak-week) (retrieved 2026-08-30)
 2. [GoveeLife Water Leak Detector 5-pack — Amazon listing (ASIN B0DQLFC3Q6): $59.98 live at retrieval; stick-on point sensors, app/SMS alerts via gateway](https://www.amazon.com/dp/B0DQLFC3Q6) (retrieved 2026-08-30)
-3. [Flume 2 Smart Home Water Monitor — Amazon listing (ASIN B08DX6MP8X): ≈$199 at retrieval ($269 direct); straps onto the existing meter, no pipe cutting; ~95% of residential meters per manufacturer claim](https://www.amazon.com/dp/B08DX6MP8X) (retrieved 2026-08-30)
+3. [Flume 2 Smart Home Water Monitor — Amazon listing (ASIN B08DX6MP8X): ≈$199 at retrieval ($269 direct); straps onto the existing meter, no pipe cutting; ~95% of residential meters per manufacturer claim](https://www.amazon.com/dp/B08DX6MP8X) (retrieved 2026-08-30; superseded 2026-12-31 by the Flume 2X, ASIN B0FLF5Y2K6, $269 Amazon buy box, in stock — all product links on this page now point to the 2X)
 4. [Moen Flo Smart Water Monitor and Automatic Shutoff 900-001 — Amazon listing (ASIN B00C03D01Q): $559 live at retrieval; installs in-line on the main](https://www.amazon.com/dp/B00C03D01Q) (retrieved 2026-08-30)
 5. [Moen — Flo Smart Water Monitor and Shutoff product page: flow, pressure, and temperature monitoring; micro-leak detection; automatic shutoff](https://shop.moen.com/products/flo-smart-water-monitor-and-shutoff) (retrieved 2026-08-30)

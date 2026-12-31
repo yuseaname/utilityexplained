@@ -3,7 +3,7 @@ title: "Who's Responsible for a Water Leak: Before or After the Meter?"
 slug: "who-responsible-water-leak-before-after-meter"
 description: "Who is responsible for a water leak — before or after the meter? How to locate the boundary, document evidence, and escalate when utility says not ours."
 date: 2026-09-27
-updated: 2026-10-30
+updated: 2026-12-31
 author: "Bills & Rates Desk"
 category: "Water"
 categories: ["Water"]
@@ -90,7 +90,7 @@ Service-line breaks cluster in the freeze months — deep-january cold snaps, th
 
 
 
-{{< product-box asin="B08DX6MP8X" name="Flume 2 Smart Home Water Monitor" label="The meter-mounted early warning" description="Straps onto your existing water meter in minutes — no pipe cutting, no plumber — and reports household flow in real time, with alerts when consumption looks abnormal. Because it watches the meter itself, it sees the slow leak on your side of the boundary long before the bill spikes: exactly the failure this page prepares you for." button="Check price on Amazon" >}}
+{{< product-box asin="B0FLF5Y2K6" name="Flume 2X Smart Home Water Monitor" label="The meter-mounted early warning" description="Straps onto your existing water meter in minutes — no pipe cutting, no plumber — and reports household flow in real time, with alerts when consumption looks abnormal. Because it watches the meter itself, it sees the slow leak on your side of the boundary long before the bill spikes: exactly the failure this page prepares you for." button="Check price on Amazon" >}}
 
 ## Related Reading
 
