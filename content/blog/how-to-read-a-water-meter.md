@@ -3,7 +3,7 @@ title: "How to Read a Water Meter (and Know If Its Accurate)"
 slug: "how-to-read-a-water-meter"
 description: "How to read a water meter: a step-by-step guide to reading your home meter, checking for leaks, and knowing whether the reading is accurate."
 date: 2025-12-25
-updated: 2026-11-18
+updated: 2026-12-31
 author: "Bills & Rates Desk"
 category: "Water"
 categories: ["Water"]
@@ -29,6 +29,8 @@ For more detail, see [Understanding Utility Bills](/blog/complete-guide-understa
 
 
 {{< jump-row "Meter types|#meter-types" "Read a dial meter|#read-dial" "Leak test|#leak-test" "Match it to your bill|#bill-compare" >}}
+
+{{< affiliate-disclosure >}}
 
 ## Know your meter type first {#meter-types}
 
@@ -105,6 +107,7 @@ For more detail, see [Understanding Utility Bills](/blog/complete-guide-understa
               <a href="/blog/water-meter-running-when-no-water-used/">water meter running when no water is used: the 10-minute test</a>.
             </p>
 
+{{< product-box asin="B0DQLFC3Q6" name="Govee Water Leak Detectors (5-pack)" label="Catch the next leak the day it starts" description="Contact sensors that alarm and send phone alerts the moment water touches them. The two-reading test above finds a leak that is already running; these stand guard where the next one starts — water heater pan, washer box, under sinks, behind the toilet — so you are not back at the meter to find it." button="Check price on Amazon" >}}
 
 This page is the measurement tool — if the reading confirms a leak or an unexplained jump, two companion guides take it from here: [why is my water bill so high?](/blog/water-bill-too-high/) ranks the causes by likelihood, and [why did my water bill suddenly increase?](/blog/why-did-my-water-bill-suddenly-increase/) works the sudden-change case (rate hikes, estimated reads, billing-period length) that a leak test alone won't explain.
 

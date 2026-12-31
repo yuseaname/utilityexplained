@@ -3,7 +3,7 @@ title: "Water Main Break: Who Pays, What to Do, and What Happens to Your Bill"
 slug: "water-main-break-who-pays-what-to-do"
 description: "Water main break: the utility repairs the street main, you own the service line to your house. Boil advisories, brown water, bill impact, and when to call."
 date: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-31
 author: "Bills & Rates Desk"
 category: "Water"
 categories: ["Water"]
@@ -21,6 +21,8 @@ sources:
 ---
 
 {{< jump-row "Whose pipe is it|#boundary" "What a break looks like|#signs" "What to do now|#what-to-do" "Your bill questions|#bill" "Repairs and priority|#repairs" >}}
+
+{{< affiliate-disclosure >}}
 
 ## Quick Answer
 
@@ -66,6 +68,8 @@ You rarely see the pipe. You see the symptoms:
 **But my usage looked weird after the break.** Pressure fluctuations can stir odd readings and estimated bills; compare the bill against [how to read your water meter](/blog/how-to-read-a-water-meter/) directly. If the meter itself was damaged by freezing or the event, that is a utility conversation — in many utilities the meter belongs to the property owner but is maintained by the utility for normal wear[1].
 
 **What if it was actually my service line that broke?** Then the water did run through your meter, and the bill impact is real — a burst line can lose water fast. Two mitigations exist. First, many utilities offer leak adjustments (credits for the lost volume once the leak is repaired); Portland, for example, lets customers apply for an adjustment after burst-pipe leaks and will also review sewer charges, because winter water use sets some households' year-round sewer billing[4]. Our [water bill leak adjustment guide](/blog/water-bill-leak-adjustment-how-to-get-credit/) walks through the paperwork. Second, if you let faucets drip to prevent freezing, that deliberate use is typically not adjustable[4] — the tradeoff was cheap insurance.
+
+{{< product-box asin="B08DX6MP8X" name="Flume 2 Smart Home Water Monitor" label="Watch your side of the boundary" description="Straps onto your existing water meter — no pipe cutting, no plumber — and reports whole-home flow with micro-leak alerts to your phone. A main break under the street never passes through your meter, but a split service line in your yard does: this is the instrument that notices in hours instead of on next month's bill. Verify your meter model is compatible first." button="Check price on Amazon" >}}
 
 **Does homeowner's insurance cover a service-line break?** Sometimes, separately. Denver Water notes water damage may or may not be covered by a typical policy and directs homeowners to verify with their agent[1]; many insurers sell specific service-line coverage as an add-on. The pipe repair itself is often your cost either way.
 
