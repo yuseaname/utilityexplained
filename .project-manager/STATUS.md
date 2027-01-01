@@ -1,10 +1,17 @@
 # STATUS — utilityexplained AdSense Restoration
 
-**As of:** 2027-01-01 (autonomous issue-resolution pass; PM day 55)
+**As of:** 2027-01-01 evening (autonomous issue-resolution pass 2; PM day 55)
 **Milestone:** M-001 COMPLETE (T-001/T-002 closed at the ≥1,500-word definition of done); M-002 COMPLETE (4 waves shipped); M-003 on cadence (artifacts through 12-30; next ~Jan 6); M-004 FINALIZED (FINAL-GO-NOGO.md — GO, checklist complete)
-**Active task:** **Edgar: confirm the AdSense re-review was submitted (AC-006 — no record on disk since 11/27); then capture Google's decision (M-005).** Owner-gated items blocking agent lanes: Clawbrowser proxy traffic (Discord) → unblocks the visual audit T-021/T-016; GSC export for the 3 dead URLs (T-013); December Associates export (revenue truth + T-015).
+**Active task:** **Edgar: confirm the AdSense re-review was submitted (AC-006 — no record on disk since 11/27); then capture Google's decision (M-005).** Owner-gated items: GSC export for the 3 dead URLs (T-013); December + January Associates exports (revenue truth + T-015); image-lane decision for T-020. Agent lanes: browser lane REPLACED (Playwright MCP + venv — Clawbrowser removed); Amazon read lane intermittent (one batch landed 1/1 evening, then throttled again).
 
-## Done (2027-01-01)
+## Done (2027-01-01, pass 2 — evening)
+- **Browser lane replaced** (Entry 37): Clawbrowser removed (1.4 GB archived, reversible); Playwright MCP (Apache-2.0) + `~/hermes-tools/browser-venv` installed and proven on live work. T-021 visual audit ran → five answer-first defects fixed (`c72600fa`, live-verified); T-016 closed.
+- **`01f18199` — Amazon lane open for one batch (CI 53182471572, live-verified):** **T-012b Tapo P110M closed** ($19.99 −17% → band `$19–25`, 6 pages, expires-today entry refreshed) + **5 of T-019's 41 bandless boxes banded** (Thermal Master `$115–130`, MAXTID `$9–12`, Westinghouse `$110–120`, Frost King `$30–35`, WAYNE ESP25n `$270–350`); WAYNE page Quick Answer "~$350" → "~$270–350" (money line, `updated` bumped). **Reader fixed:** Amazon's apex/reinvent mobile layout has no `#availability`/active-row marker — the old heuristics called all six in-stock products "NO BUYBOX"; a parser miss is not a verdict. Lane re-throttled after 6 reads (stopped, not looped).
+- **Full-site answer-box sweep (152 pages, local build @390):** every page promotes a `.qa-box` above the TOC; 144 clean; 8 carry an illustration *after* the answer text (acceptable, no defect).
+- **`3ba72e6c` — T-023 mobile above-the-fold (CI 53183603837, live-verified identical to local):** description + author chip + duplicate title crumb hidden below 640px (`site-overrides.css`); **Quick Answer top 533–620 → 327–392px @390** (−206 to −256px, whole bold answer above the fold); desktop byte-identical positions; identity diff 1,414 files → 0 unexplained changes. Readout → T-024 (2027-01-15).
+- Gates both commits: `npm run verify` green (FLAGGED 68 = baseline), bands fresh 19 / due-soon 1 (superseded Flume 2, unused) / dark 0; origin last-modified 18:52:53 GMT.
+
+## Done (2027-01-01, pass 1)
 - **Autonomous pass shipped in two commits, one CI run (53177370695), live-verified** — full detail GROWTH_LOG Entry 36:
   - `11e8248b` content(water): **T-018** both Flume comparison pages refreshed to Flume 2X figures read at flumewater.com + help center ($269, ~10-minute self-install, ~95% compatibility kept/attributed, incompatible-meter list added as source [6]); **a real money-page defect removed** — the page claimed Flume "sells a subscription tier"; the vendor FAQ says no monthly fee direct/Amazon (partner programs may differ). **T-014** two boxes 100dB → 105 dB after identifying B0DQLFC3Q6 as the GoveeLife 1s (H5044+H5059) via the vendor's product JSON — the task's H5054 premise was wrong. **T-003 closed** as not-an-issue (pages now 10/8/7 sess last30).
   - `bafe10aa` perf(images): 30 article WebPs >250 KB re-encoded 11.1 MB → 3.8 MB (floor q72, 1600-wide cap), incl. the #4 page's hero 366→165 KB; `payback-timeline.webp` had an intentional background-key alpha — composited onto the figure's CSS background (pixel-equivalent), not flattened; vision QA clean on 3.
@@ -38,24 +45,28 @@
 
 ## Next actions
 1. **Edgar: AdSense console — confirm the re-review was submitted; record the date here (AC-006).** Then capture Google's decision (M-005).
-2. **Edgar (3 unlocks, ~15 min):** request Clawbrowser proxy traffic in the Discord (https://discord.gg/CK62brtKhe) → unblocks T-021 visual audit + T-016; export GSC Performance for the 3 dead URLs (T-013); export December Associates Linked-Product + Tracking-ID summary (revenue truth, T-015: is the $12 meter converting?).
-3. T-017 readout **2027-01-14** (equal windows hugging the 12/31 deploy; KPI = clicks + pages/session, not dwell).
-4. Next session opening, ONE Amazon pass (probe first, stop on throttle): T-012b Tapo P110M band (expires 01-13), then T-019 bandless boxes in click order.
-5. T-019 (Amazon-lane dependent) → T-021 (browser-lane dependent) → T-020 (image-lane dependent) → T-022 (after the 1/14 readout).
+2. **Edgar (~15 min):** export GSC Performance for the 3 dead URLs (T-013); export December + January Associates Linked-Product + Tracking-ID summary (revenue truth, T-015: is the $12 meter converting?); decide the image lane for T-020.
+3. T-017 readout **2027-01-14** + T-024 readout **2027-01-15** (one Rybbit session; equal windows hugging each deploy; KPI = pv-corrected clicks + pages/session, not dwell; T-024 mobile-only if the dimension is available).
+4. Next session opening, ONE Amazon pass (probe first, stop on throttle): the remaining 36 T-019 bandless boxes in click order — B0F32NMLD8, B0C4G7QVZT, B0D6XQX1BM, B01LXFFKP4, then the multi-page boxes B0DT9MC2Z9 / B00C03D01Q.
+5. T-019 (Amazon-lane dependent) → T-020 (image-lane dependent) → T-022 (after the 1/14 readout).
 6. T-009: let the GSC duplicate-canonical validation drain; weekly spot-check — no site action, do not re-validate
 7. Weekly: rerun adsense-audit/health_check.py (last 12-30 HEALTHY; next ~Jan 6)
 8. T-005: Associates baseline — needs Edgar's dashboard access method
 
 ## Blockers / decisions needed
 - AdSense re-review submission state unknown since 11/27 (AC-006) — Edgar
-- Clawbrowser proxy traffic exhausted (150/150 MB; no in-app top-up) — Discord request; blocks T-021/T-016 (visual QA lane)
-- Amazon read lane throttled from this IP on both lanes (12/31 and 1/1) — blocks T-012b (expires 01-13) and T-019; retry once at a fresh session opening
+- Amazon read lane intermittent from this IP (throttled 12/31 + 1/1 morning; ONE batch of 6 landed 1/1 ~18:40 PT, then throttled again) — paces T-019; retry once per session opening, never loop
+- Amazon mobile pages now use the apex/reinvent layout — read the price-to-pay label, treat the ASIN-keyed addToCart widget as the buy box (reader fixed 1/1)
 - Contract parameters still unconfirmed by Edgar: ≥$25 revenue number (AC-008)
 - T-005: Associates dashboard access method for baseline
 - Image lane for T-020 (13 imageless flagged pages) — owner decision on generator/backend
 
-## Health snapshot (2027-01-01)
-- 182 URLs live per sitemap; CI 53177370695 green (gates: image refs, rendered output, content QA); last full crawl 12-30 HEALTHY 182/182 (0 non-200, 0 FAQ quoted); weekly health run due ~Jan 6
+## Health snapshot (2027-01-01, evening)
+- 182 URLs live per sitemap; CI 53182471572 + 53183603837 green (gates: image refs, rendered output, content QA); last full crawl 12-30 HEALTHY 182/182 (0 non-200, 0 FAQ quoted); weekly health run due ~Jan 6
+- Answer boxes: 152/152 blog pages promote a `.qa-box` above the TOC (sweep 1/1); mobile QA top 327–392px @390 (was 533–620)
+- Price bands: fresh 19 / due-soon 1 (unused) / dark 0
+
+## Health snapshot (2027-01-01, morning)
 - Article images: 0 files >250 KB (was 30, 11.1 MB); disclosure present on every built page with a product box (0 misses); 0 blog pages without a frontmatter image
 - Rybbit 7d: 2,241 sessions (+44% WoW); 30d: 8,002; pps 1.07; affiliate clicks 114/30d
 
