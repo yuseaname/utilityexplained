@@ -3,7 +3,7 @@ title: "Best Sump Pump Battery Backup: What Runtime Actually Buys You"
 slug: "best-sump-pump-battery-backup"
 description: "Is the WAYNE ESP25n battery backup worth $350? The honest runtime math — amp-hours times 12 volts divided by pump draw — and when water-powered wins."
 date: 2026-09-12
-updated: 2026-09-12
+updated: 2027-01-01
 author: "Home Energy Desk"
 category: "Water"
 categories: ["Water"]
@@ -19,7 +19,7 @@ sources:
 
 ## Quick Answer
 
-**The WAYNE ESP25n is the battery backup to buy on Amazon right now: a 12-volt backup pump plus battery box and alarm for ~$350, 4.4 stars from 337 ratings, sold and shipped by Amazon — and Wayne's own performance table says it removes up to 10,000 gallons on a single battery charge.** The honest runner-up situation: the popular Basement Watchdog Big Dog CONNECT currently ships third-party without a Prime offer, so we don't recommend it here (details below), and a Basement Watchdog Special variant is worth a stock check if you prefer that brand. The real decision isn't brand, though — it's whether battery runtime covers your outage risk, and that's arithmetic you can do in one line: battery amp-hours × 12 V ÷ pump draw in watts ≈ hours. Pair the pump with placement rules from [where to place water leak sensors](/blog/where-to-place-water-leak-sensors/) and monitoring from [our water monitor comparison](/blog/flume-vs-moen-flo-vs-phyn-water-monitors/): {{< amazon asin="B07GJXRZ1V" text="the WAYNE ESP25n on Amazon" >}}.
+**The WAYNE ESP25n is the battery backup to buy on Amazon right now: a 12-volt backup pump plus battery box and alarm for ~$270–350 (list $347.99; $269.99 at our January 2027 check), 4.4 stars from 337 ratings, sold and shipped by Amazon — and Wayne's own performance table says it removes up to 10,000 gallons on a single battery charge.** The honest runner-up situation: the popular Basement Watchdog Big Dog CONNECT currently ships third-party without a Prime offer, so we don't recommend it here (details below), and a Basement Watchdog Special variant is worth a stock check if you prefer that brand. The real decision isn't brand, though — it's whether battery runtime covers your outage risk, and that's arithmetic you can do in one line: battery amp-hours × 12 V ÷ pump draw in watts ≈ hours. Pair the pump with placement rules from [where to place water leak sensors](/blog/where-to-place-water-leak-sensors/) and monitoring from [our water monitor comparison](/blog/flume-vs-moen-flo-vs-phyn-water-monitors/): {{< amazon asin="B07GJXRZ1V" text="the WAYNE ESP25n on Amazon" >}}.
 
 {{< affiliate-disclosure >}}
 

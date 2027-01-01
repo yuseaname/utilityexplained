@@ -30,9 +30,9 @@ B08LN3C7WK:
   checked: 2026-12-31
   source: "live Amazon mobile listing 2026-12-31 (Kasa KP115, $14.19, Only 1 left in stock - order soon, no add-to-cart button on the mobile render); $15.99 core price on 2026-10-30 - stock caveat stands"
 B0DKGBP38V:
-  band: "$12–22"
-  checked: 2026-10-30
-  source: "live Amazon listing (Tapo P110M 2-pack, $12.00-$19.99 markers; promo pricing varies); 2026-12-31 recheck throttled on both lanes - check date NOT refreshed, band expires 2027-01-13; retry next session opening"
+  band: "$19–25"
+  checked: 2027-01-01
+  source: "live Amazon mobile listing 2027-01-01 (Tapo Smart Plug P110M 2-Pack, Matter, energy monitoring, $19.99 price-to-pay at -17% off ~$24.09 list; addToCart + FREE delivery block present); earlier: $12.00-$19.99 promo markers on 2026-10-30, $12.00 on 2026-08-30 — promo pricing varies"
 B0DKZCJYXP:
   band: "$48–60"
   checked: 2026-12-31
@@ -69,3 +69,23 @@ B0FLF5Y2K6:
   band: "$255–280"
   checked: 2026-12-31
   source: "live Amazon mobile listing 2026-12-31 (Flume 2X / F2X Newest Model, $269.00 buy box, In Stock, add-to-cart form, 4.5 stars) + vendor store flumewater.com $269 Add to Cart 2026-12-31; replaces Flume 2 B08DX6MP8X - superseded, Currently unavailable with no offers"
+B0FMS2WC9X:
+  band: "$115–130"
+  checked: 2027-01-01
+  source: "live Amazon mobile listing 2027-01-01 (Thermal Master P1 USB-C thermal camera for phones, $116.10 price-to-pay at -10% off $129.00 list; addToCart_feature_div + FREE delivery block present, no out-of-stock element); bandless before this read"
+B07KK81KGJ:
+  band: "$9–12"
+  checked: 2027-01-01
+  source: "live Amazon mobile listing 2027-01-01 (MAXTID Under Door Draft Stopper, 38-inch, $9.99 price-to-pay at -17% off $11.99 list; addToCart + FREE delivery block present); bandless before this read"
+B08K3KHS4D:
+  band: "$110–120"
+  checked: 2027-01-01
+  source: "live Amazon mobile listing 2027-01-01 (Westinghouse Heated Blanket Queen, $114.99 price-to-pay, no list shown; addToCart + FREE delivery block present); single-read band +/-5%; bandless before this read"
+B000BPCWQY:
+  band: "$30–35"
+  checked: 2027-01-01
+  source: "live Amazon mobile listing 2027-01-01 (Frost King SP57/11C water heater insulation blanket, $32.54 price-to-pay, no list shown; addToCart + FREE delivery block present); single-read band; bandless before this read"
+B07GJXRZ1V:
+  band: "$270–350"
+  checked: 2027-01-01
+  source: "live Amazon mobile listing 2027-01-01 (WAYNE ESP25n 12V battery backup sump pump, battery not included, $269.99 price-to-pay at -22% off $347.99 list; addToCart + FREE delivery block present); bandless before this read"
