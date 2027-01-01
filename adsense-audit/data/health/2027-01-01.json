@@ -1,0 +1,29 @@
+{
+ "date": "2027-01-01",
+ "checks": {
+  "sitemap_urls": 182,
+  "numbered_slugs": 0,
+  "redirects": {
+   "ok": 35,
+   "bad": []
+  },
+  "key_pages": {
+   "/": "200",
+   "/blog/": "200",
+   "/electricity-explained/": "200",
+   "/water-explained/": "200",
+   "/blog/average-utility-bills-in-texas/": "200",
+   "/calculators/": "200"
+  },
+  "literal_heading_leaks": 0,
+  "sweep_coverage": {
+   "sitemap": 182,
+   "crawled": 182,
+   "sitemap_not_crawled": [],
+   "crawled_not_in_sitemap": []
+  },
+  "rybbit_7d_sessions": 2361,
+  "rybbit_7d_buckets": 187
+ },
+ "verdict": "HEALTHY"
+}
