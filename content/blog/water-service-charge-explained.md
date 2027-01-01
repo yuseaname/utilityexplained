@@ -17,7 +17,7 @@ sources:
   - https://water.phila.gov/wp-content/uploads/files/rates-and-charges-2025-09-01.pdf (Philadelphia Water Department Rates and Charges, effective 2025-09-01, retrieved 2026-08-29)
   - https://www.clevelandwater.com/customer-service/water-rates/rates-fees (Cleveland Water Rates and Fees, retrieved 2026-08-29)
 ---
-## The quick answer
+## The quick answer {#quick-answer}
 
 A water service charge is the fixed monthly fee on your bill whether you used almost no water or a lot - it does not change with the gallons on the meter, and utilities set it by meter size, not by use. [3][4] It exists because the costs of keeping you connected - the meter, the bill, the mains held ready - do not shrink when you conserve. What you can lower is the usage charge, the per-unit part, billed in units like CCF; one CCF equals 748 gallons. [1]
 

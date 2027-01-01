@@ -16,7 +16,7 @@ sources:
   - https://www.energystar.gov/products/furnaces/key_product_criteria (retrieved 2026-08-30)
 ---
 
-## The short answer
+## The short answer {#quick-answer}
 
 HVAC efficiency ratings tell you how effectively a system turns fuel or electricity into heating or cooling. The tricky part is that **different systems use different ratings**:
 
@@ -27,19 +27,6 @@ HVAC efficiency ratings tell you how effectively a system turns fuel or electric
 
 This guide gives you the four ratings in one table, then a simple framework to compare them without feeling like you need an engineering degree.
 
-**On this page:**
-
-- [The short answer](#the-short-answer)
-- [Why the ratings affect real bills](#why-the-ratings-affect-real-bills)
-- [One-sentence definitions](#one-sentence-definitions)
-- [The ratings matrix](#the-ratings-matrix)
-- [How to compare ratings without mixing apples and oranges](#how-to-compare-ratings-without-mixing-apples-and-oranges)
-- [What actually moves your bill](#what-actually-moves-your-bill-the-practical-lens)
-- [Examples that make the differences tangible](#examples-that-make-the-differences-tangible)
-- [Common misconceptions](#common-misconceptions)
-- [FAQs](#faqs)
-- [Related reading](#related-reading)
-
 ## Why the ratings affect real bills
 
 Here's the moment this page is for: a contractor hands you a quote list — an 80% AFUE furnace at one price, a 96% AFUE furnace at another — and the heat-pump line reads 14.3 SEER2 and 7.5 HSPF2, with a COP that "depends on the temperature." Four numbers, four different scales, one decision.
@@ -49,8 +36,6 @@ The jargon survives because each rating answers a different question, and the la
 The good news: once you know what each rating measures, you can stop comparing apples to oranges — and spot it when a quote tries to.
 
 ## One-sentence definitions
-
-## Quick Answer
 
 **AFUE (Annual Fuel Utilization Efficiency).** AFUE is a percentage that describes how much of the fuel burned by a furnace or boiler becomes usable heat in the home over a season.
 

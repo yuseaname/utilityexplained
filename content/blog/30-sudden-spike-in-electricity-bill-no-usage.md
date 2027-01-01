@@ -24,7 +24,7 @@ og_image: "/images/social/og-sudden-electricity-spike.webp"
 
 {{< affiliate-disclosure >}}
 
-## Quick Answer: Why Did My Electric Bill Spike With No Usage Change?
+## Quick Answer: Why Did My Electric Bill Spike With No Usage Change? {#quick-answer}
 
 **A sudden bill spike with no behavior change almost always traces to one of five root causes — and you can rule out three of them in ten minutes with this month's bill and last month's.** Check them in order from fastest to hardest to fix:
 
@@ -35,6 +35,8 @@ og_image: "/images/social/og-sudden-electricity-spike.webp"
 5. **A meter error or cross-billing.** Rare, but real — and worth ruling out if nothing above fits.
 
 **Start here:** Grab your current bill and last month's bill. In about 10 minutes you can rule out causes #1, #2, and #5 without leaving your kitchen. How this page is organized: the five root causes above, the ten-cause comparison table below for a quick scan, then a 12-step investigation that walks through each cause in order with dollar amounts, examples, and the exact action to take.
+
+## Where to go next, and a worked example
 
 If you already know which cause is yours: a rate change points to [fuel adjustment and rider charges explained](/blog/fuel-adjustment-charge-on-utility-bill-explained/), an HVAC problem starts with [why your bill is high](/blog/why-is-my-electric-bill-so-high/), and a suspected heat-pump issue usually means [auxiliary heat running when it shouldn't](/blog/aux-heat-vs-emergency-heat-meaning/).
 

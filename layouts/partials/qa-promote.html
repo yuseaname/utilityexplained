@@ -9,7 +9,7 @@
        authored order); anchors (#quick-answer) keep working after the move. */}}
 <script>
 (function () {
-  var qa = document.getElementById('quick-answer');
+  var qa = document.getElementById('quick-answer') || document.querySelector('.article-content h2[id^="quick-answer"]');
   if (!qa) return;
   var content = document.querySelector('.article-content');
   var article = qa.closest('article');

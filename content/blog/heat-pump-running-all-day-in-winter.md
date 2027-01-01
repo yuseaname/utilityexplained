@@ -21,22 +21,6 @@ If you want the full system overview first, start with [Heating & Cooling Explai
 
 ## Quick Answer
 
-**On this page:**
-
-- [The short answer](#the-short-answer)
-- [Normal vs symptom: the verdict table](#normal-vs-symptom-the-verdict-table)
-- [Why heat pumps run longer in cold weather](#why-heat-pumps-run-longer-in-cold-weather)
-- [The balance point: where the heat pump needs help](#the-balance-point-where-the-heat-pump-needs-help)
-- [Defrost cycles and cool air](#defrost-cycles-and-cool-air)
-- [Aux heat and emergency heat](#aux-heat-and-emergency-heat)
-- [Airflow and filter checks](#airflow-and-filter-checks)
-- [Heat loss and duct leaks](#heat-loss-and-duct-leaks)
-- [When to call a professional](#when-to-call-a-professional)
-- [Common misconceptions](#common-misconceptions)
-- [FAQs](#faqs)
-
-## The short answer
-
 A heat pump can run for long stretches in winter because it is extracting heat from cold outdoor air. Longer runtime does not always mean a problem, especially during freezing weather.
 
 If the home never reaches setpoint or the air feels cold all day, it is time to dig deeper.

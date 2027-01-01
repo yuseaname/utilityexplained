@@ -42,6 +42,8 @@ You can cut your electric bill **20–40%** with the highest-ROI moves: raise su
 
 Want the same relief with no equipment at all, ranked shortest-first? The [no-solar-necessary route](/blog/how-to-lower-electric-bill-without-solar/) is the condensed path. This guide is the electric deep-dive in the site’s [Lower Your Bills hub](/lower-your-bills/) — cross-utility prioritization, measure-first tools, and envelope work live there.
 
+## How this guide is organized
+
 {{< visual src="/images/articles/how-to-lower-electric-bill-complete-guide/cost-tier-ladder.webp" alt="Three cost tiers for lowering an electric bill, from free behavior changes to big-ticket upgrades." caption="Start with the lowest-cost change that addresses the largest source of use in your home." wide="true" >}}
 
 {{< jump-row "Why it's high|#why-your-electric-bill-is-so-high" "Free today|#free-changes-start-today-save-1025" "Under $50|#under-50-this-week-save-1530" "FAQ|#faq" >}}
