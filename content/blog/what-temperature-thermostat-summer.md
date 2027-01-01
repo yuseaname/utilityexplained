@@ -1,6 +1,5 @@
 ---
 title: "What Temperature to Set the Thermostat in Summer"
-draft: true
 slug: "what-temperature-thermostat-summer"
 description: "Set the AC to 78°F while you're home, 85°F while you're away, and 82°F overnight — the ENERGY STAR schedule that trims cooling costs without touching comfort."
 date: 2027-01-01
@@ -10,15 +9,16 @@ category: "Heating & Cooling"
 categories: ["Heating & Cooling"]
 tags: ["thermostat", "air conditioning", "summer", "cooling", "energy savings"]
 keywords: ["thermostat setting summer", "best ac temperature", "what temperature to set ac in summer", "78 degrees air conditioner", "thermostat setting when away"]
-# T-026: hero plate pending the image lane — restore image/image_alt (and drop draft: true) when it lands
-# image: "/images/articles/what-temperature-thermostat-summer/thermostat-summer_hero.webp"
-# image_alt: "Flat illustration of a wall thermostat showing 78°F with a small sun icon, beside a window with a ceiling fan turning."
+
+image: "/images/articles/what-temperature-thermostat-summer/thermostat-summer_hero.webp"
+image_alt: "Flat illustration of a wall thermostat with a blank screen, a ceiling fan above it, and a small sun icon, on cream paper."
 hero_below_answer: true
 sources:
   - https://www.energystar.gov/ia/partners/publications/pubdocs/HeatingCoolingGuide%20FINAL_9-4-09.pdf
   - https://www.energy.gov/sites/default/files/2022-08/energy-saver-guide-2022.pdf
   - https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_03
   - https://www.energystar.gov/saveathome/heating-cooling
+  - https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home
 ---
 
 <p class="data-freshness" style="font-size:.85rem;color:#666;">Rate basis: U.S. EIA national residential average through October 2026 (18.2¢ per kWh). Setpoints: ENERGY STAR's programmable-thermostat schedule and the Department of Energy's Energy Saver guide.</p>
@@ -70,7 +70,7 @@ If this describes your house, the order of operations is:
 3. **Measure it.** The EPA recommends keeping indoor humidity below 60% relative humidity, ideally between 30% and 50%; a $10–$50 hygrometer answers the clammy question in an afternoon.[5]
 4. **Then lower the setpoint** if the number still reads high. In humid climates, a modest 76°F with a dry house is a legitimate choice — the away-and-asleep setbacks still do most of the work.
 
-{{< visual src="/images/articles/what-temperature-thermostat-summer/thermostat-summer_humidity.webp" alt="Illustration of a hygrometer reading 48% beside a thermostat at 78°F, with a small ceiling fan moving air across the room." wide="true" >}}
+{{< visual src="/images/articles/what-temperature-thermostat-summer/thermostat-summer_humidity.webp" alt="Flat illustration of a round hygrometer with a blank dial, a wall thermostat with a blank screen, and a fan, on cream paper." wide="true" >}}
 
 ## Heat Pumps in Cooling Mode
 

@@ -56,6 +56,8 @@ Before assuming usage doubled, find these lines on your bill:
 
 If the price per kWh moved, no amount of behavioral change fixes it — the lever is [rate-plan optimization](/blog/time-of-use-electricity/), including whether a time-of-use plan (cheaper overnight, when heat pumps in cold climates actually run most) beats your current flat rate.
 
+When the rate flips to the summer season, the causes change with it — the cooling-season version of this page is [why is my electric bill so high in summer](/blog/why-is-my-electric-bill-so-high-in-summer/).
+
 ## 4. Estimated Meter Reads: The January Bill That Stacks Two Months
 
 Snow-covered meters, locked gates, and holiday access windows make estimated reads more likely in January. If the utility estimated December low and read the meter for real in January, the "catch-up" usage lands entirely on the January bill — stacking close to two months of heating into one statement.

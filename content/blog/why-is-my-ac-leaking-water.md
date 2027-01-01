@@ -1,6 +1,5 @@
 ---
 title: "Why Is My AC Leaking Water? Causes and Fixes"
-draft: true
 slug: "why-is-my-ac-leaking-water"
 description: "Water under an indoor AC unit is almost always a condensate problem — a clogged drain line, a rusted pan, or a coil that froze and thawed. What to do in the first hour, and when to call."
 date: 2027-01-01
@@ -10,9 +9,9 @@ category: "Heating & Cooling"
 categories: ["Heating & Cooling"]
 tags: ["air conditioning", "condensate", "water leak", "summer", "HVAC maintenance", "water damage"]
 keywords: ["ac leaking water", "air conditioner leaking water inside", "ac drain line clogged", "condensate drain pan", "water dripping from air handler", "ac condensate pump"]
-# T-026: hero plate pending the image lane — restore image/image_alt (and drop draft: true) when it lands
-# image: "/images/articles/why-is-my-ac-leaking-water/ac-leak_hero.webp"
-# image_alt: "Flat illustration of an indoor air handler on a closet shelf with a drip pan beneath it, a drain line running out, and a small water sensor in the pan."
+
+image: "/images/articles/why-is-my-ac-leaking-water/ac-leak_hero.webp"
+image_alt: "Flat illustration of an indoor air handler on a closet shelf with a drip pan beneath it, a drain line running out, and a small water sensor in the pan."
 hero_below_answer: true
 sources:
   - https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home
@@ -37,6 +36,8 @@ You can clear a clogged line and level a pan yourself in most cases. If water is
 2. **Protect what's under it.** Towels, a bucket, plastic sheeting over anything that can't get wet. If water is near the unit's electrical compartment or any outlets, leave the system off and don't touch the cabinet.
 3. **Contain, then dry.** The EPA's guidance is to dry water-damaged areas and items within 24 to 48 hours to prevent mold growth, and to fix the water problem before any cleanup counts as finished.[1] Fans and a dehumidifier in a closet or attic do most of the work.
 4. **Find where it's coming from** before you decide it's the drain. The six causes below are ordered by how common they are, but the fix differs.
+
+{{< visual src="/images/articles/why-is-my-ac-leaking-water/ac-leak_firsthour.webp" alt="Flat illustration of the first-hour kit on cream paper: a bucket, a stack of towels, a mop, and a small fan." wide="true" >}}
 
 ## The Six Causes, Ranked
 
@@ -78,7 +79,7 @@ Poorly insulated ducts and cold cabinet surfaces in humid spaces sweat in summer
 
 ## Clog or Something Else: How to Tell
 
-{{< visual src="/images/articles/why-is-my-ac-leaking-water/ac-leak_drain-path.webp" alt="Diagram of an air handler with the evaporator coil, drain pan, trap, and drain line to the outside, marking the three places water escapes: a plugged line, a rusted pan, and a joint at the trap." wide="true" >}}
+{{< visual src="/images/articles/why-is-my-ac-leaking-water/ac-leak_drain-path.webp" alt="Cutaway of an indoor air handler: the cold evaporator coil with droplets forming on its fins, the drain pan beneath catching them, and the drain line carrying the water out of the cabinet, with extra water drops at the coil, the pan, and the outlet." wide="true" >}}
 
 | What you see | Most likely | First move |
 |---|---|---|

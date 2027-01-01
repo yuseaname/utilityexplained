@@ -1,6 +1,5 @@
 ---
 title: "Why Is My Electric Bill So High in Summer? 9 Causes"
-draft: true
 slug: "why-is-my-electric-bill-so-high-in-summer"
 description: "Cooling is the largest single use of electricity in U.S. homes — 19% on average, and far more in hot states. The nine reasons a summer bill jumps, ranked, with what to check first."
 date: 2027-01-01
@@ -10,9 +9,9 @@ category: "Electricity"
 categories: ["Electricity"]
 tags: ["electric bill", "summer", "air conditioning", "cooling", "energy monitoring"]
 keywords: ["electric bill high in summer", "why is my electric bill so high", "summer electric bill", "ac electricity cost", "summer cooling bill"]
-# T-026: hero plate pending the image lane — restore image/image_alt (and drop draft: true) when it lands
-# image: "/images/articles/why-is-my-electric-bill-so-high-in-summer/summer-bill_hero.webp"
-# image_alt: "Flat illustration of a paper electric bill with a rising bar chart beside a window air conditioner running under a sun."
+
+image: "/images/articles/why-is-my-electric-bill-so-high-in-summer/summer-bill_hero.webp"
+image_alt: "Flat illustration of a paper electric bill with a rising bar chart beside a window air conditioner running under a sun."
 hero_below_answer: true
 sources:
   - https://www.eia.gov/tools/faqs/faq.php?id=1174&t=1

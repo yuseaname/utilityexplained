@@ -151,6 +151,11 @@ When your AC is running but not cooling, the problem is usually
               If the air handler lives in an attic or a closet you cannot easily see, a leak
               sensor in the drain pan turns the next backup into an alert instead of a stain.
             </p>
+            <p>
+              For the full walkthrough — the six causes ranked, what to do in the first hour, and
+              when to stop and call a technician — see <a href="/blog/why-is-my-ac-leaking-water/">why
+              your AC is leaking water</a>.
+            </p>
 
 {{< product-box asin="B0DQLFC3Q6" name="Govee Water Leak Detectors (5-pack)" label="Catch the next condensate leak" description="A 105 dB alarm on each sensor plus a phone alert the instant water touches it. Put one in the air-handler drain pan and one under the condensate pump, and a backed-up line becomes a ten-minute cleanup instead of a stained ceiling. The other three go under sinks and behind the water heater." button="Check price on Amazon" >}}
 

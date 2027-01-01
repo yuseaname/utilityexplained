@@ -58,6 +58,7 @@ This site publishes original, source-cited guides. Every article carries a Quick
 
 ## Electricity
 
+- [why-is-my-electric-bill-so-high-in-summer](https://utilityexplained.com/blog/why-is-my-electric-bill-so-high-in-summer/) Cooling is the largest single use of electricity in U.S.
 - [hot-tub-electricity-cost](https://utilityexplained.com/blog/hot-tub-electricity-cost/) How much does it cost to run a hot tub?
 - [pool-pump-electricity-cost](https://utilityexplained.com/blog/pool-pump-electricity-cost/) How much does it cost to run a pool pump?
 - [chest-freezer-cost-to-run](https://utilityexplained.com/blog/chest-freezer-cost-to-run/) A chest freezer costs about $3.28/month to run (215 kWh/yr at 18.34¢/kWh); an upright costs nearly double.
@@ -106,6 +107,9 @@ This site publishes original, source-cited guides. Every article carries a Quick
 
 ## Heating & Cooling
 
+- [how-much-does-it-cost-to-run-central-ac](https://utilityexplained.com/blog/how-much-does-it-cost-to-run-central-ac/) A 3-ton central AC at SEER 16 draws about 2,250 watts — roughly 41¢ an hour, $3.28 per 8-hour day, $98 a month at the 2026 national price.
+- [what-temperature-thermostat-summer](https://utilityexplained.com/blog/what-temperature-thermostat-summer/) Set the AC to 78°F while you're home, 85°F while you're away, and 82°F overnight — the ENERGY STAR schedule that trims cooling costs…
+- [why-is-my-ac-leaking-water](https://utilityexplained.com/blog/why-is-my-ac-leaking-water/) Water under an indoor AC unit is almost always a condensate problem — a clogged drain line, a rusted pan, or a coil that froze and thawed.
 - [furnace-wont-turn-on](https://utilityexplained.com/blog/furnace-wont-turn-on/) Furnace won't turn on?
 - [pilot-light-keeps-going-out](https://utilityexplained.com/blog/pilot-light-keeps-going-out/) Pilot light keeps going out?
 - [best-door-draft-stoppers](https://utilityexplained.com/blog/best-door-draft-stoppers/) Door drafts are the cheapest heating loss to fix — but the right stopper depends on the door.
@@ -180,7 +184,7 @@ This site publishes original, source-cited guides. Every article carries a Quick
 - [best-sump-pump-battery-backup](https://utilityexplained.com/blog/best-sump-pump-battery-backup/) Is the WAYNE ESP25n battery backup worth $350?
 - [do-smart-sprinkler-controllers-save-water](https://utilityexplained.com/blog/do-smart-sprinkler-controllers-save-water/) Smart sprinkler controllers save water for people who over-water on a fixed schedule — and almost nothing for people who already water…
 - [tankless-vs-tank-water-heater](https://utilityexplained.com/blog/tankless-vs-tank-water-heater/) Tankless vs tank water heater: tankless units are 24–34% more efficient on paper, but real savings depend on usage, climate, and upfront…
-- [flume-vs-moen-flo-vs-phyn-water-monitors](https://utilityexplained.com/blog/flume-vs-moen-flo-vs-phyn-water-monitors/) Flume 2 vs Moen Flo vs Phyn Plus: three ways to watch your water.
+- [flume-vs-moen-flo-vs-phyn-water-monitors](https://utilityexplained.com/blog/flume-vs-moen-flo-vs-phyn-water-monitors/) Flume 2X vs Moen Flo vs Phyn Plus: three ways to watch your water.
 - [where-to-place-water-leak-sensors](https://utilityexplained.com/blog/where-to-place-water-leak-sensors/) A five-pack of leak sensors only works if the pucks sit where water arrives first.
 - [point-sensor-vs-whole-home-water-leak-when-to-upgrade](https://utilityexplained.com/blog/point-sensor-vs-whole-home-water-leak-when-to-upgrade/) Point sensors guard spots, meter monitors watch every gallon, and an inline valve acts when you can't — the five signals that say when to…
 - [stormwater-fee-explained](https://utilityexplained.com/blog/stormwater-fee-explained/) What a stormwater fee pays for, how cities bill it (flat, ERU, or impervious-area tiers), and the honest odds of getting it reduced on your…

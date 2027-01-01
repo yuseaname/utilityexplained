@@ -54,6 +54,8 @@ Fuel burned per hour = input ÷ 100,000 therms; cost per run-hour = that × your
 
 The burner is the gas bill; the blower is the electric one. A typical permanent-split-capacitor blower draws 400–800 W while running — call it 0.6 kW × {{< stat "electric_rate_jun2026" >}} = **about 11¢ per hour of run**[2]. An ECM (variable-speed) blower cuts that roughly in half or better. It's a rounding error next to the fuel — until you remember it runs whenever the thermostat calls, so a furnace with a stuck fan relay can add $25–50/month in electricity alone. If your electric bill spikes every heating season, [why is my electric bill so high](/blog/why-is-my-electric-bill-so-high/) walks the checklist; for measuring the fan directly, a [Kill A Watt](/blog/kill-a-watt-alternatives/) works on a standard outlet but a whole-home monitor handles hardwired loads — see the product box below.
 
+The cooling-season version of this arithmetic — watts from tons and SEER at the same rate — is in [how much it costs to run central AC](/blog/how-much-does-it-cost-to-run-central-ac/).
+
 ## Monthly worked examples
 
 **Mild climate (Pacific Northwest winter, 60,000 BTU/h, 80% AFUE):** burner runs perhaps 4–5 hours/day total across cycles in January. 4.5 h × $1.15 × 31 days ≈ **$161/month** fuel + ~$17 fan.

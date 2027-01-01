@@ -1,6 +1,5 @@
 ---
 title: "How Much Does It Cost to Run Central AC?"
-draft: true
 slug: "how-much-does-it-cost-to-run-central-ac"
 description: "A 3-ton central AC at SEER 16 draws about 2,250 watts — roughly 41¢ an hour, $3.28 per 8-hour day, $98 a month at the 2026 national price. The math, by size and SEER."
 date: 2027-01-01
@@ -10,9 +9,9 @@ category: "Heating & Cooling"
 categories: ["Heating & Cooling"]
 tags: ["air conditioning", "central air", "electricity cost", "SEER", "summer", "energy monitoring"]
 keywords: ["cost to run central ac", "how much electricity does central air use", "central ac cost per hour", "ac watts per ton", "seer explained", "central air conditioner kwh"]
-# T-026: hero plate pending the image lane — restore image/image_alt (and drop draft: true) when it lands
-# image: "/images/articles/how-much-does-it-cost-to-run-central-ac/central-ac-cost_hero.webp"
-# image_alt: "Flat illustration of a central air conditioner condenser outside a house with a small meter reading 2.25 kW next to it."
+
+image: "/images/articles/how-much-does-it-cost-to-run-central-ac/central-ac-cost_hero.webp"
+image_alt: "Flat illustration of a central air conditioner condenser unit with a round fan grille beside a small dial gauge, on cream paper."
 hero_below_answer: true
 sources:
   - https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_03

@@ -138,7 +138,7 @@ No — setbacks are normal operation for every modern furnace and heat pump. The
 
 {{< faq-schema >}}
 
-Related: [the smart thermostat tier comparison](/blog/best-smart-thermostats-winter-savings/), [why is my heating bill so high](/blog/why-is-my-heating-bill-so-high/), and [is it cheaper to heat one room instead of the whole house](/blog/cheaper-to-heat-one-room-vs-whole-house/).
+Related: [the smart thermostat tier comparison](/blog/best-smart-thermostats-winter-savings/), [why is my heating bill so high](/blog/why-is-my-heating-bill-so-high/), and [is it cheaper to heat one room instead of the whole house](/blog/cheaper-to-heat-one-room-vs-whole-house/). For the cooling season, the schedule reverses: [what temperature to set the thermostat in summer](/blog/what-temperature-thermostat-summer/).
 
 ## Sources
 
