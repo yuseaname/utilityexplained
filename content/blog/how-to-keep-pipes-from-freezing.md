@@ -78,7 +78,7 @@ Remove any one of the three and the pipe survives the night. The ladder below re
 
 **Point sensors where a burst would be worst** — under the water heater, behind the washing machine, under the kitchen sink on the outside wall.
 
-{{< product-box asin="B0DQLFC3Q6" name="Govee Water Leak Detectors (5-Pack)" label="Cheap insurance for the worst spots" description="Battery-powered sensors that sound a 100dB alarm the moment they touch water. Place under sinks, behind the washer, and beside the water heater — the five places a burst does the most damage fastest. Pairs with the [placement guide](/blog/where-to-place-water-leak-sensors/)." button="Check price on Amazon" >}}
+{{< product-box asin="B0DQLFC3Q6" name="Govee Water Leak Detectors (5-Pack)" label="Cheap insurance for the worst spots" description="Battery-powered sensors that sound a 105 dB alarm the moment they touch water. Place under sinks, behind the washer, and beside the water heater — the five places a burst does the most damage fastest. Pairs with the [placement guide](/blog/where-to-place-water-leak-sensors/)." button="Check price on Amazon" >}}
 
 ## If the pipe is already frozen (do this, not that)
 

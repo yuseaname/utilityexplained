@@ -3,7 +3,7 @@ title: "Point Sensor or Whole-Home Shutoff? When to Upgrade"
 slug: "point-sensor-vs-whole-home-water-leak-when-to-upgrade"
 description: "Point sensors guard spots, meter monitors watch every gallon, and an inline valve acts when you can't — the five signals that say when to move up."
 date: 2026-08-30
-updated: 2026-12-31
+updated: 2027-01-01
 author: "Home Energy Desk"
 category: "Water"
 categories: ["Water"]
@@ -14,6 +14,9 @@ image_alt: "Residential water meter wearing a strap-on monitor while a phone rec
 sources:
   - https://www.epa.gov/watersense/fix-leak-week
   - https://www.amazon.com/dp/B0DQLFC3Q6
+  - https://store.govee.com/products/smart-water-leak-detector
+  - https://www.flumewater.com/product/
+  - https://help.flumewater.com/en/articles/1618594-is-the-flume-device-compatible-with-all-water-meters
   - https://www.amazon.com/dp/B08DX6MP8X
   - https://www.amazon.com/dp/B00C03D01Q
   - https://shop.moen.com/products/flo-smart-water-monitor-and-shutoff
@@ -29,7 +32,7 @@ Most homes are fine at tier 1 — a few point sensors in the right spots. The up
 
 A $60 sensor and a $500 valve solve different problems. The sensor covers spots; the system watches gallons. Everything below is one upgrade path in three rungs — spot sensor, meter monitor, inline shutoff — and the only decision that matters is which rung your house's risk actually calls for.
 
-*Editor's note (Dec 31, 2026): Flume has replaced the Flume 2 with the Flume 2X — $269 on Amazon and direct, in stock — and the Flume 2 itself is no longer available on Amazon. Per Flume, the 2X keeps the same strap-on, no-plumbing design and adds a reinforced parylene coating, upgraded Wi-Fi, and up to 5 years of battery life on two standard AA packs. This page's analysis was written against the Flume 2; the product link here now points to the current 2X.*
+*Editor's note (Jan 1, 2027): Flume has replaced the Flume 2 with the Flume 2X — $269 on Amazon and direct, in stock — and the Flume 2 itself is no longer available on Amazon. Per Flume, the 2X keeps the same strap-on, no-plumbing design and adds a reinforced parylene coating, upgraded Wi-Fi, and up to 5 years of battery life on two standard AA packs. The tier-2 price, install-time and compatibility figures on this page were re-read at Flume's product page and help center on January 1, 2027; the ladder analysis was originally written against the Flume 2, and the strap-on behavior it describes is unchanged in the 2X.*
 
 ## What Point Sensors Actually Cover
 
@@ -39,18 +42,18 @@ Read the limit as the same sentence backward: a disc has no opinion about water 
 
 Set the miss against the EPA figures and the coverage question gets concrete. A 5-pack under the fixtures addresses the visible share of those 10,000 gallons a year; the expensive category — inside walls, under slabs, at the meter — is structurally invisible to tier 1, no matter how many discs you deploy [1].
 
-The tier-1 purchase, then, is about the right spots rather than more spots: a 5-pack of stick-on sensors with app and SMS alerts through the gateway covers the pan, the sinks, the toilets, and the sump for $59.98 [2].
+The tier-1 purchase, then, is about the right spots rather than more spots: a 5-pack of stick-on sensors with app and SMS alerts through the gateway covers the pan, the sinks, the toilets, and the sump — about $60 direct from Govee and $70 on Amazon as of January 2027 [2].
 
-{{< product-box asin="B0DQLFC3Q6" name="GoveeLife Water Leak Detector 5-Pack" label="Tier 1: the right spots" description="Five stick-on sensors with app and SMS alerts through the gateway — water heater pan, under sinks, behind toilets, at the sump. Fifty-nine ninety-eight at writing." button="Check price on Amazon" >}}
+{{< product-box asin="B0DQLFC3Q6" name="GoveeLife Water Leak Detector 5-Pack" label="Tier 1: the right spots" description="Five stick-on sensors with app and SMS alerts through the gateway — water heater pan, under sinks, behind toilets, at the sump. A 105 dB alarm on each sensor; IP67-rated for the damp spots." button="Check price on Amazon" >}}
 
 
 {{< visual src="/images/articles/point-sensor-vs-whole-home-water-leak-when-to-upgrade/point-coverage-spot-map.webp" alt="Two-story house cutaway with five point sensors placed at the water heater, kitchen sink, toilet, washer, and sump pit." wide="true" >}}
 
 ## What a Meter-Mounted Monitor Sees
 
-**A meter monitor reads the whole house through the one pipe every gallon crosses.** The Flume 2 straps onto the water meter you already have — no pipe cutting, no plumber, no contact with the water itself — and reads flow continuously [3]. The free cousin of that visibility is the meter's own dial — [what a running meter with no water in use means](/blog/water-meter-running-when-no-water-used/). Whole-supply vision is what catches micro-flow the eye misses: a fixture leaking at a trickle, a slab seep, an irrigation line feeding a crack overnight.
+**A meter monitor reads the whole house through the one pipe every gallon crosses.** The Flume 2X straps onto the water meter you already have — no pipe cutting, no plumber, no contact with the water itself — and reads flow continuously [3]. The free cousin of that visibility is the meter's own dial — [what a running meter with no water in use means](/blog/water-meter-running-when-no-water-used/). Whole-supply vision is what catches micro-flow the eye misses: a fixture leaking at a trickle, a slab seep, an irrigation line feeding a crack overnight.
 
-Caveats travel with the convenience. Compatibility is the manufacturer's claim — the Flume 2 straps to about 95 percent of residential meters, a manufacturer-reported figure, so verify your meter model before ordering [3]. Access matters first: a meter behind a locked vault or a landlord's fence is a property-manager question, not a checkout question.
+Caveats travel with the convenience. Compatibility is the manufacturer's claim — Flume says the monitor works with about 95 percent of U.S. residential meters, a manufacturer-reported figure, so verify your meter model before ordering [3]. Flume's help center lists the known-incompatible lines — Badger E-Series, Neptune Mach 10, Sensus iPerl and OMNI, Hersey Horizon, and any ultrasonic or multijet meter — and offers a photo-based compatibility checker [6]. Access matters first: a meter behind a locked vault or a landlord's fence is a property-manager question, not a checkout question.
 
 And be clear about what the money buys: the Flume alerts; it cannot close anything — you finally see the leak, and you are still the response plan.
 
@@ -84,13 +87,13 @@ Every signal points up for the same underlying reason: the failure it describes 
 
 They don't compete because they don't do the same job: one watches the meter, the other closes the valve.
 
-| | Flume 2 | Moen Flo |
+| | Flume 2X | Moen Flo |
 |---|---|---|
 | What it is | Meter-mounted monitor; straps onto the meter you already have | Inline monitor plus automatic shutoff valve on the main |
-| Install | DIY strap-on; no pipe cutting [3] | Plumber required; cuts into the main [4] |
+| Install | DIY strap-on, about 10 minutes; no pipe cutting [3] | Plumber required; cuts into the main [4] |
 | What it catches | Whole-house flow, including micro-flow the eye misses | Flow, pressure, temperature; micro-leaks down to drops per minute [5] |
 | What it does about it | Alerts your phone | Alerts, then closes the valve itself [5] |
-| Price at writing | ≈$200 ($199 on Amazon vs. $269 direct) [3] | ≈$560 ($559 live) [4] |
+| Price at writing | $269 (Amazon buy box Dec 31, 2026; flumewater.com Jan 1, 2027) [3] | ≈$560 ($559 live) [4] |
 | Renter or owner | Renter-viable with meter access | Owner only |
 
 Two answers to two different final questions: do you want to see what the pipes are doing, or do you want the house to act without you? The picks below are those two answers.
@@ -114,7 +117,7 @@ The honest sequence for most homes: tier 1, placed deliberately in the right spo
 
 And the standing counterweight: for a lot of houses, a $60 kit in the right corners is the correct final answer. The non-gadget half of leak defense stays free either way: the meter's indicator, the dye test, and the habits in [how to lower your water bill](/blog/how-to-lower-water-bill/).
 
-{{< visual src="/images/articles/point-sensor-vs-whole-home-water-leak-when-to-upgrade/coverage-ladder-tiers.webp" alt="Three ascending coverage tiers priced in risk terms: sixty dollars of sensors, about two hundred for whole-home monitoring, about five hundred sixty for automatic shutoff." wide="true" >}}
+{{< visual src="/images/articles/point-sensor-vs-whole-home-water-leak-when-to-upgrade/coverage-ladder-tiers.webp" alt="Three ascending coverage tiers priced in risk terms: about sixty dollars of sensors, about two hundred seventy for whole-home monitoring, about five hundred sixty for automatic shutoff." wide="true" >}}
 
 ## The Renter's Question
 
@@ -143,7 +146,8 @@ For the head-to-head specs of the tier-2 and tier-3 devices named here — insta
 ## Sources
 
 1. [EPA WaterSense — Fix a Leak Week: household leak statistics (average household leaks above 10,000 gallons/year in classic materials, above 9,300 in newer ones; roughly 9–10% of homes waste 90+ gallons/day)](https://www.epa.gov/watersense/fix-leak-week) (retrieved 2026-08-30)
-2. [GoveeLife Water Leak Detector 5-pack — Amazon listing (ASIN B0DQLFC3Q6): $59.98 live at retrieval; stick-on point sensors, app/SMS alerts via gateway](https://www.amazon.com/dp/B0DQLFC3Q6) (retrieved 2026-08-30)
-3. [Flume 2 Smart Home Water Monitor — Amazon listing (ASIN B08DX6MP8X): ≈$199 at retrieval ($269 direct); straps onto the existing meter, no pipe cutting; ~95% of residential meters per manufacturer claim](https://www.amazon.com/dp/B08DX6MP8X) (retrieved 2026-08-30; superseded 2026-12-31 by the Flume 2X, ASIN B0FLF5Y2K6, $269 Amazon buy box, in stock — all product links on this page now point to the 2X)
+2. [GoveeLife Water Leak Detector 1s (model H5044 gateway + H5059 sensors) — Amazon listing (ASIN B0DQLFC3Q6): $59.98 live at retrieval on 2026-08-30; $69.99 on 2026-12-31; stick-on point sensors, app/SMS/email alerts via gateway. Govee's own store (store.govee.com): 1 Wi-Fi Gateway + 5 Sensors $59.99, 105 dB alarm, IP67, 5-year battery claim — read 2027-01-01](https://store.govee.com/products/smart-water-leak-detector)
+3. [Flume — Flume 2X product page](https://www.flumewater.com/product/) — $269; self-install in about 10 minutes with no plumbing; works with about 95% of U.S. residential meters (manufacturer claim); no monthly fee or subscription when bought direct or on Amazon; up to 5 years on two standard AA battery packs. Retrieved 2027-01-01. (Earlier this citation was the Flume 2 Amazon listing, ASIN B08DX6MP8X: ≈$199 at retrieval on 2026-08-30 — superseded 2026-12-31 by the Flume 2X, ASIN B0FLF5Y2K6, $269 Amazon buy box, in stock; all product links on this page point to the 2X.)
 4. [Moen Flo Smart Water Monitor and Automatic Shutoff 900-001 — Amazon listing (ASIN B00C03D01Q): $559 live at retrieval; installs in-line on the main](https://www.amazon.com/dp/B00C03D01Q) (retrieved 2026-08-30)
 5. [Moen — Flo Smart Water Monitor and Shutoff product page: flow, pressure, and temperature monitoring; micro-leak detection; automatic shutoff](https://shop.moen.com/products/flo-smart-water-monitor-and-shutoff) (retrieved 2026-08-30)
+6. [Flume Help Center — Is the Flume device compatible with all water meters?](https://help.flumewater.com/en/articles/1618594-is-the-flume-device-compatible-with-all-water-meters) — about 95% of U.S. meters compatible; list of incompatible models (Badger E-Series, Neptune Mach 10, Sensus iPerl and OMNI, Hersey Horizon, Master Meter Sonata/MS, all ultrasonic and multijet meters). Article updated 2025-11-13; retrieved 2027-01-01.
