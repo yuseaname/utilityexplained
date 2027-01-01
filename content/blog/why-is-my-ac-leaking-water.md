@@ -10,8 +10,9 @@ category: "Heating & Cooling"
 categories: ["Heating & Cooling"]
 tags: ["air conditioning", "condensate", "water leak", "summer", "HVAC maintenance", "water damage"]
 keywords: ["ac leaking water", "air conditioner leaking water inside", "ac drain line clogged", "condensate drain pan", "water dripping from air handler", "ac condensate pump"]
-image: "/images/articles/why-is-my-ac-leaking-water/ac-leak_hero.webp"
-image_alt: "Flat illustration of an indoor air handler on a closet shelf with a drip pan beneath it, a drain line running out, and a small water sensor in the pan."
+# T-026: hero plate pending the image lane — restore image/image_alt (and drop draft: true) when it lands
+# image: "/images/articles/why-is-my-ac-leaking-water/ac-leak_hero.webp"
+# image_alt: "Flat illustration of an indoor air handler on a closet shelf with a drip pan beneath it, a drain line running out, and a small water sensor in the pan."
 hero_below_answer: true
 sources:
   - https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home

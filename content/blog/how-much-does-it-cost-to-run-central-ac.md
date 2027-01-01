@@ -10,8 +10,9 @@ category: "Heating & Cooling"
 categories: ["Heating & Cooling"]
 tags: ["air conditioning", "central air", "electricity cost", "SEER", "summer", "energy monitoring"]
 keywords: ["cost to run central ac", "how much electricity does central air use", "central ac cost per hour", "ac watts per ton", "seer explained", "central air conditioner kwh"]
-image: "/images/articles/how-much-does-it-cost-to-run-central-ac/central-ac-cost_hero.webp"
-image_alt: "Flat illustration of a central air conditioner condenser outside a house with a small meter reading 2.25 kW next to it."
+# T-026: hero plate pending the image lane — restore image/image_alt (and drop draft: true) when it lands
+# image: "/images/articles/how-much-does-it-cost-to-run-central-ac/central-ac-cost_hero.webp"
+# image_alt: "Flat illustration of a central air conditioner condenser outside a house with a small meter reading 2.25 kW next to it."
 hero_below_answer: true
 sources:
   - https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_03

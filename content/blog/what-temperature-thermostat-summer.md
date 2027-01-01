@@ -10,8 +10,9 @@ category: "Heating & Cooling"
 categories: ["Heating & Cooling"]
 tags: ["thermostat", "air conditioning", "summer", "cooling", "energy savings"]
 keywords: ["thermostat setting summer", "best ac temperature", "what temperature to set ac in summer", "78 degrees air conditioner", "thermostat setting when away"]
-image: "/images/articles/what-temperature-thermostat-summer/thermostat-summer_hero.webp"
-image_alt: "Flat illustration of a wall thermostat showing 78°F with a small sun icon, beside a window with a ceiling fan turning."
+# T-026: hero plate pending the image lane — restore image/image_alt (and drop draft: true) when it lands
+# image: "/images/articles/what-temperature-thermostat-summer/thermostat-summer_hero.webp"
+# image_alt: "Flat illustration of a wall thermostat showing 78°F with a small sun icon, beside a window with a ceiling fan turning."
 hero_below_answer: true
 sources:
   - https://www.energystar.gov/ia/partners/publications/pubdocs/HeatingCoolingGuide%20FINAL_9-4-09.pdf
