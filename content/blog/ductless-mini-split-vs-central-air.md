@@ -116,6 +116,10 @@ Whichever system you run, the honest test is measured, not quoted: watch the HVA
 
 {{< amazon asin="B0C79PNK84" text="See the Emporia Vue 3 energy monitor (16-sensor kit) on Amazon" >}} — watch the HVAC breaker's real-time and daily kWh.
 
+If you would rather read the number than estimate it, this is the kit that makes the comparison honest:
+
+{{< product-box asin="B0C79PNK84" name="Emporia Vue 3 with 16 Circuit Sensors" label="See what the system actually draws" description="Clamps onto the HVAC circuit and every other branch in your panel, then shows real-time and daily kWh per circuit in one app. It is the difference between arguing about a cooling bill and reading it. Installs inside the electrical panel, so DIY only if you are comfortable there; otherwise budget an electrician for the twenty minutes it takes." button="Check price on Amazon" >}}
+
 ## Compare Proposals, Not Labels
 
 | Proposal item | Question to ask |

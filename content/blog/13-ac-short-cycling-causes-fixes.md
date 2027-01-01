@@ -35,6 +35,10 @@ For several cycles, note:
 
 This information helps a technician distinguish cycling behavior from a rate, thermostat, duct, sizing, airflow, or equipment problem.
 
+A circuit-level monitor records that pattern for you. With the HVAC breaker instrumented, the app shows exact start and stop times and the kWh of every cycle, which is the same log a technician would otherwise ask you to keep by hand.
+
+{{< product-box asin="B0C79PNK84" name="Emporia Vue 3 with 16 Circuit Sensors" label="See what the system actually draws" description="Clamps onto the HVAC circuit and every other branch in your panel, then shows real-time and daily kWh per circuit in one app. It is the difference between arguing about a cooling bill and reading it. Installs inside the electrical panel, so DIY only if you are comfortable there; otherwise budget an electrician for the twenty minutes it takes." button="Check price on Amazon" >}}
+
 ## Common Causes and Diagnostic Tells
 
 {{< visual src="/images/articles/13-ac-short-cycling-causes-fixes/ac-shortcycle-diagnostic.webp" alt="Diagnostic flow for an AC that keeps shutting off: check the cheap causes first — a frozen coil from a dirty filter costs a few dollars to fix — before refrigerant work or capacitor testing that needs a technician." wide="true" >}}

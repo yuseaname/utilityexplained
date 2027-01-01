@@ -147,6 +147,13 @@ When your AC is running but not cooling, the problem is usually
               drain inspection along with a normal tune-up.
             </p>
 
+<p>
+              If the air handler lives in an attic or a closet you cannot easily see, a leak
+              sensor in the drain pan turns the next backup into an alert instead of a stain.
+            </p>
+
+{{< product-box asin="B0DQLFC3Q6" name="Govee Water Leak Detectors (5-pack)" label="Catch the next condensate leak" description="A 105 dB alarm on each sensor plus a phone alert the instant water touches it. Put one in the air-handler drain pan and one under the condensate pump, and a backed-up line becomes a ten-minute cleanup instead of a stained ceiling. The other three go under sinks and behind the water heater." button="Check price on Amazon" >}}
+
 
 ## A quick cooling check at the vent {#temp-check}
 
@@ -396,6 +403,14 @@ When your AC is running but not cooling, the problem is usually
               If the bill still seems off, your utility portal or smart meter data
               can show daily usage spikes that line up with the cooling issue.
             </p>
+
+<p>
+              For the actual draw of the cooling circuit, a panel-level monitor shows the
+              HVAC breaker's kWh hour by hour, so a system that started running longer shows
+              up as a line on a chart instead of a suspicion.
+            </p>
+
+{{< product-box asin="B0C79PNK84" name="Emporia Vue 3 with 16 Circuit Sensors" label="See what the system actually draws" description="Clamps onto the HVAC circuit and every other branch in your panel, then shows real-time and daily kWh per circuit in one app. It is the difference between arguing about a cooling bill and reading it. Installs inside the electrical panel, so DIY only if you are comfortable there; otherwise budget an electrician for the twenty minutes it takes." button="Check price on Amazon" >}}
 
 
 ## FAQs {#faqs}

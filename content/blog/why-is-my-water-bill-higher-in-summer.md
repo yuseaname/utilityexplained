@@ -146,6 +146,13 @@ sources:
               <a href="/blog/why-did-my-water-bill-suddenly-increase/"> why your water bill suddenly increased</a>.
             </p>
 
+<p>
+              If you want the meter read for you, a strap-on monitor shows when water is
+              moving, so a stuck irrigation valve at 3 a.m. stops being a theory.
+            </p>
+
+{{< product-box asin="B0FLF5Y2K6" name="Flume 2X Smart Home Water Monitor" label="See when water moves overnight" description="Straps onto your existing water meter in about ten minutes with no plumber, then reports household usage in real time and alerts your phone when consumption looks abnormal. It catches the summer leaks sensors cannot see, like a stuck irrigation valve or a running toilet that only moves water at 3 a.m." button="Check price on Amazon" >}}
+
 
 ## How to reduce summer water use (without weird tricks) {#reduce}
 
