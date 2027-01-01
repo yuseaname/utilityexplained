@@ -20,7 +20,7 @@
 - Evidence: body prose 1,035 → 1,769 words (live words_main 2,409). Structural fix shipped in the same commit: the page was a Next.js-era raw-HTML body whose 4 inline images were `<ContentImage>` JSX remnants rendered as unknown elements — invisible to every visitor since migration (live: 4 `contentimage` tags → 0). Converted body to markdown (23 H3s now enter the TOC), images → `{{< visual >}}` with 4 regenerated house-style plates (nano-banana-2-1, vision-QA PASS, 1536×1024 q72, 32–55 KB). Added: "One number that combines the layers" (all-in rate), "The same usage on three rate shapes" (worked table $160/$164/$176 + $40 fixed), "Why a 20% usage cut never trims 20% off the total" ($200 → $168 = −16%), "The billing-period multiplier" (32/30 d = +6.7%), 1 FAQ, `image_alt`. 21 arithmetic checks pass. `updated: 2026-11-27`.
 
 ## T-003: Zero-traffic pages decision (furnace-tune-up-cost-schedule, do-programmable-thermostats, ductless-mini-split)
-- Status: Backlog
+- Status: **CLOSED 2027-01-01 — not an issue.** Last30 (Dec 2–Jan 1, Rybbit pathname pull, limit 200): furnace-tune-up-cost-schedule 10 sess @32s, do-programmable-thermostats 8 @2s, ductless-mini-split-vs-central-air 7 @0s. The "if still 0" condition fails; no inlinks added.
 - Priority: Medium
 - Milestone: M-001
 - Related ACs: AC-002
@@ -110,12 +110,13 @@
 - Follow-up → T-018.
 
 ## T-018: Refresh the two Flume comparison pages against Flume 2X specs
-- Status: Backlog (opened 2026-12-31)
+- Status: **DONE 2027-01-01 (commit 11e8248b, CI 53177370695 green, live-verified)** — see GROWTH_LOG Entry 36
 - Objective: `point-sensor-vs-whole-home-water-leak-when-to-upgrade` and `flume-vs-moen-flo-vs-phyn-water-monitors` carry Flume-2-era manufacturer claims — "~95% of residential meters" compatibility, "15 minutes" install, the QA's "(~$200–270)" price — now under a dated editor's note rather than silently transferred. Read the 2X listing + vendor compatibility page once; update the rows/QA to 2X figures where the vendor states them, and keep the note otherwise. Also reconcile the `flume-vs-moen-flo` comparison table header ("Flume 2") once the specs are re-verified.
+- Resolved 2027-01-01: vendor reads — flumewater.com/product (2X $269; self-install "under 10 minutes"; "about 95% of residential water meters in the United States"; no monthly fee/subscription direct or via Amazon, partner programs may differ; up to 5 years on two AA packs) + help.flumewater.com 1618594 (incompatible-meter list). Both pages now carry 2X figures where the vendor states them (QA, table headers, install ≈10 min, price $269, FAQ), the incompatible-meter list as a new source [6] on point-sensor, and editor's notes re-dated Jan 1, 2027 stating which figures were re-read vs. which analysis predates the 2X. **Defect fixed en route:** flume-vs-moen-flo claimed "Flume now sells a subscription tier… check plan terms" — contradicted by the vendor FAQ ("No… pay no monthly fees"); replaced with the vendor's statement. The ~95% compatibility claim HOLDS for the current product (vendor states it for Flume generally; Amazon 2X listing says "over 95% of home meters") — kept, attributed.
 
 ## T-012b: Tapo P110M 2-pack (B0DKGBP38V) — band unverified, expires 2027-01-13
-- Status: Blocked — throttled on both lanes on 2026-12-31 (mobile got 7/8; this was the one that hit the wall)
-- Next action: retry with the next Amazon pass (ONE request). Until then the $12–22 band keeps its Oct stamp and expires 01-13 as designed.
+- Status: Blocked — throttled on both lanes on 2026-12-31 AND on the 2027-01-01 session-opening probe (mobile lane: 3,781-byte bot page; batch stopped, not looped)
+- Next action: retry with the next Amazon pass (ONE request) at a fresh session opening — ideally a different time of day. Until then the $12–22 band keeps its Oct stamp and expires 01-13 as designed (band disappears; box and link keep working).
 
 ## T-013: Three pages lost 100% of traffic in 30d — ranking loss, not a site defect (needs GSC positions)
 - Status: Blocked — needs owner GSC export (opened 2026-12-31)
@@ -124,7 +125,7 @@
 - Next action: owner exports GSC Performance for these 3 URLs (clicks/impressions/position, last 90d) → if positions collapsed after the 11/18 canonical/noindex change, inspect query-level; otherwise accept as Bing/DDG reclassification. Do NOT rewrite before the GSC read.
 
 ## T-014: Govee leak-detector alarm loudness drifts across pages (100 dB vs 105 dB)
-- Status: Backlog (found 2026-12-31 while reusing house copy)
+- Status: **DONE 2027-01-01 (commit 11e8248b, live-verified)** — premise corrected: B0DQLFC3Q6 is the GoveeLife Water Leak Detector **1s** (model H5044 gateway + H5059 sensors), NOT the H5054. Vendor's own product JSON (store.govee.com/products/smart-water-leak-detector.js): "105dB customizable alarm", IP67, 5-year battery, Gateway+5 $59.99 direct. The 105 dB pages were right; the two "100dB" boxes (how-to-keep-pipes-from-freezing, how-much-does-dripping-faucet-add-to-water-bill) were the drift → fixed. Built tree: 0 × "100 dB".
 - Priority: Low (factual consistency)
 - Objective: `how-much-does-dripping-faucet-add-to-water-bill.md` + `how-to-keep-pipes-from-freezing.md` say 100dB; `water-meter-leak-indicator-explained.md`, `why-did-my-water-bill-suddenly-increase.md`, `how-sewer-charges-work-on-your-water-bill.md`, `44-how-to-lower-water-bill.md` say 105 dB "(Govee spec)". Read the GoveeLife H5054 (B0DQLFC3Q6) spec page once and reconcile all six to the vendor figure; the two boxes added 2026-12-31 deliberately state no dB.
 
@@ -133,7 +134,7 @@
 - Objective: the 12/25 swap replaced P4400 (63 clicks / 0 orders) with the $12.49 "Overall Pick" meter; 6 clicks in its first 5 days. Before propagating the swap to more pages, confirm direct/indirect orders on B09BQNYMMM in the Linked-Product export. Kill A Watt search links elsewhere remain until then.
 
 ## T-016: Visual QA of the two new in-feed slots (mobile) — Clawbrowser proxy exhausted
-- Status: Blocked — proxy traffic 150/150 MB exhausted, no in-app top-up (2026-12-31)
+- Status: Blocked — proxy traffic 150/150 MB exhausted, no in-app top-up; 2027-01-01: `clawbrowser_start` refuses with PROXY_TRAFFIC_EXHAUSTED *even for a localhost URL*, so there is no managed-browser lane at all until the owner requests traffic in the Discord. Folded into T-021 (same lane, same unlock).
 - Objective: confirm the mobile in-feed slot on `/blog/water-main-break-who-pays-what-to-do/` and `/blog/how-to-read-a-water-meter/` renders in-flow at 390px. Structural checks passed instead (slot follows a closing `</p>`, 0 nested anchors, box between the intended headings). Owner action: request proxy traffic in the Clawbrowser Discord, then screenshot both pages at mobile width.
 
 ## T-017: 14-day readout — answer-first rewrite on 4 winter buyer pages (deployed 2026-12-31)
@@ -143,6 +144,28 @@
 - Method (equal windows hugging deploy, NOT rolling 30d): pre = 2026-12-17→12-30, post = 2026-12-31→2027-01-13. Pull `metric?parameter=pathname` for both windows (dwell, bounce, pv) and `/events/outbound` for the four ASINs (B08K3KHS4D, B0D6XQX1BM, B0D5BBYRJM, B0CLVV7X7Y — lastClicked + counts; baseline: 9 / 4 / 9+9 cart / 0 all-time).
 - **KPI = affiliate clicks and pages/session from these pages, NOT raw dwell.** A 10-second reader who now ends on a decision is the goal; dwell may stay low by design. Read any change minus the site trend (last7 +41% WoW as of 12/30; January heating traffic will decay seasonally, so compare pv-corrected click rates, not raw counts).
 
+## T-019: 41 bandless product boxes — product-box ASINs with no `product_prices.yaml` entry (opened 2027-01-01)
+- Status: Backlog — blocked on the Amazon read lane (throttled 12/31 and 1/1); one buy-box read per ASIN via the mobile renderer, batched in ONE pass at a session opening
+- Priority: Medium (conversion transparency on clicked products; the box and link work, only the price band is missing)
+- Finding: 55 distinct ASINs are used in `{{< product-box >}}` shortcodes; only 14 have a registry entry, so 41 render bandless. Ranked by all-time outbound clicks (Rybbit `/events/outbound`, 2027-01-01): B0FMS2WC9X thermal camera 17 (best-thermal-camera, 118 pv @73s), B07KK81KGJ MAXTID under-door 11 + B0F32NMLD8 Vellure sweep 10 cart (best-door-draft-stoppers, 154 pv), B08K3KHS4D electric blanket 10, B0C4G7QVZT 8, B0D6XQX1BM 6, B000BPCWQY 6, B01LXFFKP4 5, B07GJXRZ1V 4, B0DT9MC2Z9 (4 pages, thermostat), B00C03D01Q Moen Flo (4 pages), B0CLVV7X7Y 3, B07HM9S6ZR 3, B0C619YRRM 3, then the 1-click / 0-click tail.
+- Method: `scripts/amazon_mobile_batch.py <ASIN…>` (probe first, stop on throttle), read the BUY BOX, then add `band`/`checked`/`source` entries in ONE count-asserted write (see the Entry 35 near-miss rule); `check_price_bands` must report fresh = 14 + N, dark 0.
+
+## T-020: 13 pages suppress the hero but carry no inline figure — they render imageless (opened 2027-01-01)
+- Status: Backlog — needs the image lane (owner-gated generation); NOT a flag flip
+- Priority: Low–Medium (house bar is 3–7 images per article; these have zero in the body, OG/card thumbnail still works via frontmatter `image:`)
+- Finding: `hero_below_answer: true` means "suppress the front-matter hero because the body carries its own inline figure" (template comment). 13 pages have the flag but no `{{< visual >}}`/`<img>` in the body: 24-delivery-charge-vs-supply-charge, 16-budget-billing-level-pay, how-to-read-gas-meter, complete-guide-understanding-utility-bill, 17-what-is-customer-charge (60 pv @25s — the only one with real traffic), water-meter-leak-indicator-explained, 22-minimum-bill, 14-estimated-utility-bill, 20-utility-bill-proration, how-to-lower-electric-bill-without-solar, 09-apartment-utilities-cost, water-service-charge-explained, why-did-my-utility-bill-go-up-this-month. (The other 25 flagged pages do carry inline figures.)
+- Options, in order: (a) commission one on-intent plate per page at the decision point (image lane), keep the flag; (b) do nothing until the T-021 visual audit proves the imageless page hurts. Do not remove the flag blind — that re-inserts a full-width eager hero between the TOC and the body on pages the 11/18 wave deliberately calmed.
+
+## T-021: Visual audit of the top real-reader pages — BLOCKED on the managed-browser lane (opened 2027-01-01)
+- Status: Blocked — Clawbrowser proxy exhausted; `clawbrowser_start` refuses even for localhost. Chromium is not to be launched directly. Owner action: request proxy traffic (https://discord.gg/CK62brtKhe).
+- Priority: High once unblocked (the owner's quality bar: FIRE pages on the #1-traffic pages)
+- Scope: screenshot + DOM at 390px and 1280px on neighbor-stealing (403 pv), water-meter-box (254), gas-bill-too-high (236), who-responsible (226), sudden-spike (211), pilot-light (191), lower-bill-guide (185), door-draft-stoppers (154). Measure: (1) y-offset of the `.qa-box` (client-side promoted by `qa-promote.html` — the static build's hero-above-QA order is NOT what readers see) vs. the 844px mobile viewport; (2) in-feed slot in-flow at 390px (T-016); (3) `getComputedStyle` on one in-article `.cta-primary`: color ≠ background-color (invisible-CTA class); (4) pages/session routing — where the first internal link sits (pps is 1.07 despite next-step lines in every QA, so "more links" is not the fix; measure before designing).
+
+## T-022: Title lengths on top pages — 61–81 chars (opened 2027-01-01)
+- Status: Deferred — CTR experiment after the T-017 readout (2027-01-14); one title variable per page per test window
+- Priority: Low
+- Finding: 17 of the top 40 pages have `<title>` > 60 chars (Google truncates ~600px): water-bill-leak-adjustment 81, water-meter-box-full-of-water 78, pilot-light 77, kill-a-watt-alternatives 76, smart-plug-monitoring / door-draft-stoppers 74, where-to-place-leak-sensors 73, thermal-camera 71, water-main-break 69, sense-discontinued 68, electric-blanket 67, outdoor-faucet 66, flume-vs 65, best-home-energy-monitor 64, reconnection-fee 63, who-responsible 62. OG/Twitter titles match the house pattern (no suffix) — not a defect. Trimming is a CTR test, not a fix: pick 3 pages, shorten to ≤60 keeping the head term, read against the T-017 window.
+
 ## Completed (this project)
 - 2026-11-07: full audit + 4 remediation waves + review pass + literal-heading fix (commits 8cf33631..2156ef42) — evidence: adsense-audit/, session verification reports
 - 2026-12-19: T-008 FAQPage JSON-LD quote-wrap fix + CI gate + live-sweep field (commit 98b26c72) — evidence: live crawl 179/179, faq_quoted 0 across 150 FAQPage pages; health artifact 2026-12-19.json HEALTHY
@@ -150,3 +173,4 @@
 - 2026-12-31 (PM): answer-first rewrite on 4 winter buyer pages + heat-pump jump-row + P4400/Emporia prose fix (20d5766f) — evidence: CI 52897851933 (gates green, Setup-SSH transient → rerun success); live 4-page verification ALL PASS; audit 71→71. Readout T-017 on 2027-01-14.
 - 2026-12-31 (PM): price bands — 6 of 8 expiring bands re-verified from live Amazon reads via the mobile renderer (af1136ee); Nest $250–290→$225–280 — evidence: 44 pages, band spans only; fresh 12 / due-soon 2; CI 52899340913; live 4-page band check ALL PASS. Open: T-012a Flume (no buy box on mobile render, desktop recheck owed, 9 pages/2 cart-add links), T-012b Tapo (retry).
 - 2026-12-31 (PM): Flume recheck → Flume 2 is the SUPERSEDED generation (vendor FAQ + no offers on Amazon); 9 pages swapped to Flume 2X B0FLF5Y2K6 $269 (b4c6e386, CI 52900654353) — evidence: identity diff 9 articles + 31 lists; anchor counts unchanged; only the tagged historical citation still names B08DX6MP8X; bands 13/2/0; live cart/rail/note/band checks. Open: T-018 refresh the two comparison pages against 2X specs.
+- 2027-01-01 (autonomous pass): T-018 Flume 2X refresh on both comparison pages incl. the false "subscription tier" claim removed (vendor FAQ: no monthly fee); T-014 100dB → 105 dB on 2 boxes (model identity corrected: B0DQLFC3Q6 = H5044+H5059, not H5054); T-003 closed as not-an-issue (10/8/7 sess last30) — commit 11e8248b, CI 53177370695 green, live-verified (origin 18:02:13 GMT). Image weight pass: 30 WebPs >250 KB re-encoded 11.1 MB → 3.8 MB, vision-QA clean — commit bafe10aa, same CI run, live byte counts match. Evidence: GROWTH_LOG Entry 36. Opened: T-019 (41 bandless boxes), T-020 (13 imageless flagged pages), T-021 (visual audit, blocked on Clawbrowser traffic), T-022 (title lengths, deferred).

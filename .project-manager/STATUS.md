@@ -1,8 +1,17 @@
 # STATUS — utilityexplained AdSense Restoration
 
-**As of:** 2026-12-19 (PM day 42)
-**Milestone:** M-001 COMPLETE (T-001/T-002 closed at the ≥1,500-word definition of done); M-002 COMPLETE (4 waves shipped); M-003 on cadence (4 artifacts); M-004 FINALIZED (FINAL-GO-NOGO.md — GO, checklist complete)
-**Active task:** **Edgar: confirm the re-review was submitted (AC-006 — no record on disk since 11/27); then capture Google's decision (M-005).** Site side is ready and was re-verified clean on 12/19.
+**As of:** 2027-01-01 (autonomous issue-resolution pass; PM day 55)
+**Milestone:** M-001 COMPLETE (T-001/T-002 closed at the ≥1,500-word definition of done); M-002 COMPLETE (4 waves shipped); M-003 on cadence (artifacts through 12-30; next ~Jan 6); M-004 FINALIZED (FINAL-GO-NOGO.md — GO, checklist complete)
+**Active task:** **Edgar: confirm the AdSense re-review was submitted (AC-006 — no record on disk since 11/27); then capture Google's decision (M-005).** Owner-gated items blocking agent lanes: Clawbrowser proxy traffic (Discord) → unblocks the visual audit T-021/T-016; GSC export for the 3 dead URLs (T-013); December Associates export (revenue truth + T-015).
+
+## Done (2027-01-01)
+- **Autonomous pass shipped in two commits, one CI run (53177370695), live-verified** — full detail GROWTH_LOG Entry 36:
+  - `11e8248b` content(water): **T-018** both Flume comparison pages refreshed to Flume 2X figures read at flumewater.com + help center ($269, ~10-minute self-install, ~95% compatibility kept/attributed, incompatible-meter list added as source [6]); **a real money-page defect removed** — the page claimed Flume "sells a subscription tier"; the vendor FAQ says no monthly fee direct/Amazon (partner programs may differ). **T-014** two boxes 100dB → 105 dB after identifying B0DQLFC3Q6 as the GoveeLife 1s (H5044+H5059) via the vendor's product JSON — the task's H5054 premise was wrong. **T-003 closed** as not-an-issue (pages now 10/8/7 sess last30).
+  - `bafe10aa` perf(images): 30 article WebPs >250 KB re-encoded 11.1 MB → 3.8 MB (floor q72, 1600-wide cap), incl. the #4 page's hero 366→165 KB; `payback-timeline.webp` had an intentional background-key alpha — composited onto the figure's CSS background (pixel-equivalent), not flattened; vision QA clean on 3.
+- Gates: `npm run verify` green (FLAGGED_GUIDES 68 = baseline), bands fresh 13 / due-soon 2 / dark 0, tests OK; identity diffs exactly the intended files; 317 internal hrefs 0 broken; JSON-LD parses; live: 4 pages + 3 images byte-verified, `/search/` 200.
+- Corrections recorded: the "hero above Quick Answer" read from the static build is the no-JS order — `qa-promote.html` lifts the QA box above the TOC at runtime; no template change made. Clawbrowser start refuses on the exhausted proxy even for localhost → all visual-layout work blocked (T-021), not worked around with a raw Chromium launch.
+- New backlog: **T-019** 41 bandless product boxes (ranked by clicks for the next Amazon pass), **T-020** 13 pages with `hero_below_answer: true` and no inline figure (imageless; image lane), **T-022** title lengths (deferred CTR test).
+- Traffic read (Rybbit, pulled 1/1): last30 8,002 sess (+45% vs prior30), Dec 8,246 vs Nov 5,186; Direct 40%, US 67%, <5s dwell 14% of article views → honest core ≈ 5,000–5,400/mo; pps flat 1.07; affiliate_click 114 (prior 90); Vue 3 kit the top product (21 dp + 21 cart).
 
 ## Done (2026-12-19)
 - **Weekly health check → HEALTHY** (`adsense-audit/data/health/2026-12-19.json`): 179 sitemap URLs, sweep coverage 179/179, 35/35 redirects, key pages 200, 0 leaks, Rybbit 7d 1,784 sessions. Live origin last-modified matched the 11-27 commit before today's deploy; www/http/index.html/page-1 variants all 301 correctly.
@@ -28,18 +37,27 @@
 - FINAL-GO-NOGO.md drafted: GO verdict, evidence-complete, submission date-gated
 
 ## Next actions
-1. **Edgar: AdSense console → Sites → Request review, by Nov 28.** Then record the date here (AC-006).
-2. T-009: let the GSC duplicate-canonical validation drain (316 pending on 11-27); spot-check in the weekly health run — no site action, do not re-validate
-3. ~~T-008~~ DONE 12/19. Optional hygiene backlog: T-010 (search-index double-encoding, same root cause), T-011 (6 FAQ answers with leading space)
-4. T-003: recheck zero-traffic pages in Rybbit; add inbounds only if still 0
-5. Weekly: rerun adsense-audit/health_check.py (done 12/19 → HEALTHY; next ~Dec 26)
-6. T-005: Associates baseline — needs Edgar's dashboard access method
-7. Post-submission: capture Google's decision (M-005); revenue tracking begins (M-006)
+1. **Edgar: AdSense console — confirm the re-review was submitted; record the date here (AC-006).** Then capture Google's decision (M-005).
+2. **Edgar (3 unlocks, ~15 min):** request Clawbrowser proxy traffic in the Discord (https://discord.gg/CK62brtKhe) → unblocks T-021 visual audit + T-016; export GSC Performance for the 3 dead URLs (T-013); export December Associates Linked-Product + Tracking-ID summary (revenue truth, T-015: is the $12 meter converting?).
+3. T-017 readout **2027-01-14** (equal windows hugging the 12/31 deploy; KPI = clicks + pages/session, not dwell).
+4. Next session opening, ONE Amazon pass (probe first, stop on throttle): T-012b Tapo P110M band (expires 01-13), then T-019 bandless boxes in click order.
+5. T-019 (Amazon-lane dependent) → T-021 (browser-lane dependent) → T-020 (image-lane dependent) → T-022 (after the 1/14 readout).
+6. T-009: let the GSC duplicate-canonical validation drain; weekly spot-check — no site action, do not re-validate
+7. Weekly: rerun adsense-audit/health_check.py (last 12-30 HEALTHY; next ~Jan 6)
+8. T-005: Associates baseline — needs Edgar's dashboard access method
 
 ## Blockers / decisions needed
+- AdSense re-review submission state unknown since 11/27 (AC-006) — Edgar
+- Clawbrowser proxy traffic exhausted (150/150 MB; no in-app top-up) — Discord request; blocks T-021/T-016 (visual QA lane)
+- Amazon read lane throttled from this IP on both lanes (12/31 and 1/1) — blocks T-012b (expires 01-13) and T-019; retry once at a fresh session opening
 - Contract parameters still unconfirmed by Edgar: ≥$25 revenue number (AC-008)
 - T-005: Associates dashboard access method for baseline
-- Image backend after Magica shuts down Dec 1 (Spiral migration) — owner decision; only blocks new image batches
+- Image lane for T-020 (13 imageless flagged pages) — owner decision on generator/backend
+
+## Health snapshot (2027-01-01)
+- 182 URLs live per sitemap; CI 53177370695 green (gates: image refs, rendered output, content QA); last full crawl 12-30 HEALTHY 182/182 (0 non-200, 0 FAQ quoted); weekly health run due ~Jan 6
+- Article images: 0 files >250 KB (was 30, 11.1 MB); disclosure present on every built page with a product box (0 misses); 0 blog pages without a frontmatter image
+- Rybbit 7d: 2,241 sessions (+44% WoW); 30d: 8,002; pps 1.07; affiliate clicks 114/30d
 
 ## Health snapshot (2026-12-19)
 - 179 URLs live, all gates green on a 179/179 sweep (0 non-200, 0 h1≠1, 0 invalid JSON-LD, 0 canonical≠self, 0 FAQ quote-wrapped strings); 35/35 redirects correct; sitemap 179
