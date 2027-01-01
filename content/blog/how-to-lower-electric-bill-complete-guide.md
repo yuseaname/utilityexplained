@@ -224,7 +224,7 @@ Sunlight pouring through windows adds heat. Your AC works harder to remove it. I
 
 ### 8. Use Ceiling Fans
 
-Ceiling fans use 20–50 W (0.5–1¢/hour) but make you feel 3–4°F cooler.
+Ceiling fans use 20–50 W (0.5–1¢/hour) but make you feel 3–4°F cooler. The full mechanics — DOE's 4°F rule and the metered study behind it — are in [ceiling fans and AC](/blog/ceiling-fan-and-ac/).
 
 **Result:** You can raise AC temp by 3–4°F and feel just as cool.
 

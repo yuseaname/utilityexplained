@@ -232,6 +232,8 @@ When your AC is running but not cooling, the problem is usually
 
 ## Low refrigerant and leaks {#refrigerant}
 
+What a recharge costs, and why R-410A's price keeps climbing, is in [AC refrigerant cost in 2027](/blog/refrigerant-cost-2027/).
+
 <p>
               Refrigerant does not get "used up." If levels are low, there is a leak.
               Low refrigerant reduces cooling and can cause the coil to freeze.

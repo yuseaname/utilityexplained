@@ -11814,5 +11814,107 @@
   "audited_at": "2027-01-01",
   "passed": [],
   "crawl": {}
+ },
+ {
+  "url": "https://utilityexplained.com/blog/ac-wont-turn-on/",
+  "path": "/blog/ac-wont-turn-on/",
+  "source": "content/blog/ac-wont-turn-on.md",
+  "type": "blog",
+  "traffic_90d_sessions": null,
+  "bounce": null,
+  "top_s": null,
+  "status": "NEW",
+  "verdict": "PENDING first gate sweep (shipped 2027-01-01)",
+  "issues": [
+   "Shipped 2027-01-01 summer-cooling cluster batch 2 (T-026) with its inventory entry in the same commit, so it never sits outside the sweep."
+  ],
+  "audited_at": "2027-01-01",
+  "passed": [],
+  "crawl": {}
+ },
+ {
+  "url": "https://utilityexplained.com/blog/ac-trips-breaker/",
+  "path": "/blog/ac-trips-breaker/",
+  "source": "content/blog/ac-trips-breaker.md",
+  "type": "blog",
+  "traffic_90d_sessions": null,
+  "bounce": null,
+  "top_s": null,
+  "status": "NEW",
+  "verdict": "PENDING first gate sweep (shipped 2027-01-01)",
+  "issues": [
+   "Shipped 2027-01-01 summer-cooling cluster batch 2 (T-026) with its inventory entry in the same commit, so it never sits outside the sweep."
+  ],
+  "audited_at": "2027-01-01",
+  "passed": [],
+  "crawl": {}
+ },
+ {
+  "url": "https://utilityexplained.com/blog/attic-fan-vs-whole-house-fan/",
+  "path": "/blog/attic-fan-vs-whole-house-fan/",
+  "source": "content/blog/attic-fan-vs-whole-house-fan.md",
+  "type": "blog",
+  "traffic_90d_sessions": null,
+  "bounce": null,
+  "top_s": null,
+  "status": "NEW",
+  "verdict": "PENDING first gate sweep (shipped 2027-01-01)",
+  "issues": [
+   "Shipped 2027-01-01 summer-cooling cluster batch 2 (T-026) with its inventory entry in the same commit, so it never sits outside the sweep."
+  ],
+  "audited_at": "2027-01-01",
+  "passed": [],
+  "crawl": {}
+ },
+ {
+  "url": "https://utilityexplained.com/blog/ceiling-fan-and-ac/",
+  "path": "/blog/ceiling-fan-and-ac/",
+  "source": "content/blog/ceiling-fan-and-ac.md",
+  "type": "blog",
+  "traffic_90d_sessions": null,
+  "bounce": null,
+  "top_s": null,
+  "status": "NEW",
+  "verdict": "PENDING first gate sweep (shipped 2027-01-01)",
+  "issues": [
+   "Shipped 2027-01-01 summer-cooling cluster batch 2 (T-026) with its inventory entry in the same commit, so it never sits outside the sweep."
+  ],
+  "audited_at": "2027-01-01",
+  "passed": [],
+  "crawl": {}
+ },
+ {
+  "url": "https://utilityexplained.com/blog/ac-tune-up-cost/",
+  "path": "/blog/ac-tune-up-cost/",
+  "source": "content/blog/ac-tune-up-cost.md",
+  "type": "blog",
+  "traffic_90d_sessions": null,
+  "bounce": null,
+  "top_s": null,
+  "status": "NEW",
+  "verdict": "PENDING first gate sweep (shipped 2027-01-01)",
+  "issues": [
+   "Shipped 2027-01-01 summer-cooling cluster batch 2 (T-026) with its inventory entry in the same commit, so it never sits outside the sweep."
+  ],
+  "audited_at": "2027-01-01",
+  "passed": [],
+  "crawl": {}
+ },
+ {
+  "url": "https://utilityexplained.com/blog/refrigerant-cost-2027/",
+  "path": "/blog/refrigerant-cost-2027/",
+  "source": "content/blog/refrigerant-cost-2027.md",
+  "type": "blog",
+  "traffic_90d_sessions": null,
+  "bounce": null,
+  "top_s": null,
+  "status": "NEW",
+  "verdict": "PENDING first gate sweep (shipped 2027-01-01)",
+  "issues": [
+   "Shipped 2027-01-01 summer-cooling cluster batch 2 (T-026) with its inventory entry in the same commit, so it never sits outside the sweep."
+  ],
+  "audited_at": "2027-01-01",
+  "passed": [],
+  "crawl": {}
  }
 ]

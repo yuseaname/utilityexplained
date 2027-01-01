@@ -43,7 +43,7 @@ You can clear a clogged line and level a pan yourself in most cases. If water is
 
 ### 1. A clogged condensate drain line
 
-The evaporator coil is cold and wet all summer, and the water that forms on it runs to a pan and out through a drain line — usually a 3/4-inch PVC pipe to the outside or a floor drain. Dust, algae, and sediment build a plug at the lowest point or the first bend, and the pan fills. Many systems have a float switch in the pan that shuts off cooling when the water rises; if your AC "stopped cooling" at the same time the water appeared, the switch did its job.
+The evaporator coil is cold and wet all summer, and the water that forms on it runs to a pan and out through a drain line — usually a 3/4-inch PVC pipe to the outside or a floor drain. Dust, algae, and sediment build a plug at the lowest point or the first bend, and the pan fills. Many systems have a float switch in the pan that shuts off cooling when the water rises; if your AC "stopped cooling" at the same time the water appeared, the switch did its job. If the system is dead rather than dripping, the check order is in [AC won't turn on](/blog/ac-wont-turn-on/).
 
 **The fix:** find the cleanout port on the drain line (often a tee with a cap near the unit) and clear it with a wet/dry vacuum from the outside end of the line, or pour a dilute bleach solution through the port and flush with water. Don't use pressure from a compressor toward the unit — you can blow water back into the ductwork.
 

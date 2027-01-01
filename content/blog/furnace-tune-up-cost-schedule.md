@@ -109,6 +109,7 @@ Even with an efficient system working perfectly, the context helps: the average 
 ## Related Reading
 
 - [AFUE vs SEER vs HSPF vs COP](/blog/afue-vs-seer-vs-hspf-vs-cop/)
+- [AC tune-up cost in 2027](/blog/ac-tune-up-cost/) — the spring half of the maintenance year
 - [Why Is My Furnace Blowing Cold Air?](/blog/why-is-my-furnace-blowing-cold-air/)
 - [Heat Pump vs Gas Furnace: Which Is Cheaper to Run?](/blog/heat-pump-vs-gas-furnace-savings/)
 - [Heating & Cooling Basics](/heating-cooling-explained/)

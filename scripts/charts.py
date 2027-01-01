@@ -109,5 +109,97 @@ def ac_cost():
     ax.text(0, 1.005, "watts ≈ 12,000 × tons ÷ SEER · 18.2¢ per kWh (EIA, 2026 year to date)", transform=ax.transAxes, fontsize=10, color="#666", va="bottom")
     save(fig, "how-much-does-it-cost-to-run-central-ac", "central-ac-cost_cost-by-seer.webp")
 
+# ---------------------------------------------------------------- 5. fan vs AC hourly cost
+def fan_cost_per_hour():
+    # watts: 3-ton SEER 16 AC = 12000*3/16 (ENERGY STAR SEER definition); whole-house fan 350 W high (FSEC-PF-273-92
+    # measured); powered attic ventilator 275 W (FSEC-GP-171-00: 250-300 W); ceiling fan 40 W medium (DOE/BASC).
+    # price 18.17 cents/kWh (EIA Electric Power Monthly Table 5.03, September 2026).
+    PRICE = 0.1817
+    rows = [("Central AC, 3-ton SEER 16", 12000 * 3 / 16, AMBER),
+            ("Whole-house fan, high", 350, TEAL),
+            ("Attic ventilator (powered)", 275, TEAL),
+            ("Ceiling fan, medium", 40, TEAL)]
+    cents = [w / 1000 * PRICE * 100 for _, w, _ in rows]
+    assert abs(cents[0] - 40.9) < 0.1 and abs(cents[1] - 6.4) < 0.1 and abs(cents[3] - 0.73) < 0.05, cents
+    fig, ax = plt.subplots(figsize=(8, 4.465))
+    labels = [r[0] for r in rows][::-1]; vals = cents[::-1]; cols = [r[2] for r in rows][::-1]; watts = [r[1] for r in rows][::-1]
+    bars = ax.barh(labels, vals, color=cols, height=0.6)
+    for b, v, w in zip(bars, vals, watts):
+        ax.text(v + 0.6, b.get_y() + b.get_height() / 2, f"{v:.1f}¢   ({w:,.0f} W)", va="center", fontsize=12, fontweight="bold")
+    ax.set_xlim(0, 58); ax.set_xlabel("Cents per hour while running")
+    ax.grid(axis="x", color=GRID, linewidth=0.8); ax.set_axisbelow(True)
+    ax.set_title("A sixth of the AC's power — or just a cost", loc="left", fontsize=14, fontweight="bold", pad=28)
+    fig.subplots_adjust(left=0.27, right=0.97, top=0.84, bottom=0.14)
+    ax.text(0, 1.005, "FSEC and DOE wattage · 18.17¢ per kWh (EIA, Sept 2026)", transform=ax.transAxes, fontsize=10, color="#666", va="bottom")
+    save(fig, "attic-fan-vs-whole-house-fan", "attic-fan-vs-whole-house-fan_cost-per-hour.webp")
+
+# ---------------------------------------------------------------- 6. ceiling fan + set point (FSEC 1996 simulation)
+def ceiling_fan_net_savings():
+    # FSEC-PF-306-96 (1996), simulated Florida homes, ceiling fans running, net change in annual cooling energy
+    # including the fans' own electricity: 78F set point +10.5%; +0.5F -3.7%; +1F +2.6% saved; +2F ~14% saved.
+    rows = [("Set point\nunchanged", 10.5), ("Raised\n0.5°F", 3.7), ("Raised\n1°F", -2.6), ("Raised\n2°F", -14.0)]
+    fig, ax = plt.subplots(figsize=(8, 4.465))
+    xs = range(len(rows)); cols = [AMBER if v > 0 else TEAL for _, v in rows]
+    bars = ax.bar(xs, [v for _, v in rows], color=cols, width=0.58)
+    ax.axhline(0, color=INK, linewidth=1)
+    for b, (_, v) in zip(bars, rows):
+        ax.text(b.get_x() + b.get_width() / 2, v + (0.7 if v > 0 else -0.7), f"{v:+.1f}%" if abs(v) >= 1 else f"{v:+.1f}%",
+                ha="center", va="bottom" if v > 0 else "top", fontsize=12, fontweight="bold")
+    ax.text(2.0, 7.5, "more energy used", ha="center", fontsize=10, color="#8a6520")
+    ax.text(1.0, -8.5, "net savings, after the fans' own electricity", ha="center", fontsize=10, color=TEAL)
+    ax.set_xticks(list(xs)); ax.set_xticklabels([l for l, _ in rows])
+    ax.set_ylim(-18, 14.5); ax.set_ylabel("Change in annual cooling energy (percent)")
+    ax.grid(axis="y", color=GRID, linewidth=0.8); ax.set_axisbelow(True)
+    ax.set_title("The fan saves nothing until the thermostat moves", loc="left", fontsize=14, fontweight="bold", pad=28)
+    fig.subplots_adjust(left=0.1, right=0.97, top=0.84, bottom=0.15)
+    ax.text(0, 1.005, "FSEC 1996 simulation, Florida homes, ceiling fans running at the shown set point", transform=ax.transAxes, fontsize=10, color="#666", va="bottom")
+    save(fig, "ceiling-fan-and-ac", "ceiling-fan-and-ac_net-savings.webp")
+
+# ---------------------------------------------------------------- 7. AC tune-up cost ranges (cost guides, read 2027-01-01)
+def tuneup_ranges():
+    # Angi (annual AC tune-up) $60-200; This Old House 2026 guide $65-200; Angi maintenance plan $150-300 a year;
+    # This Old House central AC average $143; Angi average repair/tune-up reference ~$129 service call (not shown).
+    rows = [("Angi — annual tune-up", 60, 200, None), ("This Old House — tune-up", 65, 200, 143),
+            ("Angi — yearly plan", 150, 300, None)]
+    fig, ax = plt.subplots(figsize=(8, 4.465))
+    for i, (label, lo, hi, avg) in enumerate(rows):
+        y = len(rows) - 1 - i
+        ax.barh(y, hi - lo, left=lo, height=0.5, color=TEAL if i < 2 else "#6f9aa5")
+        ax.text(hi + 6, y, f"${lo}–${hi}", va="center", fontsize=12, fontweight="bold")
+        if avg: ax.plot([avg], [y], marker="D", markersize=9, color=AMBER, zorder=5); ax.text(avg, y + 0.38, f"avg ${avg}", ha="center", fontsize=10, color="#8a6520")
+    ax.set_yticks(range(len(rows))); ax.set_yticklabels([r[0] for r in rows][::-1])
+    ax.set_xlim(0, 360); ax.set_xlabel("U.S. dollars per visit, or per year for the plan")
+    ax.grid(axis="x", color=GRID, linewidth=0.8); ax.set_axisbelow(True)
+    ax.set_title("What an AC tune-up costs, by cost guide", loc="left", fontsize=14, fontweight="bold", pad=28)
+    fig.subplots_adjust(left=0.27, right=0.97, top=0.84, bottom=0.14)
+    ax.text(0, 1.005, "Published ranges read January 1, 2027 — orientative, national averages", transform=ax.transAxes, fontsize=10, color="#666", va="bottom")
+    save(fig, "ac-tune-up-cost", "ac-tune-up-cost_ranges.webp")
+
+# ---------------------------------------------------------------- 8. EPA HFC phase-down (AIM Act)
+def hfc_phasedown():
+    # EPA AIM Act allowance schedule, percent of historic baseline: 2020-2023 90; 2024-2028 60; 2029-2033 30; 2034-2035 20; 2036+ 15.
+    years = [2020, 2024, 2029, 2034, 2036, 2037]; pct = [90, 60, 30, 20, 15, 15]
+    fig, ax = plt.subplots(figsize=(8, 4.465))
+    ax.step(years, pct, where="post", color=AMBER, linewidth=5, solid_capstyle="round")
+    ax.fill_between(years, 0, pct, step="post", color=AMBER, alpha=0.10)
+    for x, y, t in [(2022, 90, "90%"), (2026, 60, "60%"), (2031.5, 30, "30%"), (2034.5, 20, "20%"), (2036.5, 15, "15%")]:
+        ax.text(x, y + 3.5, t, ha="center", va="bottom", fontsize=12, fontweight="bold")
+    ax.axvline(2025, color=TEAL, linewidth=1.5, linestyle="--")
+    ax.text(2025.15, 86, "Jan 2025: R-410A banned in new equipment", fontsize=10, color=TEAL, va="top")
+    ax.axvline(2027, color=INK, linewidth=1, linestyle=":")
+    ax.text(2027.15, 44, "2027", fontsize=10, color=INK, va="bottom", fontweight="bold")
+    ax.text(2029.15, 66, "next step: 2029", fontsize=10, color="#8a6520", va="bottom")
+    ax.set_xlim(2020, 2037); ax.set_ylim(0, 100)
+    ax.set_xticks(range(2020, 2038, 2)); ax.set_ylabel("HFC production and import allowed (percent of baseline)")
+    ax.grid(axis="y", color=GRID, linewidth=0.8); ax.set_axisbelow(True)
+    ax.set_title("The EPA phase-down behind the refrigerant price", loc="left", fontsize=14, fontweight="bold", pad=28)
+    fig.subplots_adjust(left=0.1, right=0.97, top=0.84, bottom=0.12)
+    ax.text(0, 1.005, "AIM Act allowance schedule (EPA) — consumption and production caps by step", transform=ax.transAxes, fontsize=10, color="#666", va="bottom")
+    save(fig, "refrigerant-cost-2027", "refrigerant-cost-2027_phasedown.webp")
+
 if __name__ == "__main__":
-    thermostat_schedule(); summer_share(); price_2026(); ac_cost()
+    import sys
+    all_charts = {"thermostat": thermostat_schedule, "share": summer_share, "price": price_2026, "ac_cost": ac_cost,
+                  "fan_cost": fan_cost_per_hour, "fan_net": ceiling_fan_net_savings, "tuneup": tuneup_ranges, "phasedown": hfc_phasedown}
+    names = sys.argv[1:] or list(all_charts)
+    for n in names: all_charts[n]()

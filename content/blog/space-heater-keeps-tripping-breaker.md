@@ -95,6 +95,7 @@ Yes — and for the right reason. An electrician can identify the circuit layout
 ## Related Reading
 
 - [Space heater running cost: the per-hour math](/blog/space-heater-running-cost/) — what the heater costs once it stays on
+- [AC keeps tripping the breaker](/blog/ac-trips-breaker/) — the 240-volt version, where a weak capacitor plays the heater's role
 - [Best energy-efficient space heaters](/blog/best-energy-efficient-space-heater/) — if you are replacing the offender
 - [Cheaper to heat one room or the whole house?](/blog/cheaper-to-heat-one-room-vs-whole-house/) — the strategic question behind zone heating
 - [Electric blanket vs space heater cost](/blog/electric-blanket-vs-space-heater-cost/) — the ten-times-cheaper alternative for a bed

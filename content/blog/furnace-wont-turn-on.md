@@ -105,6 +105,7 @@ Give it two to three minutes. Thermostats and furnace controls intentionally del
 ## Related Reading
 
 - [Why is my furnace blowing cold air?](/blog/why-is-my-furnace-blowing-cold-air/) — blower runs, no heat: the sibling diagnostic
+- [AC won't turn on?](/blog/ac-wont-turn-on/) — the cooling-season version of the same check order
 - [Why does my furnace keep turning on and off?](/blog/why-does-my-furnace-keep-turning-on-and-off/) — short cycling
 - [Why is my furnace running constantly?](/blog/why-is-my-furnace-running-constantly/) — the opposite problem
 - [Furnace smells like burning](/blog/furnace-smells-like-burning/) — odor triage

@@ -105,6 +105,7 @@ Moving air makes a room feel cooler at the same temperature, so a ceiling or por
 ## Related Reading
 
 - [How much does it cost to run central AC?](/blog/how-much-does-it-cost-to-run-central-ac/) — turn the setback into an hourly dollar figure for your system.
+- [Ceiling fans and AC](/blog/ceiling-fan-and-ac/) — the 4°F fan credit, and why it only counts if the thermostat moves.
 - [Why is my electric bill so high in summer?](/blog/why-is-my-electric-bill-so-high-in-summer/) — the nine causes ranked, so you know whether the thermostat is even the problem.
 - [What time is electricity cheapest?](/blog/what-time-is-electricity-cheapest/) — the rate-side half of the schedule.
 

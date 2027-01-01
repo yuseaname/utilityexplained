@@ -119,6 +119,8 @@ Off, no — set up. ENERGY STAR's schedule raises the cooling setpoint at least 
 ## Related Reading
 
 - [How much does it cost to run central AC?](/blog/how-much-does-it-cost-to-run-central-ac/) — the hourly and monthly math for your system size and SEER.
+- [Attic fan vs whole-house fan](/blog/attic-fan-vs-whole-house-fan/) — which fan cuts the AC's hours, and which adds to them.
+- [Ceiling fans and AC](/blog/ceiling-fan-and-ac/) — the 4°F rule and the metered study behind it.
 - [What temperature to set the thermostat in summer](/blog/what-temperature-thermostat-summer/) — the 78 / 85 / 82 schedule and why it works.
 - [AC running but not cooling](/blog/ac-running-but-not-cooling/) — when the bill is high because the system is struggling.
 

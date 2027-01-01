@@ -107,7 +107,13 @@ This site publishes original, source-cited guides. Every article carries a Quick
 
 ## Heating & Cooling
 
+- [ac-trips-breaker](https://utilityexplained.com/blog/ac-trips-breaker/) An air conditioner that trips its breaker is pulling more current than the circuit allows, and the breaker is doing its job.
+- [ac-tune-up-cost](https://utilityexplained.com/blog/ac-tune-up-cost/) An AC tune-up costs $60–$200 at most companies, and about 5% is what the energy savings actually add up to.
+- [ac-wont-turn-on](https://utilityexplained.com/blog/ac-wont-turn-on/) When a central air conditioner won't start, the cause is usually one of seven things — and the first four are yours to check in ten minutes.
+- [attic-fan-vs-whole-house-fan](https://utilityexplained.com/blog/attic-fan-vs-whole-house-fan/) A powered attic fan cools the attic and can raise your AC bill; a whole-house fan cools the whole house for a fraction of the AC's power —…
+- [ceiling-fan-and-ac](https://utilityexplained.com/blog/ceiling-fan-and-ac/) A ceiling fan lets you raise the thermostat about 4°F without losing comfort — but only if you actually raise it.
 - [how-much-does-it-cost-to-run-central-ac](https://utilityexplained.com/blog/how-much-does-it-cost-to-run-central-ac/) A 3-ton central AC at SEER 16 draws about 2,250 watts — roughly 41¢ an hour, $3.28 per 8-hour day, $98 a month at the 2026 national price.
+- [refrigerant-cost-2027](https://utilityexplained.com/blog/refrigerant-cost-2027/) R-410A costs $40–$80 a pound installed and a recharge $200–$600, and the EPA rules that ended R-410A in new equipment now shape what you…
 - [what-temperature-thermostat-summer](https://utilityexplained.com/blog/what-temperature-thermostat-summer/) Set the AC to 78°F while you're home, 85°F while you're away, and 82°F overnight — the ENERGY STAR schedule that trims cooling costs…
 - [why-is-my-ac-leaking-water](https://utilityexplained.com/blog/why-is-my-ac-leaking-water/) Water under an indoor AC unit is almost always a condensate problem — a clogged drain line, a rusted pan, or a coil that froze and thawed.
 - [furnace-wont-turn-on](https://utilityexplained.com/blog/furnace-wont-turn-on/) Furnace won't turn on?
