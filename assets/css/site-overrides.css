@@ -688,3 +688,14 @@
 .glossary-az .az-na{color:#b9b2a4;background:transparent;border:1px dashed #e5e0d5}
 .glossary-alias{margin:.35rem 0 0;font-size:.82rem;color:#5b6470;font-style:italic}
 .glossary-see{margin:.35rem 0 0;font-size:.88rem}
+
+/* T-023 (2027-01-01) — mobile above-the-fold. Measured live at 390x844: the Quick Answer box
+   started at y 533-620 because the header spent ~560px first: a duplicate title crumb (the H1
+   follows it), the author chip (the byline at the end of the article names the desk anyway), and
+   the meta description rendered as a paragraph that restates the answer. Hidden below 640px only. */
+@media (max-width: 639.98px) {
+  .article-desc,
+  .article-meta-author,
+  .breadcrumbs-current,
+  .breadcrumbs-sep:has(+ [aria-current="page"]) { display: none !important; }
+}
