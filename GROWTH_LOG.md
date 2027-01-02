@@ -936,3 +936,10 @@ Executed the AFFILIATE-STRATEGY-2026-09-06.md plan (Days 1–30 content + mechan
 **What it took.** The chart of the caps that ended took three vision-QA rounds (clipped labels, a subtitle off the right edge). Four of seven plates were re-rendered because the tax forms came back with legible numerals — the zero-numeral rule — and the coin stacks still carry a "$"; the lesson is that "paper tax form" pulls fake text unless the prompt says "blank form with empty boxes and ruled lines." A render client lost track of a finished plate (the server had executed it; the client's poll didn't see it) — the output was recovered from the history, and the rest were resubmitted one at a time. The mobile table check found a class issue rather than a page issue: wide tables already scroll sideways on phones, but nothing told the reader, so scrollable tables now carry a faint right-edge fade; the hub's five-column table was tightened to four.
 
 **Gates.** Verify 166 published (+4), FAQ schema clean on 167 pages, 0 broken internal links (the gate also caught two batch-2 pages linking a filename slug — fixed), runtime 390/1280 clean on all four, identity diff against a HEAD worktree build fully explained. Committed locally; the push waits for the owner because the turn was started by a research agent's results, not by the owner.
+
+
+## 2027-01-02 — T-031 batches 3a + 3b LIVE
+
+- **3a** (cb690d56 + cf3edbc8, CI 53243761468): tax-credit hub + 3 children, 3 own images per article (12 byte-identical live), stale 25C claim fixed, 2 slug 404s fixed, mobile table scroll hint. Live: sitemap 196, llms 167.
+- **3b** (7d4c7f44, CI 53255251732): `smart-meter-opt-out-fees` (33 utilities, first-year-cost chart) + `time-of-use-opt-out`; 53/53 sources verified at source; 6 inlinks; runtime clean at 390/1366 px. Live: sitemap 198, llms 169, inventory 198. FLAGGED 72 (+3 documented `future_claim` true positives).
+- Video pilot rendered on this PC (89.4 s, Kokoro narration) — awaiting the owner's YouTube upload for the embed; per-article video decision after a 2-week readout.
