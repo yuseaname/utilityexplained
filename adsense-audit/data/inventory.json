@@ -11964,5 +11964,29 @@
   "audited_at": null,
   "passed": [],
   "crawl": null
+ },
+ {
+  "url": "https://utilityexplained.com/blog/smart-meter-opt-out-fees/",
+  "path": "/blog/smart-meter-opt-out-fees/",
+  "source": "content/blog/smart-meter-opt-out-fees.md",
+  "type": "blog",
+  "status": "NEW 2027-01-02",
+  "issues": [],
+  "verdict": "PENDING first crawl",
+  "audited_at": null,
+  "passed": [],
+  "crawl": null
+ },
+ {
+  "url": "https://utilityexplained.com/blog/time-of-use-opt-out/",
+  "path": "/blog/time-of-use-opt-out/",
+  "source": "content/blog/time-of-use-opt-out.md",
+  "type": "blog",
+  "status": "NEW 2027-01-02",
+  "issues": [],
+  "verdict": "PENDING first crawl",
+  "audited_at": null,
+  "passed": [],
+  "crawl": null
  }
 ]

@@ -152,6 +152,8 @@ For the full savings workflow after you find the cause, see [how to lower your e
 
 This guide is part of the [Electricity Explained hub](/electricity-explained/). If usage turns out to be the cause, the measurement rungs are [Kill A Watt alternatives](/blog/kill-a-watt-alternatives/) and [the best home energy monitor 2026](/blog/best-home-energy-monitor-2026/). At the whole-panel rung, the {{< amazon asin="B0C79PNK84" text="Emporia Vue 3 with 16 circuit sensors" >}} tracks each circuit in real time — the culprit breaker shows itself.
 
+If the bill jumped the month your rate plan changed, check whether you were moved to a time-of-use plan — [whether you can opt out, and to what, by utility](/blog/time-of-use-opt-out/).
+
 ## Sources
 
 1. [U.S. Energy Information Administration: Residential electric bills reflect consumption and retail prices](https://www.eia.gov/todayinenergy/detail.php?id=65244)

@@ -99,6 +99,8 @@ Read your meter yourself using your utility's guide — Con Edison publishes one
 
 {{< /faq >}}
 
+Estimated reads are also what you sign up for when you opt out of a smart meter and get a manually read one; [the fees and meter types, utility by utility](/blog/smart-meter-opt-out-fees/).
+
 ## Sources
 
 1. [Con Edison — Frequently Asked Questions: About Bills](https://www.coned.com/en/accounts-billing/your-bill/how-to-read-your-bill/understanding-your-bill-faq) (retrieved 2026-08-29)

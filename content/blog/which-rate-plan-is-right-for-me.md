@@ -121,6 +121,8 @@ The article's list: the exact peak/off-peak windows, the two rates, any plan fee
 
 {{< /faq >}}
 
+If you're weighing time-of-use against a flat plan you didn't choose, see [which utilities defaulted you to time-of-use and what switching back costs](/blog/time-of-use-opt-out/).
+
 ## Sources
 
 1. [U.S. DOE: Evaluating Your Utility Rate Options](https://www.energy.gov/cmei/femp/evaluating-your-utility-rate-options)

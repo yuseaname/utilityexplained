@@ -102,6 +102,8 @@ The questions above work best against a bill you can already read with confidenc
 
 That is the whole review in one pass: get the tariff's real schedule, match it against your own interval data or bill history, move the loads that are safe to move, and keep the confirmation with your records — do that, and the plan either proves itself on your numbers or you walk away before enrolling.
 
+If your utility moved you onto a time-of-use rate, the first question is whether you can move back — [which utilities default to it, and the flat plan each one still offers](/blog/time-of-use-opt-out/). The meter side of that decision is in [smart meter opt-out fees by utility](/blog/smart-meter-opt-out-fees/).
+
 ## Related Reading
 
 - [Which Rate Plan Is Right for You? Comparing Flat, TOU, and Tiered](/blog/which-rate-plan-is-right-for-me/) — the plan-decision guide this page's schedule review feeds into.

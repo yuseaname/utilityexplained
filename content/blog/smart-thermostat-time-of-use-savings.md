@@ -99,6 +99,8 @@ The article's buyer split: households on TOU rates with schedulable comfort get 
 
 {{< /faq >}}
 
+Before programming around the peak, check whether the peak is worth avoiding at all — or whether you'd rather leave the rate: [opting out of time-of-use, by utility](/blog/time-of-use-opt-out/).
+
 ## Sources
 
 1. [U.S. Department of Energy — Home Upgrades / Energy Savings Hub](https://www.energy.gov/save/home-upgrades) — thermostat setback savings framework (up to 10%/year for 7–10°F, 8-hour setback). Retrieved 2026-09-06.

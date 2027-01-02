@@ -193,6 +193,8 @@ Compare billing-period dates, total kWh, meter-read status, rate-plan name, item
 
 This walkthrough is part of the [Electricity Explained hub](/electricity-explained/) and the [Utility Bills Explained hub](/utility-bills-costs-explained/).
 
+One line item people go looking for is the opt-out charge: if you refused a smart meter, the manual-reading fee sits in the delivery charges. [What 30+ utilities charge for it](/blog/smart-meter-opt-out-fees/).
+
 ## Sources
 
 1. [U.S. Energy Information Administration: Electricity generation, capacity, and sales in the United States](https://www.eia.gov/energyexplained/electricity/electricity-in-the-us-generation-capacity-and-sales.php)

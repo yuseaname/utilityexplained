@@ -24,6 +24,8 @@ This site publishes original, source-cited guides. Every article carries a Quick
 
 ## Bills & Fees
 
+- [smart-meter-opt-out-fees](https://utilityexplained.com/blog/smart-meter-opt-out-fees/) Most utilities let you refuse a smart meter, for a fee: a one-time charge of $0 to $287 and $5 to $51 a month, verified from the tariffs of…
+- [time-of-use-opt-out](https://utilityexplained.com/blog/time-of-use-opt-out/) Colorado and California's big three moved residential customers onto time-of-use by default — and every one still lets you switch back to a…
 - [average-utility-bills-in-california](https://utilityexplained.com/blog/average-utility-bills-in-california/) Average utility bills in California 2026: the residential electric rate is 29.75¢/kWh (EIA) — among the highest in the country.
 - [average-utility-bills-in-florida](https://utilityexplained.com/blog/average-utility-bills-in-florida/) Average utility bills in Florida 2026: the residential electric rate is 14.99¢/kWh (EIA) and gas runs about $2.46/therm.
 - [average-utility-bills-in-new-york](https://utilityexplained.com/blog/average-utility-bills-in-new-york/) Average utility bills in New York 2026: the residential electric rate is 28.65¢/kWh (EIA) and gas about $1.69/therm.

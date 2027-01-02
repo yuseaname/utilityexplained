@@ -260,10 +260,33 @@ def rebate_ranges():
     save(fig, "home-energy-tax-credits-2027", "home-energy-tax-credits-2027_rebate-ranges.webp")
 
 
+# ---------------------------------------------------------------- 12. first-year cost of a smart-meter opt-out (utility tariffs/pages, read 2027-01-02)
+def optout_first_year():
+    # one-time enrollment/exchange fee + 12 x monthly reading fee, per the sources on smart-meter-opt-out-fees.
+    rows = [("CenterPoint Energy (TX)", 220.00, 51.00), ("ComEd (IL)", 65.93, 40.79), ("Oncor (TX)", 287.35, 20.10),
+            ("Portland General (OR)", 158.00, 30.00), ("Eversource (MA)", 42.00, 34.00), ("Entergy Mississippi", 91.78, 26.73),
+            ("Southern California Edison", 60.00, 26.00), ("Dominion Energy NC", 0.00, 30.88), ("National Grid (MA)", 33.00, 26.00),
+            ("Consumers Energy (MI)", 168.07, 12.61), ("Georgia Power", 0.00, 25.45), ("Rhode Island Energy", 36.00, 20.00)]
+    total = [(n, round(o + 12 * m, 2)) for n, o, m in rows]
+    assert total[0][1] == 832.00 and abs(total[1][1] - 555.41) < 0.01 and total[-1][1] == 276.00, total
+    fig, ax = plt.subplots(figsize=(8, 4.465))
+    labels = [t[0] for t in total][::-1]; vals = [t[1] for t in total][::-1]
+    bars = ax.barh(labels, vals, color=[AMBER if v >= 450 else TEAL for v in vals], height=0.62)
+    for b, v in zip(bars, vals):
+        ax.text(v + 8, b.get_y() + b.get_height() / 2, f"${v:,.0f}", va="center", fontsize=11, fontweight="bold", parse_math=False)
+    ax.set_xlim(0, 960); ax.set_xlabel("Enrollment fee plus twelve months of the reading charge", parse_math=False)
+    ax.grid(axis="x", color=GRID, linewidth=0.8); ax.set_axisbelow(True)
+    ax.set_title("What opting out costs in the first year", loc="left", fontsize=14, fontweight="bold", pad=28)
+    fig.subplots_adjust(left=0.30, right=0.97, top=0.84, bottom=0.14)
+    ax.text(0, 1.005, "Published fees, Jan 2, 2027 · the twelve highest of the utilities we verified",
+            transform=ax.transAxes, fontsize=9.5, color="#666", va="bottom", parse_math=False)
+    save(fig, "smart-meter-opt-out-fees", "smart-meter-opt-out-fees_first-year-cost.webp")
+
+
 if __name__ == "__main__":
     import sys
     all_charts = {"thermostat": thermostat_schedule, "share": summer_share, "price": price_2026, "ac_cost": ac_cost,
                   "fan_cost": fan_cost_per_hour, "fan_net": ceiling_fan_net_savings, "tuneup": tuneup_ranges, "phasedown": hfc_phasedown,
-                  "credit_caps": credit_caps_25c, "rebate_ranges": rebate_ranges}
+                  "credit_caps": credit_caps_25c, "rebate_ranges": rebate_ranges, "optout_cost": optout_first_year}
     names = sys.argv[1:] or list(all_charts)
     for n in names: all_charts[n]()
