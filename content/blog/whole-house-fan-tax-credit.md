@@ -48,6 +48,8 @@ No utility rebate for a whole-house fan turned up in the programs we verified fo
 
 FSEC measured a whole-house fan at about 350 watts on high; a 3-ton SEER 16 central AC draws about 2,250. At EIA's September 2026 residential price of 18.17 cents per kilowatt-hour, that's about 6 cents an hour for the fan against about 41 cents for the AC — roughly a sixth of the cost while it's running, on the evenings when the outside air is cooler than the house.[5][6] The full comparison, including why a powered attic ventilator usually loses money, is in [attic fan vs. whole-house fan](/blog/attic-fan-vs-whole-house-fan/).
 
+{{< visual src="/images/articles/whole-house-fan-tax-credit/whole-house-fan-tax-credit_open-window.webp" alt="Flat illustration of a square whole-house fan unit beside an open window with a curtain moving in the breeze, on cream paper." wide="true" >}}
+
 {{< faq "Can I claim a whole-house fan on my taxes?" >}}
 No. Whole-house fans were never an eligible item under the federal energy tax credit, and the credit itself ended for anything installed after December 31, 2025. The only fan the credit ever covered was a furnace blower, under a $50 line removed in 2023.[1][2][3]
 {{< /faq >}}

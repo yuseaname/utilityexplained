@@ -226,10 +226,44 @@ def credit_caps_25c():
     save(fig, "home-energy-tax-credits-2027", "home-energy-tax-credits-2027_25c-caps.webp")
 
 
+# ---------------------------------------------------------------- 11. utility heat-pump rebate ranges (utility pages, read 2027-01-02)
+def rebate_ranges():
+    # Verified program limits (sources 21-27 of home-energy-tax-credits-2027): Austin Energy tiers $1,000/$1,300/$1,600;
+    # ComEd midstream Tier 1 up to $1,400, Tier 2 up to $2,000; Efficiency Maine $1,500-$3,000 per outdoor unit by income;
+    # DTE cold-climate $900/$1,000/$1,200; Idaho Power ducted ASHP $800 (single value); Dominion SC $400-$500.
+    rows = [("Efficiency Maine (ME)", 1500, 3000),
+            ("ComEd (IL)", 1400, 2000),
+            ("Austin Energy (TX)", 1000, 1600),
+            ("DTE (MI)", 900, 1200),
+            ("Idaho Power (ID)", 800, 800),
+            ("Dominion Energy SC", 400, 500)]
+    assert rows[0][2] == 3000 and rows[3][1] == 900 and rows[4][1] == rows[4][2] == 800 and rows[5][2] == 500
+    fig, ax = plt.subplots(figsize=(8, 4.465))
+    labels = [r[0] for r in rows][::-1]; lo = [r[1] for r in rows][::-1]; hi = [r[2] for r in rows][::-1]
+    ys = range(len(rows))
+    for y, l, h in zip(ys, lo, hi):
+        if h > l:
+            ax.plot([l, h], [y, y], color=TEAL, linewidth=9, solid_capstyle="round")
+            ax.plot([l], [y], "o", color=INK, markersize=6); ax.plot([h], [y], "o", color=INK, markersize=6)
+            ax.text(h + 60, y, f"${l:,} – ${h:,}", va="center", fontsize=11, fontweight="bold", parse_math=False)
+        else:
+            ax.plot([l], [y], "o", color=AMBER, markersize=11)
+            ax.text(l + 60, y, f"${l:,}", va="center", fontsize=11, fontweight="bold", parse_math=False)
+    ax.set_yticks(list(ys)); ax.set_yticklabels(labels)
+    ax.set_xlim(0, 4300); ax.set_ylim(-0.6, len(rows) - 0.4)
+    ax.set_xlabel("Dollars back on a qualifying heat pump", parse_math=False)
+    ax.grid(axis="x", color=GRID, linewidth=0.8); ax.set_axisbelow(True)
+    ax.set_title("The heat-pump money is utility money now", loc="left", fontsize=14, fontweight="bold", pad=28)
+    fig.subplots_adjust(left=0.27, right=0.97, top=0.84, bottom=0.14)
+    ax.text(0, 1.005, "Published program limits, Jan 2, 2027 · tiers and eligibility in the table above",
+            transform=ax.transAxes, fontsize=9.5, color="#666", va="bottom", parse_math=False)
+    save(fig, "home-energy-tax-credits-2027", "home-energy-tax-credits-2027_rebate-ranges.webp")
+
+
 if __name__ == "__main__":
     import sys
     all_charts = {"thermostat": thermostat_schedule, "share": summer_share, "price": price_2026, "ac_cost": ac_cost,
                   "fan_cost": fan_cost_per_hour, "fan_net": ceiling_fan_net_savings, "tuneup": tuneup_ranges, "phasedown": hfc_phasedown,
-                  "credit_caps": credit_caps_25c}
+                  "credit_caps": credit_caps_25c, "rebate_ranges": rebate_ranges}
     names = sys.argv[1:] or list(all_charts)
     for n in names: all_charts[n]()

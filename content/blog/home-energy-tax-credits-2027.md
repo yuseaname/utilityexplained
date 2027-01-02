@@ -125,6 +125,10 @@ Rebates never went away, and in most states they're now the largest incentive fo
 | Efficiency Maine (ME) | $1,500–$3,000 per heat pump outdoor unit by income (lifetime $9,000 per home at the low-income tier); $1,150 for a heat pump water heater.[27] | Per outdoor unit. |
 | BGE (MD) | Income-based: up to $5,000 for air sealing and insulation, up to $7,500 with a heat pump water heater, plus a $5,000 bonus for switching to electric.[28] | Processing is paused; the utility expects it to reopen in 2027 pending the Maryland PSC. |
 
+{{< visual src="/images/articles/home-energy-tax-credits-2027/home-energy-tax-credits-2027_rebate-ranges.webp" alt="Range chart of heat pump rebates by utility as published January 2, 2027: Efficiency Maine $1,500 to $3,000 per outdoor unit by income, ComEd $1,400 to $2,000 by tier, Austin Energy $1,000 to $1,600, DTE $900 to $1,200 for cold-climate heat pumps, Idaho Power $800, Dominion Energy South Carolina $400 to $500." wide="true" >}}
+
+The spread is the point: the same heat pump is worth $400 in South Carolina and up to $3,000 in Maine, and none of it depends on your tax bill the way the credit did. These are program limits, and several of them (Austin, DTE, ComEd, Efficiency Maine) only pay through the utility's approved contractors — check before you sign.
+
 ### The DOE Home Energy Rebates (HOMES and HEEHR)
 
 The 2022 law also funded state-run rebates: up to $8,000 for whole-home savings under HOMES (with at least 20% modeled savings) and up to $14,000 for low- and moderate-income households under HEEHR, sometimes called HEAR.[11] Two things changed in 2026. DOE's May 29, 2026 program notice removed rebates for replacing gas, propane or oil appliances — only electric-to-electric upgrades qualify now — and requires insulation and air sealing before any heating or cooling upgrade.[12] And DOE no longer publishes a list of which states are open; it points you to your state energy office.[11]

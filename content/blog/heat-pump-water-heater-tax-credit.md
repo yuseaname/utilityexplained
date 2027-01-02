@@ -48,6 +48,8 @@ Gas, propane and oil water heaters were in the credit too, but under the $600-pe
 
 Only for a 2025 install. The termination is keyed to when the unit was placed in service, not when you filed, so a heat pump water heater installed in 2025 still qualifies on a 2025 return. If you've already filed, Form 1040-X generally has to go in within three years of filing the original return or two years of paying the tax, whichever is later.[4][5] The credit never carried forward — excess credit above your tax bill was lost — so there is nothing to recover for later years.[2]
 
+{{< visual src="/images/articles/heat-pump-water-heater-tax-credit/heat-pump-water-heater-tax-credit_utility-bill.webp" alt="Flat illustration of a tall cylindrical heat pump water heater with a fan on top, beside a blank paper utility bill with empty ruled lines and a pen, on cream paper." wide="true" >}}
+
 ## What's left instead
 
 {{< visual src="/images/articles/heat-pump-water-heater-tax-credit/heat-pump-water-heater-tax-credit_whats-left.webp" alt="Flat illustration of a tall cylindrical heat pump water heater with a small round fan on top, with a short stack of coins beside it, on cream paper." wide="true" >}}

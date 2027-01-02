@@ -51,6 +51,8 @@ None of the seven state tax credits still in force for home energy in 2027 cover
 
 **Charging rewards.** Pepco's Maryland customers can enroll in an EV Time-of-Use rate and in Smart Charge Management, where the utility shifts charging to the best hours for the grid; each program pays about $120 a year on average, and customers can join both for about $240.[6] That's not a tax credit, but at $240 a year it pays back a $500 charger in about two years — and unlike the credit, it doesn't depend on your census tract.
 
+{{< visual src="/images/articles/ev-charger-tax-credit/ev-charger-tax-credit_off-peak.webp" alt="Flat illustration of a wall-mounted electric vehicle charger with its cable and plug beside an hourglass, on cream paper." wide="true" >}}
+
 The cost side of the decision is in [Level 1 EV charging cost](/blog/level-1-ev-charging-cost/) — whether you need a Level 2 charger at all — and the end of the whole credit family is in our [2027 guide to the home energy tax credits](/blog/home-energy-tax-credits-2027/).
 
 {{< faq "Is there still a federal tax credit for an EV charger in 2027?" >}}
