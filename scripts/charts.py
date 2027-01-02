@@ -197,9 +197,39 @@ def hfc_phasedown():
     ax.text(0, 1.005, "AIM Act allowance schedule (EPA) — consumption and production caps by step", transform=ax.transAxes, fontsize=10, color="#666", va="bottom")
     save(fig, "refrigerant-cost-2027", "refrigerant-cost-2027_phasedown.webp")
 
+# ---------------------------------------------------------------- 10. the 25C caps that ended (26 U.S.C. 25C, 2023-2025)
+def credit_caps_25c():
+    # Annual credit caps under 26 U.S.C. 25C(b) as in force 2023-2025 (30% of cost, capped per item):
+    # $1,200 general (b)(1); $600 per item of energy property (b)(2); windows $600 aggregate (b)(3);
+    # doors $250 each / $500 total (b)(4); heat pumps & HPWH $2,000 (b)(5); audit $150 (b)(6)(A).
+    # The $50 advanced main air circulating fan cap existed only in the pre-2023 version (amendment notes).
+    rows = [("Heat pump or HP water heater", 2000, AMBER, "30% of cost, up to"),
+            ("Insulation & air sealing", 1200, AMBER, "30% of cost, up to"),
+            ("Windows & skylights", 600, TEAL, "30% of cost, up to"),
+            ("Furnace, AC or panel, each", 600, TEAL, "30% of cost, up to"),
+            ("Exterior doors, combined", 500, TEAL, "30% of cost, up to"),
+            ("Home energy audit", 150, TEAL, "30% of cost, up to"),
+            ("Furnace fan (pre-2023 only)", 50, TEAL, "removed in 2023:")]
+    assert [r[1] for r in rows[:3]] == [2000, 1200, 600] and rows[5][1] == 150 and rows[6][1] == 50
+    fig, ax = plt.subplots(figsize=(8, 4.465))
+    labels = [r[0] for r in rows][::-1]; vals = [r[1] for r in rows][::-1]; cols = [r[2] for r in rows][::-1]
+    bars = ax.barh(labels, vals, color=cols, height=0.62)
+    for b, v in zip(bars, vals):
+        ax.text(v + 28, b.get_y() + b.get_height() / 2, f"${v:,}", va="center", fontsize=12, fontweight="bold")
+    ax.set_xlim(0, 2350); ax.set_xlabel("Most a household could claim in one year (30% of cost, up to the cap)")
+    ax.xaxis.set_major_formatter(FuncFormatter(lambda x, _: f"${x:,.0f}"))
+    ax.grid(axis="x", color=GRID, linewidth=0.8); ax.set_axisbelow(True)
+    ax.set_title("The caps that ended with the 2025 credit", loc="left", fontsize=14, fontweight="bold", pad=28)
+    fig.subplots_adjust(left=0.36, right=0.97, top=0.84, bottom=0.14)
+    ax.text(0, 1.005, "§25C caps, 2023–2025 · nothing installed after 12/31/2025 qualifies",
+            transform=ax.transAxes, fontsize=9.5, color="#666", va="bottom")
+    save(fig, "home-energy-tax-credits-2027", "home-energy-tax-credits-2027_25c-caps.webp")
+
+
 if __name__ == "__main__":
     import sys
     all_charts = {"thermostat": thermostat_schedule, "share": summer_share, "price": price_2026, "ac_cost": ac_cost,
-                  "fan_cost": fan_cost_per_hour, "fan_net": ceiling_fan_net_savings, "tuneup": tuneup_ranges, "phasedown": hfc_phasedown}
+                  "fan_cost": fan_cost_per_hour, "fan_net": ceiling_fan_net_savings, "tuneup": tuneup_ranges, "phasedown": hfc_phasedown,
+                  "credit_caps": credit_caps_25c}
     names = sys.argv[1:] or list(all_charts)
     for n in names: all_charts[n]()

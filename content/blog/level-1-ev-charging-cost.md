@@ -117,6 +117,8 @@ Level 1 is not a compromise for everyone; for some drivers it is the right answe
 
 The full Level 2 case — equipment cost, install, the off-peak payback math, and when a Level 2 charger pays for itself — belongs to the companion guide, [how EV charging affects your electric bill](/blog/ev-charging-impact-electric-bill/). The short version here: Level 2's value is not speed for its own sake; it is the ability to fit a day's driving into the cheap overnight window. If your utility has no time-of-use rate, Level 2 buys convenience, not savings — a fine reason, but a different one.
 
+One cost that disappeared in 2026: the federal tax credit for a home charger ended June 30, 2026. [What's left is a few utility rebates and the off-peak charging rewards](/blog/ev-charger-tax-credit/) — worth a look before you buy the Level 2 unit.
+
 ## Head-to-Head: Level 1 vs Level 2 at a Glance
 
 | | Level 1 (the trunk cord) | Level 2 (wall charger) |

@@ -3,7 +3,7 @@ title: "How to Find and Seal Drafts in Your Home"
 slug: "how-to-find-and-seal-drafts-in-your-home"
 description: "Find drafts with your hand, a smoke pen, and a flashlight, then seal the ten standard leak spots with sweeps, caulk, gaskets, and weatherstripping."
 date: 2026-08-30
-updated: 2026-08-30
+updated: 2027-01-02
 author: "Heating & Cooling Desk"
 category: "Heating & Cooling"
 categories: ["Heating & Cooling"]
@@ -14,7 +14,7 @@ image_alt: "Hand sweeping along a winter door frame with a smoke pencil whose st
 sources:
   - https://www.energystar.gov/saveathome/seal_insulate
   - https://consumer.ftc.gov/articles/how-save-money-heating-and-cooling-your-home
-  - https://www.energy.gov/cmei/buildings/articles/energy-efficient-home-improvement-credit-insulation-and-air-sealing
+  - https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title26-section25C&num=0&edition=prelim
 ---
 
 {{< affiliate-disclosure >}}
@@ -143,7 +143,7 @@ None of it costs a dollar, and it retires a fair share of "drafty house" verdict
 
 **The full-tour basket** adds classes only as named stops demand them: rope caulk for fixed hairlines, a weighted stopper for a zero-install door, and — where the tour actually found them — the attic-hatch cover at $25–60 and the flue plug at $12–60. That last pair is where spending stops being pocket change; those purchases follow the detection, never lead it.[4]
 
-Two honest brackets before the boxes: ENERGY STAR's up-to-10% figure is its estimate for sealing **and** insulation together — it does not attach to a single sweep.[1] And the 25C Home Improvement Credit covers insulation and air sealing, worth a check before tax season even if the basket stays small.[3] For where this evening ranks among the other levers, [how to lower utility bills](/blog/how-to-lower-utility-bills/) keeps the full list. And once the seals are in place, [a home energy monitor can measure what the fixes actually saved](/blog/do-home-energy-monitors-save-money/).
+Two honest brackets before the boxes: ENERGY STAR's up-to-10% figure is its estimate for sealing **and** insulation together — it does not attach to a single sweep.[1] And the federal 25C credit that used to cover insulation and air sealing ended for anything installed after December 31, 2025, so a utility or state rebate is the only incentive left — [our 2027 credits guide](/blog/home-energy-tax-credits-2027/) lists what's still open.[3] For where this evening ranks among the other levers, [how to lower utility bills](/blog/how-to-lower-utility-bills/) keeps the full list. And once the seals are in place, [a home energy monitor can measure what the fixes actually saved](/blog/do-home-energy-monitors-save-money/).
 
 For the door-specific product picks — sleeves, adhesive sweeps, frame weatherstripping — see [the best door draft stoppers](/blog/best-door-draft-stoppers/).
 
@@ -171,5 +171,5 @@ The timing logic holds: the detection evening is weather-agnostic, but a sealed 
 
 1. [ENERGY STAR — Seal and Insulate](https://www.energystar.gov/saveathome/seal_insulate) — program-stated estimate: air sealing plus insulation can save up to 10% on total annual energy costs. Retrieved August 30, 2026.
 2. [FTC — How to Save Money on Heating and Cooling Your Home](https://consumer.ftc.gov/articles/how-save-money-heating-and-cooling-your-home) — the caulk-and-weatherstripping fix list; standard leak locations around windows, doors, and pipe-and-wire penetrations. Retrieved August 30, 2026.
-3. [U.S. Department of Energy — Energy Efficient Home Improvement Credit: Insulation and Air Sealing](https://www.energy.gov/cmei/buildings/articles/energy-efficient-home-improvement-credit-insulation-and-air-sealing) — the 25C credit covers insulation and air sealing. Retrieved August 30, 2026.
+3. [26 U.S.C. §25C — Energy efficient home improvement credit](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title26-section25C&num=0&edition=prelim) — termination: no credit for property placed in service after December 31, 2025 (retrieved January 2, 2027; replaces an earlier DOE citation that still described the credit as live).
 4. Retailer-checked price bands, August 30, 2026: rope caulk $8–15 (press-in), V-strip/D-profile $5–15, under-door sweeps $8–15 (Holikme B07MSM6G9R), weighted fabric stoppers $15–25, outlet-gasket 50-packs $5–15, smoke pencils ~$12, attic-hatch insulation covers $25–60, chimney flue plugs $12–60 (remove before any fire).

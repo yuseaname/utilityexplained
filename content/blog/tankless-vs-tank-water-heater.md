@@ -127,6 +127,8 @@ And the standing rule: **the appliance is the last line item, not the first.** A
 
 There is also a third fuel to weigh before replacing anything: [solar water heaters](https://solarpoweredproject.com/pages/solar-water-heater.html) heat the same tank with the roof instead of the meter.
 
+If a heat pump water heater is on your list, know that its federal tax credit — 30% up to $2,000 — ended December 31, 2025; [what's left is utility rebates](/blog/heat-pump-water-heater-tax-credit/).
+
 ## Frequently asked questions {#faq}
 
 {{< faq "Is a tankless water heater worth it?">}}

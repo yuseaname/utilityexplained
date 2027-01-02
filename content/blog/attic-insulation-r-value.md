@@ -83,6 +83,8 @@ For the window side of the envelope, [do window insulation kits pay off](/blog/d
 
 Through the end of 2025, the federal Energy Efficient Home Improvement Credit (25C) covered 30% of insulation and air-sealing costs up to an annual cap. Under the 2025 law that rewrote the energy credits, 25C "shall not apply with respect to any property placed in service after December 31, 2025"[4] — so insulation installed in 2026 does not qualify, no matter what older articles say. What may still exist is a utility or state rebate; those are local, change often, and are worth a search on your utility's site before you buy. The savings math above stands on its own without a credit.
 
+The full picture of what ended and what replaced it — the seven state credits still in force, the utility rebates, and the DOE Home Energy Rebates — is in [home energy tax credits in 2027](/blog/home-energy-tax-credits-2027/).
+
 ## FAQs
 
 {{< faq "How many inches of attic insulation do I need?" >}}

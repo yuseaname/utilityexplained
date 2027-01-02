@@ -116,7 +116,7 @@ Not with a trip — a fan doesn't lower the head pressure that drives the curren
 ## Related Reading
 
 - [AC won't turn on?](/blog/ac-wont-turn-on/) — the seven-check sequence when nothing starts at all.
-- [AC short cycling: causes and fixes](/blog/13-ac-short-cycling-causes-fixes/) — when it starts and stops without tripping.
+- [AC short cycling: causes and fixes](/blog/ac-short-cycling-causes-fixes/) — when it starts and stops without tripping.
 - [Space heater keeps tripping the breaker](/blog/space-heater-keeps-tripping-breaker/) — the same arithmetic on a 120-volt circuit.
 
 ## Sources

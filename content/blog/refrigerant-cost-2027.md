@@ -117,7 +117,7 @@ No. A sealed refrigerant circuit doesn't consume refrigerant; the charge stays p
 
 - [AC tune-up cost in 2027](/blog/ac-tune-up-cost/) — the maintenance visit that should find a leak before it needs a recharge.
 - [AC running but not cooling](/blog/ac-running-but-not-cooling/) — low charge as one of the causes, and how a technician tests for it.
-- [AC short cycling: causes and fixes](/blog/13-ac-short-cycling-causes-fixes/) — the symptom a low charge often produces.
+- [AC short cycling: causes and fixes](/blog/ac-short-cycling-causes-fixes/) — the symptom a low charge often produces.
 
 ## Sources
 

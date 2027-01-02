@@ -58,6 +58,7 @@ This site publishes original, source-cited guides. Every article carries a Quick
 
 ## Electricity
 
+- [ev-charger-tax-credit](https://utilityexplained.com/blog/ev-charger-tax-credit/) The federal tax credit for a home EV charger — 30% up to $1,000 — ended for anything installed after June 30, 2026.
 - [why-is-my-electric-bill-so-high-in-summer](https://utilityexplained.com/blog/why-is-my-electric-bill-so-high-in-summer/) Cooling is the largest single use of electricity in U.S.
 - [hot-tub-electricity-cost](https://utilityexplained.com/blog/hot-tub-electricity-cost/) How much does it cost to run a hot tub?
 - [pool-pump-electricity-cost](https://utilityexplained.com/blog/pool-pump-electricity-cost/) How much does it cost to run a pool pump?
@@ -157,6 +158,9 @@ This site publishes original, source-cited guides. Every article carries a Quick
 
 ## Savings & Efficiency
 
+- [heat-pump-water-heater-tax-credit](https://utilityexplained.com/blog/heat-pump-water-heater-tax-credit/) The federal tax credit for a heat pump water heater — 30% of cost up to $2,000 — ended for anything installed after Dec 31, 2025.
+- [home-energy-tax-credits-2027](https://utilityexplained.com/blog/home-energy-tax-credits-2027/) The federal credits for heat pumps, AC, water heaters, insulation, solar and batteries ended Dec 31, 2025; the home EV-charger credit ended…
+- [whole-house-fan-tax-credit](https://utilityexplained.com/blog/whole-house-fan-tax-credit/) Whole-house fans and attic fans were never on the federal energy tax credit's list — the only fan it ever covered was a furnace blower, and…
 - [attic-insulation-r-value](https://utilityexplained.com/blog/attic-insulation-r-value/) How much attic insulation do you need?
 - [are-water-heater-blankets-worth-it](https://utilityexplained.com/blog/are-water-heater-blankets-worth-it/) Are water heater blankets worth it?
 - [gadgets-that-lower-utility-bills](https://utilityexplained.com/blog/gadgets-that-lower-utility-bills/) Use measurement and an assessment before buying an energy-saving device; choose products that fit the home, electrical load, and utility…

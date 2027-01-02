@@ -170,6 +170,8 @@ For heat-pump owners specifically, a [heat pump that seems to run all day in win
 - [ ] Verify any rebate with its administrator (not the contractor's brochure).
 - [ ] For cold climates: confirm listed cold-climate equipment and the backup-heat plan.
 
+The incentives that remain — seven state tax credits for solar and geothermal, the utility rebates that now carry the heat-pump money, and the DOE Home Energy Rebates in the states that have them — are tracked in [home energy tax credits in 2027](/blog/home-energy-tax-credits-2027/).
+
 ## Frequently Asked Questions
 
 {{< faq "Is a heat pump or a gas furnace cheaper to run?" >}}

@@ -11916,5 +11916,53 @@
   "audited_at": "2027-01-01",
   "passed": [],
   "crawl": {}
+ },
+ {
+  "url": "https://utilityexplained.com/blog/home-energy-tax-credits-2027/",
+  "path": "/blog/home-energy-tax-credits-2027/",
+  "source": "content/blog/home-energy-tax-credits-2027.md",
+  "type": "blog",
+  "status": "NEW 2027-01-02",
+  "issues": [],
+  "verdict": "PENDING first crawl",
+  "audited_at": null,
+  "passed": [],
+  "crawl": null
+ },
+ {
+  "url": "https://utilityexplained.com/blog/heat-pump-water-heater-tax-credit/",
+  "path": "/blog/heat-pump-water-heater-tax-credit/",
+  "source": "content/blog/heat-pump-water-heater-tax-credit.md",
+  "type": "blog",
+  "status": "NEW 2027-01-02",
+  "issues": [],
+  "verdict": "PENDING first crawl",
+  "audited_at": null,
+  "passed": [],
+  "crawl": null
+ },
+ {
+  "url": "https://utilityexplained.com/blog/ev-charger-tax-credit/",
+  "path": "/blog/ev-charger-tax-credit/",
+  "source": "content/blog/ev-charger-tax-credit.md",
+  "type": "blog",
+  "status": "NEW 2027-01-02",
+  "issues": [],
+  "verdict": "PENDING first crawl",
+  "audited_at": null,
+  "passed": [],
+  "crawl": null
+ },
+ {
+  "url": "https://utilityexplained.com/blog/whole-house-fan-tax-credit/",
+  "path": "/blog/whole-house-fan-tax-credit/",
+  "source": "content/blog/whole-house-fan-tax-credit.md",
+  "type": "blog",
+  "status": "NEW 2027-01-02",
+  "issues": [],
+  "verdict": "PENDING first crawl",
+  "audited_at": null,
+  "passed": [],
+  "crawl": null
  }
 ]

@@ -390,6 +390,8 @@
     max-width: 100%;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
+    /* a faint fade on the leading edge says "there is more to the right" */
+    box-shadow: inset -14px 0 10px -10px rgba(20, 40, 45, 0.35);
   }
 }
 

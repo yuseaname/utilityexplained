@@ -120,6 +120,8 @@ If you already run a programmable schedule faithfully, a smart thermostat's incr
 
 Voice assistant integration is table stakes, not a differentiator — every model here works with Alexa and Google, and the two premium units add Apple HomeKit. Color display size, metal finishes, and built-in speakers are aesthetic tier markers; they warm nothing and save nothing. Subscription upsells (ecobee's smart security, Google's premium Home features) are optional and unrelated to heating savings. The spec-sheet rows that actually touch your bill: **sensor support, staged recovery for heat pumps, energy reports, and schedule flexibility** — the first table in this article is the complete decision surface, and everything else is furniture.
 
+Smart thermostats lost their federal tax credit with everything else on December 31, 2025. The utility rebates that remain — $50 at Austin Energy, $75 on top of a ComEd heat pump discount — are listed in our [2027 credits guide](/blog/home-energy-tax-credits-2027/).
+
 ## Frequently Asked Questions
 
 {{< faq "Does a smart thermostat really save money in winter?" >}}

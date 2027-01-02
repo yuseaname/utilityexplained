@@ -105,6 +105,8 @@ No — and you shouldn't try. The fan needs open windows to pull from; with too 
 No. An attic fan moves attic air only; a whole-house fan moves house air through the attic and out. The attic fan with a thermostat switches on when the attic hits a set temperature — FSEC notes that's typically around 105°F — which is the hour the air conditioner below is working hardest, so the two fight each other.[1][4]
 {{< /faq >}}
 
+People keep asking whether a whole-house fan qualifies for a tax credit. It doesn't, and it never did — [the short version, and what the fan is worth instead, is here](/blog/whole-house-fan-tax-credit/).
+
 ## Related Reading
 
 - [Ceiling fans and AC](/blog/ceiling-fan-and-ac/) — the 4°F rule and the metered study behind it.
