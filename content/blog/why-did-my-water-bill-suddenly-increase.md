@@ -326,6 +326,8 @@ Start with a quick leak check at home, such as EPA's two-hour meter test or the 
 
 This walkthrough is part of the [Water Explained hub](/water-explained/). If a leak is confirmed, start with [where to place water leak sensors](/blog/where-to-place-water-leak-sensors/).
 
+If the jump landed in January 2027, the rate is the likely reason: [the verified 2027 water and sewer increases at 9 utilities](/blog/water-bill-increase-2027/). A new stormwater line is the other one — [what cities charge](/blog/stormwater-fee-by-city/).
+
 ## Sources
 
 1. [U.S. Environmental Protection Agency, WaterSense: Fix a Leak Week](https://www.epa.gov/watersense/fix-leak-week)

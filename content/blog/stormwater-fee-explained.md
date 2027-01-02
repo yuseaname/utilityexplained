@@ -110,6 +110,8 @@ If the city bills it through the water bill and the lease puts utilities in the 
 
 {{< /faq >}}
 
+For the actual numbers — nine cities' 2027 rates side by side, and the credits that cut them — see [stormwater fees by city (2027)](/blog/stormwater-fee-by-city/).
+
 ## Sources
 
 1. [Philadelphia Water Department — Stormwater Billing](https://water.phila.gov/stormwater/billing/) (retrieved 2026-08-30)

@@ -142,6 +142,8 @@ The rule is simple; the disputes are not. The homeowners who win boundary calls 
 
 This page is part of the [Water hub](/water-explained/); terms are defined in the [utility glossary](/utilities-glossary/).
 
+The same ownership split decides who pays for a lead service line replacement — [what the 2027 letters mean and who pays at eight utilities](/blog/lead-service-line-letter-explained/).
+
 ## Sources
 
 1. [EPA WaterSense — Leak Detection and Flow Monitoring Devices](https://www.epa.gov/watersense/leak-detection-and-flow-monitoring-devices) — consumer guidance on detection devices, retrieved September 27, 2026.

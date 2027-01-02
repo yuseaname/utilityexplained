@@ -283,10 +283,52 @@ def optout_first_year():
     save(fig, "smart-meter-opt-out-fees", "smart-meter-opt-out-fees_first-year-cost.webp")
 
 
+# ---------------------------------------------------------------- 13. LCRI timeline (40 CFR 141.80/.84/.85; EPA fact sheets 2024-10; EPA primacy FAQ 2026-06-29)
+def lcri_timeline():
+    events = [("Oct 16, 2024", "Initial inventory due\n(2021 LCRR)"), ("Nov 1, 2027", "Compliance date: baseline\ninventory + replacement plan"),
+              ("~Dec 1, 2027", "First letters to homes\n(within 30 days)"), ("Jan 30, 2029", "First annual update;\nthen every Jan 30"), ("Dec 31, 2037", "Replacement complete\n(10 years)")]
+    assert len(events) == 5 and events[1][0] == "Nov 1, 2027"
+    fig, ax = plt.subplots(figsize=(8, 3.6))
+    xs = list(range(len(events)))
+    ax.hlines(0, 0, len(events) - 1, color=TEAL, linewidth=3, zorder=1)
+    for i, (d, label) in enumerate(events):
+        top = i % 2 == 0
+        ax.plot(i, 0, 'o', color=AMBER if i in (1, 4) else TEAL, markersize=12, zorder=2)
+        ax.plot([i, i], [0, 0.35 if top else -0.35], color=GRID, linewidth=1, zorder=0)
+        ax.text(i, (0.42 if top else -0.42), d, ha='center', va='bottom' if top else 'top', fontsize=11, fontweight='bold', parse_math=False)
+        ax.text(i, (0.72 if top else -0.72), label, ha='center', va='bottom' if top else 'top', fontsize=9.5, color='#444', parse_math=False)
+    ax.set_xlim(-0.5, len(events) - 0.5); ax.set_ylim(-1.35, 1.35); ax.axis('off')
+    ax.set_title("The lead service line rule, date by date", loc="left", fontsize=14, fontweight="bold", pad=36, parse_math=False)
+    ax.text(0, 1.04, "Community water systems · dates from 40 CFR 141.80–141.85 and EPA fact sheets (Oct 2024)",
+            transform=ax.transAxes, fontsize=9.5, color="#666", va="bottom", parse_math=False)
+    fig.subplots_adjust(left=0.03, right=0.97, top=0.80, bottom=0.04)
+    save(fig, "lead-service-line-letter-explained", "lead-service-line-letter-explained_timeline.webp")
+
+
+# ---------------------------------------------------------------- 14. monthly stormwater charge for a single-family home (municipal pages, read 2027-01-02)
+def stormwater_monthly():
+    rows = [("Portland, OR (2,400 sq ft)", round(14.739 * 2.4, 2)), ("Philadelphia, PA (flat)", 23.05), ("Seattle, WA (<2,000 sq ft)", 21.63), ("Minneapolis, MN", 16.35),
+            ("Charlotte, NC (tier 2)", 14.78), ("Burleson, TX", 8.00), ("Nashville, TN (2,001–6,000 sq ft)", 6.00), ("Washington, DC", 4.03), ("Kerrville, TX", 2.00)]
+    assert rows[0][1] == 35.37 and abs(rows[2][1] - 259.54 / 12) < 0.01 and rows[-1][1] == 2.00, rows
+    fig, ax = plt.subplots(figsize=(8, 4.465))
+    labels = [r[0] for r in rows][::-1]; vals = [r[1] for r in rows][::-1]
+    bars = ax.barh(labels, vals, color=[AMBER if v >= 15 else TEAL for v in vals], height=0.62)
+    for b, v in zip(bars, vals):
+        ax.text(v + 0.5, b.get_y() + b.get_height() / 2, f"${v:,.2f}", va="center", fontsize=11, fontweight="bold", parse_math=False)
+    ax.set_xlim(0, 42); ax.set_xlabel("Monthly stormwater charge for a single-family home", parse_math=False)
+    ax.grid(axis="x", color=GRID, linewidth=0.8); ax.set_axisbelow(True)
+    ax.set_title("What a home pays for stormwater", loc="left", fontsize=14, fontweight="bold", pad=42, parse_math=False)
+    ax.text(0, 1.005, "Published single-family rates, Jan 2, 2027\nDC excludes the separate DC Water charge",
+            transform=ax.transAxes, fontsize=9.5, color="#666", va="bottom", parse_math=False)
+    fig.subplots_adjust(left=0.33, right=0.97, top=0.80, bottom=0.14)
+    save(fig, "stormwater-fee-by-city", "stormwater-fee-by-city_monthly.webp")
+
+
 if __name__ == "__main__":
     import sys
     all_charts = {"thermostat": thermostat_schedule, "share": summer_share, "price": price_2026, "ac_cost": ac_cost,
                   "fan_cost": fan_cost_per_hour, "fan_net": ceiling_fan_net_savings, "tuneup": tuneup_ranges, "phasedown": hfc_phasedown,
-                  "credit_caps": credit_caps_25c, "rebate_ranges": rebate_ranges, "optout_cost": optout_first_year}
+                  "credit_caps": credit_caps_25c, "rebate_ranges": rebate_ranges, "optout_cost": optout_first_year,
+                  "lcri_timeline": lcri_timeline, "stormwater_monthly": stormwater_monthly}
     names = sys.argv[1:] or list(all_charts)
     for n in names: all_charts[n]()

@@ -157,6 +157,8 @@ It depends on the utility and the time of day. Some restore service the same day
 Yes, in most cases. If you agree to a payment arrangement and the utility confirms it in writing, the disconnection is typically put on hold as long as you keep up with the plan. The key is to get the arrangement confirmed in writing and to make your payments on time — missing a payment can restart the shutoff process.
 {{< /faq >}}
 
+For water bills, the assistance landscape changed: LIHWAP is unfunded, but [state, city and utility programs still pay water bills](/blog/lihwap-ended-water-bill-help/) — apply before the notice date.
+
 ## Sources
 
 1. [USAGov — Get Help with Energy Bills (LIHEAP, WAP, disconnection policies)](https://www.usa.gov/help-with-energy-bills)

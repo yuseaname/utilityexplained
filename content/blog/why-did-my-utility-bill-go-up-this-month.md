@@ -190,6 +190,8 @@ Check the billing period length, look for estimated reads, and scan line items f
 
 {{< faq-schema >}}
 
+For water specifically, [the 2027 rate increases at 9 utilities, verified](/blog/water-bill-increase-2027/) explain most January jumps.
+
 ## Sources
 
 - [U.S. Energy Information Administration: Typical residential electricity bills could be slightly higher this summer](https://www.eia.gov/TODAYINENERGY/detail.php?id=62303) — illustrates that residential bills can change with use, weather, and retail electricity prices.

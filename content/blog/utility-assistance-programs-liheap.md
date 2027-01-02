@@ -167,6 +167,8 @@ Ask the provider or assistance organization what it reports and what it does not
 - [Past Due Balance on Your Utility Bill](/blog/past-due-balance-utility-bill-explained/)
 - [How to Budget for Utilities](/blog/how-to-budget-for-utilities-in-your-first-apartment/)
 
+LIHEAP does not pay water bills, and the federal water-bill program (LIHWAP) has no funding — [the state, city and utility programs that still do](/blog/lihwap-ended-water-bill-help/).
+
 ## Sources
 
 - [U.S. Department of Health and Human Services: Low Income Home Energy Assistance Program (LIHEAP)](https://benefits.gov/benefit/1538) — program overview and local-administrator information. (retrieved 2026-08-30)

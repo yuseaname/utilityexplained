@@ -183,6 +183,8 @@ The article's last section covers it: verify a silent leak with the meter or a s
 
 {{< /faq >}}
 
+Two line items that conservation does not touch: stormwater (see [the credits that cut it, by city](/blog/stormwater-fee-by-city/)) and the fixed charge — and if the bill is unaffordable rather than high, [the assistance programs that still pay water bills](/blog/lihwap-ended-water-bill-help/).
+
 ## Sources
 
 1. [EPA WaterSense: Start Saving](https://www.epa.gov/watersense/start-saving) — comprehensive guide to household water savings, including behavior changes, fixture upgrades, and outdoor efficiency tips. The $500/year retrofit savings figure is from this page.

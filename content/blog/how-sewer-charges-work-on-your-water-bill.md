@@ -198,6 +198,8 @@ Only through the mechanism your city uses: if it is winter-averaged, keeping win
 
 {{< /faq >}}
 
+Sewer rates rose sharply in several cities for 2027 — [the verified increases](/blog/water-bill-increase-2027/), and whether your city added a [stormwater fee](/blog/stormwater-fee-by-city/).
+
 ## Sources
 
 1. [U.S. Environmental Protection Agency WaterSense: Understanding Your Water Bill](https://www.epa.gov/watersense/understanding-your-water-bill) — explains bill units, fixed and variable rate structures, and finding charge information through a local utility.

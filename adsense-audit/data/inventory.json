@@ -11988,5 +11988,53 @@
   "audited_at": null,
   "passed": [],
   "crawl": null
+ },
+ {
+  "url": "https://utilityexplained.com/blog/lead-service-line-letter-explained/",
+  "path": "/blog/lead-service-line-letter-explained/",
+  "source": "content/blog/lead-service-line-letter-explained.md",
+  "type": "blog",
+  "status": "NEW 2027-01-02",
+  "issues": [],
+  "verdict": "PENDING first crawl",
+  "audited_at": null,
+  "passed": [],
+  "crawl": null
+ },
+ {
+  "url": "https://utilityexplained.com/blog/stormwater-fee-by-city/",
+  "path": "/blog/stormwater-fee-by-city/",
+  "source": "content/blog/stormwater-fee-by-city.md",
+  "type": "blog",
+  "status": "NEW 2027-01-02",
+  "issues": [],
+  "verdict": "PENDING first crawl",
+  "audited_at": null,
+  "passed": [],
+  "crawl": null
+ },
+ {
+  "url": "https://utilityexplained.com/blog/lihwap-ended-water-bill-help/",
+  "path": "/blog/lihwap-ended-water-bill-help/",
+  "source": "content/blog/lihwap-ended-water-bill-help.md",
+  "type": "blog",
+  "status": "NEW 2027-01-02",
+  "issues": [],
+  "verdict": "PENDING first crawl",
+  "audited_at": null,
+  "passed": [],
+  "crawl": null
+ },
+ {
+  "url": "https://utilityexplained.com/blog/water-bill-increase-2027/",
+  "path": "/blog/water-bill-increase-2027/",
+  "source": "content/blog/water-bill-increase-2027.md",
+  "type": "blog",
+  "status": "NEW 2027-01-02",
+  "issues": [],
+  "verdict": "PENDING first crawl",
+  "audited_at": null,
+  "passed": [],
+  "crawl": null
  }
 ]
