@@ -943,3 +943,8 @@ Executed the AFFILIATE-STRATEGY-2026-09-06.md plan (Days 1–30 content + mechan
 - **3a** (cb690d56 + cf3edbc8, CI 53243761468): tax-credit hub + 3 children, 3 own images per article (12 byte-identical live), stale 25C claim fixed, 2 slug 404s fixed, mobile table scroll hint. Live: sitemap 196, llms 167.
 - **3b** (7d4c7f44, CI 53255251732): `smart-meter-opt-out-fees` (33 utilities, first-year-cost chart) + `time-of-use-opt-out`; 53/53 sources verified at source; 6 inlinks; runtime clean at 390/1366 px. Live: sitemap 198, llms 169, inventory 198. FLAGGED 72 (+3 documented `future_claim` true positives).
 - Video pilot rendered on this PC (89.4 s, Kokoro narration) — awaiting the owner's YouTube upload for the embed; per-article video decision after a 2-week readout.
+
+
+## 2027-01-02 — T-031 batch 3c LIVE
+
+- (78a9adf9, CI 53257497304): `lead-service-line-letter-explained`, `stormwater-fee-by-city`, `lihwap-ended-water-bill-help`, `water-bill-increase-2027`; 80 sources fetched, unverifiable cells dropped; 10 plates + 2 charts; 8 inlinks; llms 173, sitemap 202. FLAGGED 75 (+6 sourced-date true positives).
