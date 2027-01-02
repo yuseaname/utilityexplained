@@ -48,7 +48,7 @@
 2. **Edgar (~15 min):** export GSC Performance for the 3 dead URLs (T-013); export December + January Associates Linked-Product + Tracking-ID summary (revenue truth, T-015: is the $12 meter converting?); decide the image lane for T-020.
 3. T-017 readout **2027-01-14** + T-024 readout **2027-01-15** (one Rybbit session; equal windows hugging each deploy; KPI = pv-corrected clicks + pages/session, not dwell; T-024 mobile-only if the dimension is available).
 4. Next session opening, ONE Amazon pass (probe first, stop on throttle): the remaining 36 T-019 bandless boxes in click order — B0F32NMLD8, B0C4G7QVZT, B0D6XQX1BM, B01LXFFKP4, then the multi-page boxes B0DT9MC2Z9 / B00C03D01Q.
-5. T-026 batch 2 (ac-wont-turn-on, ac-trips-breaker, attic-fan-vs-whole-house-fan, ceiling-fan-and-ac, ac-tune-up-cost, refrigerant-cost-2027) — same research-first method, now that the lane renders in a minute a plate. Then T-019 (Amazon lane) → T-020 (image lane — now unblocked) → T-022 (after the 1/14 readout).
+5. ~~T-026 batch 2~~ DONE (a8437183 live 2027-01-02: ac-wont-turn-on, ac-trips-breaker, attic-fan-vs-whole-house-fan, ceiling-fan-and-ac, ac-tune-up-cost, refrigerant-cost-2027) → next: T-030 AdSense CMP (owner-gated) → T-019 (Amazon lane) → T-020 (image lane) → T-022 (after the 1/14 readout).
 6. T-009: let the GSC duplicate-canonical validation drain; weekly spot-check — no site action, do not re-validate
 7. Weekly: rerun adsense-audit/health_check.py (last 12-30 HEALTHY; next ~Jan 6)
 8. T-005: Associates baseline — needs Edgar's dashboard access method
@@ -59,7 +59,7 @@
 - Amazon mobile pages now use the apex/reinvent layout — read the price-to-pay label, treat the ASIN-keyed addToCart widget as the buy box (reader fixed 1/1)
 - Contract parameters still unconfirmed by Edgar: ≥$25 revenue number (AC-008)
 - T-005: Associates dashboard access method for baseline
-- Live sitemap count after the batch-1 deploy — direct check blocked on approval; the weekly health run asserts it
+- Live sitemap verified 2027-01-02: 192 URLs, equal to the build (the earlier approval block is closed)
 
 ## Health snapshot (2027-01-01, evening)
 - 182 URLs live per sitemap; CI 53182471572 + 53183603837 green (gates: image refs, rendered output, content QA); last full crawl 12-30 HEALTHY 182/182 (0 non-200, 0 FAQ quoted); weekly health run due ~Jan 6
@@ -67,7 +67,8 @@
 - Price bands: fresh 19 / due-soon 1 (unused) / dark 0
 - Summer cluster: **batch 1 LIVE (678be96d, CI 53200982798, live 21:17 GMT)** — thermostat-summer, electric-bill-high-in-summer, central-AC cost, AC-leaking-water; 3 images each; Article/Breadcrumb/FAQPage JSON-LD parse; boxes with bands; hub + inbounds; llms 157; inventory 186
 - Image lane: **back** — B60 re-plugged at the PC end on 2027-01-01; fan-guard boot deadlock fixed (unit files, backups kept); Qwen-Image-2512 ~58 s/plate at 1664×928; fan 900 RPM idle → 1,800 under load
-- Open verification: live sitemap URL count (a direct count was blocked on approval; `health_check.py` asserts sitemap == sweep at the next run, due ~Jan 6)
+- Open verification: real Googlebot fetch from Google's side (PSI quota exhausted 2027-01-02; retry) and AdSense account status (owner: Policy → site status; re-review requested 11/27)
+- AdSense setup audited 2027-01-02 (T-030): ads.txt / loader / robots / policy pages / Consent Mode v2 / crawler access all correct; `google-adsense-account` meta added sitewide. Gaps: no Google-certified CMP for EEA/UK (owner: AdSense → Privacy & messaging → GDPR message), and 67 published pages with numbers but no visible sources incl. two top-10 pages
 
 ## Health snapshot (2027-01-01, morning)
 - Article images: 0 files >250 KB (was 30, 11.1 MB); disclosure present on every built page with a product box (0 misses); 0 blog pages without a frontmatter image

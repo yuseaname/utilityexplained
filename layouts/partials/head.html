@@ -22,6 +22,9 @@
        Auto Ads is skipped on affiliate money pages (front-matter `no_ads: true`, or the page carries
        product-box/amazon placements) so display ads never compete with affiliate CTAs or contaminate
        affiliate_click CTR measurement. Informational pages keep Auto Ads. */}}
+{{- if .Site.Params.adsense_client -}}
+<meta name="google-adsense-account" content="{{ .Site.Params.adsense_client }}">
+{{- end }}
 {{- $hasAffiliate := or (strings.Contains .RawContent "product-box") (strings.Contains .RawContent "{{< amazon") -}}
 {{- if and (.Site.Params.adsense_client) (not .Params.no_ads) (not $hasAffiliate) -}}
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ .Site.Params.adsense_client }}" crossorigin="anonymous"></script>
