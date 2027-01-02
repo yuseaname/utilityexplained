@@ -1,0 +1,256 @@
+{
+ "collected": "2027-01-02",
+ "note": "research-agent output with primary sources; re-verify each at page build (house rule)",
+ "items": [
+  {
+   "name": "EPA Lead and Copper Rule Improvements (LCRI)",
+   "what_changed": "Annual notices to homes on lead / galvanized / 'unknown' service lines; baseline inventory and replacement programs begin 2027-11-01; 10-year replacement; consent letters.",
+   "effective_date": "2027-11-01",
+   "homeowner_query": "I got a letter saying my service line is unknown or may be lead - what do I do, who pays?",
+   "geography": "national",
+   "source_url": "https://www.epa.gov/system/files/documents/2024-10/final_lcri_fact-sheet_public-education.pdf",
+   "source_date": "2024-10",
+   "saturation": "low-medium"
+  },
+  {
+   "name": "EPA PFAS drinking water rule",
+   "what_changed": "PFOA/PFOS MCL 4 ppt; compliance monitoring and CCR reporting begin 2027-04-26; May 2026 proposal would extend compliance to 2031 and rescind 4 other MCLs.",
+   "effective_date": "2027-04-26",
+   "homeowner_query": "Is there PFAS in my water, why is my bill going up for it, do I need a filter?",
+   "geography": "national",
+   "source_url": "https://www.epa.gov/sdwa/and-polyfluoroalkyl-substances-pfas",
+   "source_date": "2026-05-18",
+   "saturation": "high generic / medium bill angle"
+  },
+  {
+   "name": "HVAC refrigerant transition (A2L) + EPA May 2026 rule",
+   "what_changed": "New systems <700 GWP since 2025-01-01; EPA removed the 2026-01-01 install deadline for pre-2025 R-410A stock (effective 2026-07-27).",
+   "effective_date": "2026-07-27",
+   "homeowner_query": "Should I buy a leftover R-410A AC or the new R-454B system?",
+   "geography": "national",
+   "source_url": "https://www.epa.gov/hfcs/regulatory-actions-technology-transitions",
+   "source_date": "2026-05-21",
+   "saturation": "high"
+  },
+  {
+   "name": "Federal 25C/25D credits ended (OBBBA)",
+   "what_changed": "P.L. 119-21 terminated 25C and 25D for property/expenditures after 2025-12-31.",
+   "effective_date": "2025-12-31",
+   "homeowner_query": "Is there still a federal tax credit for solar, batteries, heat pumps or insulation in 2026-2027?",
+   "geography": "national",
+   "source_url": "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
+   "source_date": "2025-08-21",
+   "saturation": "high on the deadline, thin on state substitutes"
+  },
+  {
+   "name": "Home Energy Rebates (HOMES/HEEHR) guidance",
+   "what_changed": "DOE PN 26-2: electric-to-electric upgrades only; insulation/air sealing before HVAC; 16 states + DC launched.",
+   "effective_date": "2026-05-29",
+   "homeowner_query": "Can I still get a rebate for a heat pump or heat pump water heater in my state?",
+   "geography": "state-by-state",
+   "source_url": "https://www.energy.gov/documents/program-notice-26-2",
+   "source_date": "2026-05-29",
+   "saturation": "high (trackers)"
+  },
+  {
+   "name": "DOE 95% AFUE gas furnace standard",
+   "what_changed": "Non-weatherized gas furnaces from 2028-12-18 must be 95% AFUE; remand/interpretive rulemaking pending at OMB.",
+   "effective_date": "2028-12-18",
+   "homeowner_query": "Do I have to buy a condensing furnace in 2028?",
+   "geography": "national",
+   "source_url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1641962",
+   "source_date": "2026-12-28",
+   "saturation": "medium"
+  },
+  {
+   "name": "DOE water heater standards",
+   "what_changed": "Consumer units from 2029-05-06 at HPWH-level UEF; commercial gas enforcement paused to 2027-10-06.",
+   "effective_date": "2029-05-06",
+   "homeowner_query": "When do water heaters have to be heat pumps, will they cost more?",
+   "geography": "national",
+   "source_url": "https://www.energy.gov/gc/articles/commercial-water-heater-enforcement-policy",
+   "source_date": "2026-05-05",
+   "saturation": "medium"
+  },
+  {
+   "name": "California CARE/FERA for 1-2 person households",
+   "what_changed": "FERA's 3-person minimum removed (SB 1130); 2026-27 income limits: CARE to $43,280, FERA $43,281-$54,100 for 1-2 people.",
+   "effective_date": "2026-06-01",
+   "homeowner_query": "I live alone - can I get the FERA or CARE discount?",
+   "geography": "California",
+   "source_url": "https://www.cpuc.ca.gov/consumer-support/financial-assistance-savings-and-discounts/family-electric-rate-assistance-program",
+   "source_date": "accessed 2027-01-02",
+   "saturation": "low"
+  },
+  {
+   "name": "California AMP permanent, PIPP sunset",
+   "what_changed": "D.26-11-037: AMP permanent; PIPP ends 2027-02-01 with 18-month glide path, auto level-pay and disconnection moratorium.",
+   "effective_date": "2027-02-01",
+   "homeowner_query": "My PIPP bill cap is ending - what happens to my bill, can AMP erase my arrears?",
+   "geography": "California",
+   "source_url": "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M631/K205/631205351.PDF",
+   "source_date": "2026-11-19",
+   "saturation": "low-medium"
+  },
+  {
+   "name": "California income-graduated fixed charge",
+   "what_changed": "$24.15/mo fixed charge (lower for CARE ~$6 / FERA ~$12) with lower per-kWh rates: SDG&E 2025-10-01, SCE 2025-11-15, PG&E 2026-03-01.",
+   "effective_date": "2026-03-01",
+   "homeowner_query": "Why is there a $24 flat charge on my bill and how do I get the lower tier?",
+   "geography": "California",
+   "source_url": "https://www.pge.com/tariffs/assets/pdf/adviceletter/ELEC_7846-E.pdf",
+   "source_date": "2026-02-27",
+   "saturation": "medium-high"
+  },
+  {
+   "name": "Default TOU transitions (Xcel CO, Dominion SC)",
+   "what_changed": "Xcel CO default TOU 5-9 PM weekdays 2.7x; Dominion SC periods from 2026-07-01 count weekends/holidays on-peak 4-8 PM.",
+   "effective_date": "2026-07-01",
+   "homeowner_query": "My rate switched to time-of-use - what are peak hours, can I opt out?",
+   "geography": "Colorado; South Carolina",
+   "source_url": "https://puc.colorado.gov/time-of-use-rates",
+   "source_date": "accessed 2027-01-02",
+   "saturation": "medium"
+  },
+  {
+   "name": "Smart-meter opt-out fees (MA, KY, RI)",
+   "what_changed": "Eversource MA $34/mo + $42 swap; National Grid MA $26/mo + $33; LG&E KY $20 electric / $9 gas from Jan 2026; RI Energy $20/mo.",
+   "effective_date": "2026-01",
+   "homeowner_query": "Can I refuse a smart meter, how much is the opt-out fee?",
+   "geography": "MA, KY, RI",
+   "source_url": "https://www.eversource.com/residential/account-billing/smart-meters/smart-meter-opt-out",
+   "source_date": "accessed 2027-01-02",
+   "saturation": "medium; per-state tables thin"
+  },
+  {
+   "name": "California SGIP closed",
+   "what_changed": "D.25-12-003 closed general-market SGIP 2025-12-30; only income-qualified solar+storage equity funds remain (to 2028-06-30).",
+   "effective_date": "2025-12-30",
+   "homeowner_query": "Is the California SGIP battery rebate gone?",
+   "geography": "California",
+   "source_url": "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M589/K959/589959535.PDF",
+   "source_date": "2025-12-04",
+   "saturation": "medium-high"
+  },
+  {
+   "name": "Massachusetts ConnectedSolutions+ / Managed Charging+",
+   "what_changed": "Battery $400/kW-summer (40-60 events), thermostat and EV shifting payments; launched 2026-06-25 (Eversource), 2025 (National Grid).",
+   "effective_date": "2026-06-25",
+   "homeowner_query": "How much will my utility pay me for my battery or EV?",
+   "geography": "Massachusetts",
+   "source_url": "https://www.mass.gov/doc/10-21-2026-peak-energy-demand-reduction-working-group-deep-dive-presentation-slides-on-utility-demand-management/download",
+   "source_date": "2026-10-21",
+   "saturation": "low-medium"
+  },
+  {
+   "name": "Tesla VPP expansion (TX)",
+   "what_changed": "GVEC pays up to $5,922.50 upfront per Powerwall 3 (from 2026-04-01) + $862.50/yr; Austin Energy Power Partner $500 + ~$300/yr.",
+   "effective_date": "2026-04-01",
+   "homeowner_query": "How much does a virtual power plant pay for my Powerwall?",
+   "geography": "Texas",
+   "source_url": "https://tesla.com/support/energy/virtual-power-plant/gvec",
+   "source_date": "accessed 2027-01-02",
+   "saturation": "medium-high"
+  },
+  {
+   "name": "Community solar launches (NM, CA, CO)",
+   "what_changed": "NM's first program (17.9.573 NMAC) with 30% low-income subscription; CPUC CRE decision 2026-06-11; CO inclusive-solar rulemaking pending.",
+   "effective_date": "2026-09-09",
+   "homeowner_query": "Can a renter subscribe to community solar, how much will I save?",
+   "geography": "NM, CA, CO",
+   "source_url": "https://prod-rf-lambda.rtssaas.com/PublicFiles/d89c47bd0d70402dba89b03a22bda6d1/eca9699d-af70-47ed-8955-42b3c08d30c5/17.9.573.pdf",
+   "source_date": "2026-09-09",
+   "saturation": "low (NM)"
+  },
+  {
+   "name": "Utility EV managed charging (MD, MN)",
+   "what_changed": "Pepco ~$240/yr for EV TOU + smart charging; Potomac Edison 2c/kWh off-peak EV rate from 2026-12-01; Xcel MN Charging Perks $50 + $25-75/yr.",
+   "effective_date": "2026-12-01",
+   "homeowner_query": "What's the best electric rate for charging an EV at home?",
+   "geography": "MD, MN",
+   "source_url": "https://www.pepco.com/news/news-releases/maryland-electric-vehicle-drivers-can-save-money-and-earn-rewards-with-pepco-s-charging-programs",
+   "source_date": "2026-11-09",
+   "saturation": "medium"
+  },
+  {
+   "name": "EIA winter 2026-27 natural gas outlook",
+   "what_changed": "Residential gas $14.06/Mcf Nov-Mar (-4%) while Henry Hub is -33%; adjusters lag. 2027 annual $14.47 (-12.2%).",
+   "effective_date": "2026-11",
+   "homeowner_query": "Will my gas bill go down this winter, why hasn't my utility lowered its rate?",
+   "geography": "national",
+   "source_url": "https://www.eia.gov/outlooks/steo/report/natgas.php",
+   "source_date": "2026-12-08",
+   "saturation": "high on release, thin on adjustor lag"
+  },
+  {
+   "name": "EIA heating oil / propane outlook",
+   "what_changed": "Heating-oil spend +21% (NE), propane -3%; heating oil $5.07/gal 2026 vs $3.62 2025; propane $2.72/gal Q4 2026.",
+   "effective_date": "2026-11",
+   "homeowner_query": "Why is heating oil so expensive, should I pre-buy or lock in propane?",
+   "geography": "Northeast / upper Midwest",
+   "source_url": "https://www.eia.gov/outlooks/steo/report/perspectives/2026/10-winterfuels/article.php",
+   "source_date": "2026-10-06 (Dec update)",
+   "saturation": "high on release; low on price-lock"
+  },
+  {
+   "name": "EIA electricity price forecast",
+   "what_changed": "Residential 17.24c (2025), 18.15c (2026, +5.3%), 18.66c (2027, +2.8%); West winter spend +9%.",
+   "effective_date": "2027",
+   "homeowner_query": "How much will electricity cost per kWh in 2027?",
+   "geography": "national",
+   "source_url": "https://www.eia.gov/outlooks/steo/tables/pdf/2tab.pdf",
+   "source_date": "2026-12",
+   "saturation": "high generic; medium state/utility"
+  },
+  {
+   "name": "2027 water and sewer rate hikes (PFAS/lead)",
+   "what_changed": "Cincinnati +9.5%/yr 2027-31 (+$3.14/mo); Brooklyn Park water +6% sewer +21%; Harrisburg +6%/+8%/+4%.",
+   "effective_date": "2027-01-01",
+   "homeowner_query": "Why did my water and sewer bill go up in 2027?",
+   "geography": "OH, MN, PA (pattern national)",
+   "source_url": "https://www.cincinnati-oh.gov/noncms/cmgr/memo?action=public.viewpdf&name=46401.pdf",
+   "source_date": "2026-11-01",
+   "saturation": "medium local; low explainer"
+  },
+  {
+   "name": "Stormwater utility fees (TX, GA)",
+   "what_changed": "Kerrville TX $1.50-2.50/mo from 2027-01-01; Savannah $2.09-12.34/mo from 2026-09-01 (rain-barrel credits); Burleson $4.94-15/mo.",
+   "effective_date": "2027-01-01",
+   "homeowner_query": "What is this stormwater fee, can I get a credit for a rain garden?",
+   "geography": "TX, GA (hundreds of cities)",
+   "source_url": "https://www.kerrvilletx.gov/2283/Stormwater-Drainage-Utility",
+   "source_date": "2026-11-10",
+   "saturation": "low-medium"
+  },
+  {
+   "name": "Renter utility-billing rules (CT, CO, Alameda)",
+   "what_changed": "CT PA 26-113 makes heat/utility surcharges and unmetered charges unenforceable from 2026-10-01; CO HB26-1013 RUBS no-markup + new buildings metered from 2027-07-01; Alameda bars RUBS.",
+   "effective_date": "2026-10-01",
+   "homeowner_query": "Can my landlord charge me for water or electricity without a separate meter?",
+   "geography": "CT, CO, CA (Alameda); NJ pending",
+   "source_url": "https://cga.ct.gov/2026/act/pa/pdf/2026PA-00113-R00SB-00335-PA.pdf",
+   "source_date": "2026-06-04",
+   "saturation": "low for renters"
+  },
+  {
+   "name": "FCC Lifeline",
+   "what_changed": "Voice phase-out and minimum-service increases paused to 2027-12-01; Feb 2026 reform NPRM pending; broadband $9.25 unchanged.",
+   "effective_date": "2026-07-01",
+   "homeowner_query": "Is Lifeline still available for phone service, will the discount change?",
+   "geography": "national",
+   "source_url": "https://docs.fcc.gov/public/attachments/DA-26-651A1.pdf",
+   "source_date": "2026-07-01",
+   "saturation": "medium-high"
+  },
+  {
+   "name": "LIHWAP unfunded",
+   "what_changed": "HHS/ACF: funding no longer available; FY2026 omnibus kept LIHEAP but not LIHWAP; reauthorization bills pending.",
+   "effective_date": "2026",
+   "homeowner_query": "Is LIHWAP still available to help pay my water bill?",
+   "geography": "national",
+   "source_url": "https://acf.gov/ocs/programs-services/lihwap",
+   "source_date": "2026-08-05 (updated 2026-09-21)",
+   "saturation": "medium; stale 2021-23 pages still rank"
+  }
+ ]
+}
